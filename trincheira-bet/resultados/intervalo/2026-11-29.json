@@ -1,0 +1,1738 @@
+{
+  "date": "2026-11-29",
+  "units": "stakes",
+  "alerts": [
+    {
+      "fixtureId": 1584477,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Kocaelispor vence o jogo",
+      "match": "Çorum FK vs Kocaelispor",
+      "league": "Süper Lig",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.571,
+      "oddMinima": 1.5,
+      "precoAoVivo": true,
+      "tipo": "resultado",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          2
+        ],
+        "amarelos": [
+          1,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "O Kocaelispor ganha 0-1 fora e manda no jogo: fez 11 remates contra 2, e o Çorum ainda não acertou na baliza e só criou 0.1 de xG.",
+      "confianca": 66,
+      "probImplicita": 0.637,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T11:20:58+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "2-Way Handicap",
+            "linha": "-0.5",
+            "lado": "away",
+            "odd": 1.571
+          },
+          {
+            "mercado": "Home Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.571
+          },
+          {
+            "mercado": "Fulltime Result",
+            "linha": "-",
+            "lado": "away",
+            "odd": 1.571
+          },
+          {
+            "mercado": "Both Teams to Score",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.571
+          }
+        ]
+      },
+      "sentAt": 1795951345777,
+      "probModeloA": 0.6785,
+      "pushA": 0,
+      "valorA": 0.066,
+      "aprovaA": true,
+      "probModeloB": 0.5654,
+      "pushB": 0,
+      "valorB": -0.1118,
+      "aprovaB": false,
+      "golos2pA": 1.6312,
+      "golos2pB": 1.4965,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "GREEN",
+      "finalHome": 0,
+      "finalAway": 1,
+      "pnl": 0.2855,
+      "return": 0.7855,
+      "resolvedAt": 1795956416199
+    },
+    {
+      "fixtureId": 1557480,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 12 cantos no jogo (asiático: com 12 cantos devolve)",
+      "match": "Everton vs Liverpool",
+      "league": "Premier League",
+      "elapsed": 45,
+      "score": "1-1",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.909,
+      "oddMinima": 1.7,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          4
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Ao intervalo há 6 cantos (2 do Everton, 4 do Liverpool). Na Premier League, em jogos empatados com golos ao intervalo, a 2ª parte dá em média 5 cantos, e para perdermos são precisos 7 ou mais. Se houver 6, devolvem o dinheiro.",
+      "confianca": 52,
+      "probImplicita": 0.524,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T12:48:19+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Total Corners",
+            "linha": "11.5",
+            "lado": "under",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Match Corners",
+            "linha": "12",
+            "lado": "under",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Player Shots on Targets",
+            "linha": "-",
+            "lado": "bradley barcola/over 0.5",
+            "odd": 1.909
+          },
+          {
+            "mercado": "2-Way Handicap",
+            "linha": "-0.5",
+            "lado": "away",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Goals Odd/Even",
+            "linha": "-",
+            "lado": "odd",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Fulltime Result",
+            "linha": "-",
+            "lado": "away",
+            "odd": 1.909
+          }
+        ]
+      },
+      "sentAt": 1795956594580,
+      "probModeloA": 0.5754,
+      "pushA": 0.144,
+      "valorA": 0.2426,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.5276,
+      "golos2pB": 1.6987,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 1,
+      "finalAway": 1,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1795961787405
+    },
+    {
+      "fixtureId": 1558696,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 9.5 cantos no jogo",
+      "match": "St. Truiden vs Genk",
+      "league": "Jupiler Pro League",
+      "elapsed": 45,
+      "score": "1-0",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.2,
+      "oddMinima": 2.1,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          2
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Vão 4 cantos ao intervalo (2 para cada lado) e o Genk, a perder, vai ter de carregar. Na Jupiler, com um golo de diferença ao intervalo, a 2ª parte dá em média quase 6 cantos, e são precisos 6.",
+      "confianca": 48,
+      "probImplicita": 0.455,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T13:18:06+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "9",
+            "lado": "over",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Race to the 5th corner?",
+            "linha": "-",
+            "lado": "2",
+            "odd": 2.2
+          },
+          {
+            "mercado": "2nd Goal in Interval",
+            "linha": "70",
+            "lado": "no",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Result / Both Teams To Score",
+            "linha": "-",
+            "lado": "home/no",
+            "odd": 2.2
+          },
+          {
+            "mercado": "How many goals will Away Team score?",
+            "linha": "-",
+            "lado": "no goal",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Both Teams to Score",
+            "linha": "-",
+            "lado": "no",
+            "odd": 2.2
+          }
+        ]
+      },
+      "sentAt": 1795958390040,
+      "probModeloA": 0.3866,
+      "pushA": 0,
+      "valorA": -0.1494,
+      "aprovaA": false,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.4771,
+      "golos2pB": 1.7512,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 3,
+      "finalAway": 3,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1795963526812
+    },
+    {
+      "fixtureId": 1576248,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 12 cantos no jogo (asiático)",
+      "match": "1. FC Magdeburg vs Energie Cottbus",
+      "league": "2. Bundesliga (Alemanha)",
+      "elapsed": 45,
+      "score": "1-0",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.975,
+      "oddMinima": 1.9,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          4,
+          3
+        ],
+        "amarelos": [
+          1,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "shortlist",
+      "justificacao": "Já vão 7 cantos ao intervalo (4 do Magdeburg, 3 do Cottbus) e o Cottbus, a perder, vai ter de ir para cima. Com 6 cantos na 2ª parte ganha-se e com 5 devolvem o dinheiro; em jogos assim a 2ª parte tem dado 5,3 cantos de média.",
+      "confianca": 44,
+      "probImplicita": 0.506,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T13:25:22+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Asian Corners",
+            "linha": "12",
+            "lado": "over",
+            "odd": 1.975
+          }
+        ]
+      },
+      "sentAt": 1795958818683,
+      "probModeloA": 0.3962,
+      "pushA": 0.1664,
+      "valorA": -0.0512,
+      "aprovaA": false,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.5535,
+      "golos2pB": 1.9412,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": 0.4803,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 2,
+      "finalAway": 1,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1795963526812
+    },
+    {
+      "fixtureId": 1570041,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 5.5 cantos no jogo",
+      "match": "Granada CF vs AD Ceuta FC",
+      "league": "Segunda División (Espanha)",
+      "elapsed": 45,
+      "score": "1-0",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.9,
+      "oddMinima": 1.7,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          1
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "shortlist",
+      "justificacao": "Só houve 2 cantos na 1ª parte, mas o Ceuta vai ter de ir atrás do empate. Bastam 4 cantos na 2ª parte, e em jogos assim saem 5 ou mais em mais de metade das vezes.",
+      "confianca": 60,
+      "probImplicita": 0.526,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T13:45:57+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Asian Corners",
+            "linha": "5.5",
+            "lado": "over",
+            "odd": 1.9
+          },
+          {
+            "mercado": "Asian Corners",
+            "linha": "5.5",
+            "lado": "under",
+            "odd": 1.9
+          }
+        ]
+      },
+      "sentAt": 1795960105244,
+      "probModeloA": 0.7101,
+      "pushA": 0,
+      "valorA": 0.3491,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.5032,
+      "golos2pB": 1.603,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 3,
+      "finalAway": 1,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1795965348641
+    },
+    {
+      "fixtureId": 1570472,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 1.5 golos no jogo",
+      "match": "Valencia vs Osasuna",
+      "league": "La Liga",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.5,
+      "oddMinima": 2.3,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          2
+        ],
+        "amarelos": [
+          2,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Está 0-0 e a 1ª parte foi fraca, só um remate à baliza de cada lado. Mas em La Liga, com 0-0 e tão poucos remates à baliza ao intervalo, saíram dois ou mais golos na 2ª parte em 45% de 146 jogos, e a 2.50 o preço paga mais do que isso vale.",
+      "confianca": 44,
+      "probImplicita": 0.4,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T13:49:06+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "jon moncayola/over 0.5",
+            "odd": 2.5
+          },
+          {
+            "mercado": "2-Way Handicap",
+            "linha": "-0.5",
+            "lado": "home",
+            "odd": 2.5
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.5
+          },
+          {
+            "mercado": "Fulltime Result",
+            "linha": "-",
+            "lado": "home",
+            "odd": 2.5
+          },
+          {
+            "mercado": "Corners European Handicap",
+            "linha": "-1",
+            "lado": "away",
+            "odd": 2.5
+          },
+          {
+            "mercado": "Draw No Bet",
+            "linha": "-",
+            "lado": "away",
+            "odd": 2.5
+          }
+        ]
+      },
+      "sentAt": 1795960268271,
+      "probModeloA": 0.4237,
+      "pushA": 0,
+      "valorA": 0.0592,
+      "aprovaA": true,
+      "probModeloB": 0.3469,
+      "pushB": 0,
+      "valorB": -0.1327,
+      "aprovaB": false,
+      "golos2pA": 1.4453,
+      "golos2pB": 1.2265,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": true,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 1,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1795965348641,
+      "pnlSombra": 0.75
+    },
+    {
+      "fixtureId": 1552241,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 1.5 golos no jogo",
+      "match": "Fortuna Sittard vs Heerenveen",
+      "league": "Eredivisie",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.3,
+      "oddMinima": 2.3,
+      "precoAoVivo": false,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          3
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Está 0-0, mas já houve 10 remates e 3 à baliza. Na Eredivisie, quase metade dos jogos assim (49% em 89) acabam com 2 ou mais golos na 2ª parte. Só vale a pena entrar a 2.30 ou mais.",
+      "confianca": 44,
+      "probImplicita": 0.435,
+      "oddAoVivoMercado": null,
+      "sentAt": 1795962130519,
+      "probModeloA": 0.4895,
+      "pushA": 0,
+      "valorA": 0.126,
+      "aprovaA": true,
+      "probModeloB": 0.5106,
+      "pushB": 0,
+      "valorB": 0.1744,
+      "aprovaB": true,
+      "golos2pA": 1.6452,
+      "golos2pB": 1.7124,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 1,
+      "finalAway": 2,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1795967883444,
+      "pnlSombra": 0.6499999999999999
+    },
+    {
+      "fixtureId": 1550213,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 1.5 golos no jogo",
+      "match": "Sassuolo vs Napoli",
+      "league": "Serie A",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.909,
+      "oddMinima": 1.75,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          0,
+          3
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Está 0-0 e o jogo está parado. As duas equipas juntas fizeram 0.43 de xG (o FotMob dá 0.41) e só houve 2 remates à baliza, os dois do Napoli. O Napoli tem a bola mas não cria nada, e joga sem De Bruyne nem Lobotka.",
+      "confianca": 58,
+      "probImplicita": 0.524,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T14:46:23+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "kieron bowie/over 2.5",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Home Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "under",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Goals Odd/Even",
+            "linha": "-",
+            "lado": "odd",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Player Shots on Targets",
+            "linha": "-",
+            "lado": "matteo politano/over 0.5",
+            "odd": 1.909
+          }
+        ]
+      },
+      "sentAt": 1795963707057,
+      "probModeloA": 0.6187,
+      "pushA": 0,
+      "valorA": 0.1811,
+      "aprovaA": true,
+      "probModeloB": 0.5207,
+      "pushB": 0,
+      "valorB": -0.0059,
+      "aprovaB": false,
+      "golos2pA": 1.323,
+      "golos2pB": 1.613,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 0,
+      "finalAway": 0,
+      "pnl": 0.4545,
+      "return": 0.9545,
+      "resolvedAt": 1795967883444
+    },
+    {
+      "fixtureId": 1494348,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 6.5 cantos no jogo",
+      "match": "IFK Goteborg vs Sirius",
+      "league": "Allsvenskan",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.975,
+      "oddMinima": 1.7,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          0
+        ],
+        "amarelos": [
+          0,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Só houve 2 cantos na 1ª parte e a linha pede 5 na 2ª. Na Allsvenskan, com 0-0 e uma 1ª parte assim, saem 5 ou mais cantos na 2ª parte em quase 7 de cada 10 jogos, e o Göteborg, em casa e com mais bola, vai ter de ir para cima.",
+      "confianca": 60,
+      "probImplicita": 0.506,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T14:48:36+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Asian Corners",
+            "linha": "6.5",
+            "lado": "over",
+            "odd": 1.975
+          }
+        ]
+      },
+      "sentAt": 1795963896885,
+      "probModeloA": 0.6365,
+      "pushA": 0,
+      "valorA": 0.2571,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.4441,
+      "golos2pB": 1.6482,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": 0.4803,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 0,
+      "finalAway": 1,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1795967883444
+    },
+    {
+      "fixtureId": 1557478,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 2.5 golos no jogo",
+      "match": "Brighton vs Newcastle",
+      "league": "Premier League",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 2,
+      "oddMinima": 2,
+      "precoAoVivo": false,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          1
+        ],
+        "amarelos": [
+          1,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "O Brighton está a perder em casa e fez 13 remates contra 4. A API e o FotMob batem certo: já vai em 2.0 de xG somado, por isso vai carregar e deixar espaço ao Newcastle para o contra-ataque. Bastam dois golos na 2ª parte.",
+      "confianca": 50,
+      "probImplicita": 0.5,
+      "oddAoVivoMercado": null,
+      "sentAt": 1795964245511,
+      "probModeloA": 0.5297,
+      "pushA": 0,
+      "valorA": 0.0595,
+      "aprovaA": true,
+      "probModeloB": 0.5395,
+      "pushB": 0,
+      "valorB": 0.0789,
+      "aprovaB": true,
+      "golos2pA": 1.7752,
+      "golos2pB": 1.8077,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 0,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1795969350367,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1575233,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 3.5 golos no jogo",
+      "match": "SC Freiburg vs RB Leipzig",
+      "league": "Bundesliga",
+      "elapsed": 45,
+      "score": "2-0",
+      "homeGoalsAtAlert": 2,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.7,
+      "oddMinima": 1.7,
+      "precoAoVivo": false,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          2
+        ],
+        "amarelos": [
+          0,
+          2
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "O Leipzig perde 2-0 e tem de carregar. Fez 9 remates, 3 deles à baliza, e o Freiburg já leva 1.36 de xG, por isso tem espaço para sair em contra-ataque. Na Bundesliga, com dois golos de diferença ao intervalo, saíram 2 ou mais golos na 2ª parte em 60 a 67 jogos em cada 100.",
+      "confianca": 60,
+      "probImplicita": 0.588,
+      "oddAoVivoMercado": null,
+      "sentAt": 1795965642900,
+      "probModeloA": 0.5492,
+      "pushA": 0,
+      "valorA": -0.0664,
+      "aprovaA": false,
+      "probModeloB": 0.548,
+      "pushB": 0,
+      "valorB": -0.0683,
+      "aprovaB": false,
+      "golos2pA": 1.8407,
+      "golos2pB": 1.8369,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 2,
+      "finalAway": 2,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1795970739839,
+      "pnlSombra": 0.35
+    },
+    {
+      "fixtureId": 1549064,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 1.5 golos no jogo",
+      "match": "FC Copenhagen vs FC Midtjylland",
+      "league": "Superliga",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.375,
+      "oddMinima": 2.05,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          1
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Está 0-0, mas os dois já somam 1.26 de xG. O Copenhaga acertou 4 remates na baliza e o Midtjylland criou mais perigo (0.96 de xG). Na Superliga, jogos assim deram 2 ou mais golos na 2ª parte em 55% das vezes, e a 2.375 o preço paga.",
+      "confianca": 49,
+      "probImplicita": 0.421,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T15:48:06+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.375
+          },
+          {
+            "mercado": "Home 1st Goal in Interval",
+            "linha": "80",
+            "lado": "yes",
+            "odd": 2.375
+          }
+        ]
+      },
+      "sentAt": 1795967407957,
+      "probModeloA": 0.4431,
+      "pushA": 0,
+      "valorA": 0.0523,
+      "aprovaA": true,
+      "probModeloB": 0.4067,
+      "pushB": 0,
+      "valorB": -0.034,
+      "aprovaB": false,
+      "golos2pA": 1.5027,
+      "golos2pB": 1.3958,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 0,
+      "finalAway": 0,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1795972631665,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1550207,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 1.5 cartões no jogo",
+      "match": "AS Roma vs Monza",
+      "league": "Serie A",
+      "elapsed": 45,
+      "score": "3-0",
+      "homeGoalsAtAlert": 3,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.2,
+      "oddMinima": 1.9,
+      "precoAoVivo": true,
+      "tipo": "cartoes",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          0
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Ainda não se viu nenhum amarelo, mas na Serie A os jogos com dois ou mais golos de diferença ao intervalo dão perto de 2 amarelos na 2ª parte. Chegam dois, e o Monza, a perder 3-0, já leva o dobro das faltas da Roma (6 contra 3).",
+      "confianca": 54,
+      "probImplicita": 0.455,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T17:50:11+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "matias soule/over 3.5",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "mario hermoso/over 1.5",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Result / Both Teams To Score",
+            "linha": "-",
+            "lado": "home/yes",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Total Cards",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Player Shots on Targets",
+            "linha": "-",
+            "lado": "donyell malen/over 2.5",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Next 10 Minutes Total",
+            "linha": "50",
+            "lado": "corners 3-way/under  0.5",
+            "odd": 2.2
+          }
+        ]
+      },
+      "sentAt": 1795974748478,
+      "probModeloA": 0.6199,
+      "pushA": 0,
+      "valorA": 0.3638,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.5135,
+      "golos2pB": 2.1255,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 4,
+      "finalAway": 0,
+      "pnl": 0.6000000000000001,
+      "return": 1.1,
+      "resolvedAt": 1795979753545
+    },
+    {
+      "fixtureId": 1575550,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 4 cantos na 2ª parte (5 ou mais)",
+      "match": "GIL Vicente vs Estoril",
+      "league": "Primeira Liga",
+      "elapsed": 45,
+      "score": "1-0",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.833,
+      "oddMinima": 1.8,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          3
+        ],
+        "amarelos": [
+          2,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Já houve 5 cantos na 1ª parte e o Estoril, a perder 1-0, vai ter de ir para cima. Na Primeira Liga, nos jogos com um golo de diferença e 4 a 6 cantos ao intervalo, houve 5 ou mais cantos na 2ª parte em 60% das vezes.",
+      "confianca": 57,
+      "probImplicita": 0.546,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T18:46:58+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Total Corners (3way) (2nd Half)",
+            "linha": "4",
+            "lado": "over",
+            "odd": 1.833
+          },
+          {
+            "mercado": "How many goals will Away Team score?",
+            "linha": "-",
+            "lado": "no goal",
+            "odd": 1.833
+          },
+          {
+            "mercado": "Away Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.833
+          },
+          {
+            "mercado": "Away Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "no",
+            "odd": 1.833
+          }
+        ]
+      },
+      "sentAt": 1795978113193,
+      "probModeloA": 0.5094,
+      "pushA": 0.1766,
+      "valorA": 0.1103,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.4002,
+      "golos2pB": 1.5212,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": true,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 4,
+      "finalAway": 1,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1795983311735
+    },
+    {
+      "fixtureId": 1558694,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 9 cantos no jogo (asiático: com 9 devolve-se a aposta)",
+      "match": "Union St. Gilloise vs Gent",
+      "league": "Jupiler Pro League",
+      "elapsed": 45,
+      "score": "1-0",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 0,
+      "odds": 2,
+      "oddMinima": 1.85,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          3
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Já vão 4 cantos (1 para o Union, 3 para o Gent), e o Gent, a perder, vai ter de ir para a frente. Na liga belga, jogos com um golo de diferença e 4 a 6 cantos ao intervalo dão 5 ou mais cantos na 2ª parte em 61% das vezes: com 6 ganha-se, com 5 devolve-se o dinheiro.",
+      "confianca": 46,
+      "probImplicita": 0.5,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T19:05:55+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "2nd Goal in Interval",
+            "linha": "70",
+            "lado": "no",
+            "odd": 2
+          },
+          {
+            "mercado": "Last Corner",
+            "linha": "-",
+            "lado": "2",
+            "odd": 2
+          },
+          {
+            "mercado": "Asian Corners",
+            "linha": "9",
+            "lado": "over",
+            "odd": 2
+          }
+        ]
+      },
+      "sentAt": 1795979257602,
+      "probModeloA": 0.4091,
+      "pushA": 0.1661,
+      "valorA": -0.0156,
+      "aprovaA": false,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.4484,
+      "golos2pB": 1.5575,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": true,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "PUSH",
+      "finalHome": 3,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0.5,
+      "resolvedAt": 1795983311735
+    },
+    {
+      "fixtureId": 1593366,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 8.5 cantos no jogo",
+      "match": "AEK Athens FC vs PAOK",
+      "league": "Super League (Grécia), 12.ª jornada",
+      "elapsed": 45,
+      "score": "1-0",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.8,
+      "oddMinima": 1.75,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          2
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "boletim",
+      "justificacao": "Vão 4 cantos ao intervalo (2 para cada lado), por isso a aposta aguenta até 4 cantos na 2ª parte. Na liga grega, com um golo de diferença ao intervalo, só em cerca de 4 jogos em cada 10 saem 5 ou mais cantos na 2ª parte.",
+      "confianca": 58,
+      "probImplicita": 0.556,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T19:48:37+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "9",
+            "lado": "under",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Asian Handicap",
+            "linha": "0.25",
+            "lado": "away",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Total Corners",
+            "linha": "8.5",
+            "lado": "under",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Goals Odd/Even",
+            "linha": "-",
+            "lado": "odd",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Both Teams to Score",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Asian Corners",
+            "linha": "8.5",
+            "lado": "under",
+            "odd": 1.8
+          }
+        ]
+      },
+      "sentAt": 1795981835760,
+      "probModeloA": 0.5237,
+      "pushA": 0,
+      "valorA": -0.0574,
+      "aprovaA": false,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.4404,
+      "golos2pB": 1.5879,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": true,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 3,
+      "finalAway": 2,
+      "pnl": 0.4,
+      "return": 0.9,
+      "resolvedAt": 1795986917682
+    },
+    {
+      "fixtureId": 1550209,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 2.5 golos no jogo",
+      "match": "Como vs Juventus",
+      "league": "Serie A",
+      "elapsed": 45,
+      "score": "1-0",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.15,
+      "oddMinima": 2.15,
+      "precoAoVivo": false,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          0
+        ],
+        "amarelos": [
+          2,
+          0
+        ],
+        "vermelhos": [
+          0,
+          1
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "A Juventus joga com dez desde os 5 minutos e o Como já fez 11 remates contra 2. Com 1-0, a Juve tem de abrir para empatar, e isso deixa espaço ao Como para mais golos.",
+      "confianca": 47,
+      "probImplicita": 0.465,
+      "oddAoVivoMercado": null,
+      "sentAt": 1795984579846,
+      "probModeloA": 0.4702,
+      "pushA": 0,
+      "valorA": 0.011,
+      "aprovaA": true,
+      "probModeloB": 0.4599,
+      "pushB": 0,
+      "valorB": -0.0113,
+      "aprovaB": false,
+      "golos2pA": 1.585,
+      "golos2pB": 1.5533,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": true,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 3,
+      "finalAway": 0,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1795989700367,
+      "pnlSombra": 0.575
+    },
+    {
+      "fixtureId": 1492477,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 10 cantos no jogo (asiático: com 10 devolve)",
+      "match": "Mirassol vs Atletico Paranaense",
+      "league": "Serie A (Brasil)",
+      "elapsed": 45,
+      "score": "2-0",
+      "homeGoalsAtAlert": 2,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.9,
+      "oddMinima": 1.8,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          2
+        ],
+        "amarelos": [
+          2,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Já vão 5 cantos (3-2). No Brasileirão, com dois golos de diferença ao intervalo, a 2ª parte tem dado em média mais de 5 cantos, e 5 ou mais em 6 de cada 10 jogos, com o Athletico obrigado a carregar. Com 6 cantos na 2ª parte ganha e com 5 devolve o dinheiro.",
+      "confianca": 48,
+      "probImplicita": 0.526,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T22:19:23+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Asian Corners",
+            "linha": "10",
+            "lado": "over",
+            "odd": 1.9
+          },
+          {
+            "mercado": "Asian Corners",
+            "linha": "10",
+            "lado": "under",
+            "odd": 1.9
+          }
+        ]
+      },
+      "sentAt": 1795990854591,
+      "probModeloA": 0.4089,
+      "pushA": 0.1661,
+      "valorA": -0.057,
+      "aprovaA": false,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.4128,
+      "golos2pB": 1.4566,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": true,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 3,
+      "finalAway": 0,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1795995951168
+    },
+    {
+      "fixtureId": 1492473,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 7.5 cantos no jogo",
+      "match": "Corinthians vs Gremio",
+      "league": "Serie A (Brasil)",
+      "elapsed": 45,
+      "score": "3-1",
+      "homeGoalsAtAlert": 3,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.727,
+      "oddMinima": 1.55,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          1
+        ],
+        "amarelos": [
+          2,
+          2
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Na 1ª parte só houve 3 cantos (2-1), por isso bastam 5 na 2ª parte para a aposta ganhar. No Brasileirão, quando alguém vai a ganhar por dois ou mais ao intervalo, saem 5 ou mais cantos na 2ª parte em cerca de 7 em cada 10 jogos, mesmo quando a 1ª parte teve poucos cantos.",
+      "confianca": 64,
+      "probImplicita": 0.579,
+      "oddAoVivoMercado": {
+        "at": "2026-11-29T22:26:11+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "7",
+            "lado": "over",
+            "odd": 1.727
+          },
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "yuri alberto/over 2.5",
+            "odd": 1.727
+          },
+          {
+            "mercado": "Method of 5th Goal",
+            "linha": "-",
+            "lado": "shot",
+            "odd": 1.727
+          },
+          {
+            "mercado": "Goals Odd/Even",
+            "linha": "-",
+            "lado": "even",
+            "odd": 1.727
+          },
+          {
+            "mercado": "Home 4th Goal in Interval",
+            "linha": "80",
+            "lado": "no",
+            "odd": 1.727
+          },
+          {
+            "mercado": "Player Shots on Targets",
+            "linha": "-",
+            "lado": "yuri alberto/over 1.5",
+            "odd": 1.727
+          }
+        ]
+      },
+      "sentAt": 1795991306557,
+      "probModeloA": 0.5407,
+      "pushA": 0,
+      "valorA": -0.0662,
+      "aprovaA": false,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.2299,
+      "golos2pB": 1.3833,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": true,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 3,
+      "finalAway": 1,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1795995951168
+    }
+  ]
+}

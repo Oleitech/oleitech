@@ -626,10 +626,26 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": -0.0102,
-          "justo_at": "2026-11-27T08:44:14+00:00"
+          "justo_at": "2026-11-27T08:44:14+00:00",
+          "result": "GREEN",
+          "final_score": "3-1",
+          "jogado_em": "2026-11-29T18:15:00+00:00",
+          "clv_api": -0.002,
+          "fecho_idade_min": 15,
+          "odd_fecho_ref": 1.493,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-11-29T18:00:21+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.002
         }
       ],
-      "redecidido": "redecidido a 27/11 às 10:14 por decisão do dono: piso 65 (às 07:21 tinha ficado \"não sai esta jornada\" com o piso de 75)"
+      "redecidido": "redecidido a 27/11 às 10:14 por decisão do dono: piso 65 (às 07:21 tinha ficado \"não sai esta jornada\" com o piso de 75)",
+      "result": "RED",
+      "return": 0,
+      "pnl": -0.5,
+      "dia_pnl": "2026-11-29",
+      "liquidada_em": "2026-11-29T23:48:18.968Z"
     }
   ],
   "duplo_sombra": {
