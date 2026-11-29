@@ -59,7 +59,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "5:over 2.5",
       "ev_justo": -0.0301,
-      "justo_at": "2026-11-28T05:16:15+00:00"
+      "justo_at": "2026-11-28T05:16:15+00:00",
+      "clv_api": 0.0299,
+      "fecho_idade_min": 110,
+      "odd_fecho_ref": 1.573,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-11-28T13:10:19+00:00",
+      "fecho_aproximado": false,
+      "clv": 0.0299
     }
   ],
   "sombra": [
@@ -110,7 +118,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "1:home",
       "ev_justo": -0.0239,
-      "justo_at": "2026-11-28T04:43:20+00:00"
+      "justo_at": "2026-11-28T04:43:20+00:00",
+      "clv_api": -0.0513,
+      "fecho_idade_min": 105,
+      "odd_fecho_ref": 1.792,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-11-28T18:00:28+00:00",
+      "fecho_aproximado": false,
+      "clv": -0.0513
     }
   ],
   "accumulators": [
@@ -146,7 +162,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0299,
-          "justo_at": "2026-11-28T02:57:24+00:00"
+          "justo_at": "2026-11-28T02:57:24+00:00",
+          "clv_api": -0.0144,
+          "fecho_idade_min": 43,
+          "odd_fecho_ref": 1.461,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-11-28T12:32:16+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0144
         },
         {
           "sport": "football",
@@ -174,7 +198,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0481,
-          "justo_at": "2026-11-28T03:39:13+00:00"
+          "justo_at": "2026-11-28T03:39:13+00:00",
+          "clv_api": -0.0555,
+          "fecho_idade_min": 54,
+          "odd_fecho_ref": 1.334,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-11-28T13:06:15+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0555
         },
         {
           "sport": "football",
@@ -202,7 +234,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": -0.0726,
-          "justo_at": "2026-11-28T06:01:51+00:00"
+          "justo_at": "2026-11-28T06:01:51+00:00",
+          "clv_api": -0.1317,
+          "fecho_idade_min": 197,
+          "odd_fecho_ref": 1.739,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-11-28T20:13:14+00:00",
+          "fecho_aproximado": true,
+          "clv": -0.1317
         }
       ],
       "notes": "Três vitórias, todas na 1xBet, de três países diferentes (Bulgária, Irlanda do Norte, Chile). Nenhuma de ambas marcam. A perna mais fraca é a do Colo Colo, porque a La Serena chega em boa forma."
@@ -241,7 +281,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0299,
-          "justo_at": "2026-11-28T02:57:24+00:00"
+          "justo_at": "2026-11-28T02:57:24+00:00",
+          "clv_api": -0.0144,
+          "fecho_idade_min": 43,
+          "odd_fecho_ref": 1.461,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-11-28T12:32:16+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0144
         },
         {
           "sport": "football",
@@ -269,7 +317,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0481,
-          "justo_at": "2026-11-28T03:39:13+00:00"
+          "justo_at": "2026-11-28T03:39:13+00:00",
+          "clv_api": -0.0555,
+          "fecho_idade_min": 54,
+          "odd_fecho_ref": 1.334,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-11-28T13:06:15+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0555
         },
         {
           "sport": "football",
@@ -297,7 +353,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": -0.0726,
-          "justo_at": "2026-11-28T06:01:51+00:00"
+          "justo_at": "2026-11-28T06:01:51+00:00",
+          "clv_api": -0.1317,
+          "fecho_idade_min": 197,
+          "odd_fecho_ref": 1.739,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-11-28T20:13:14+00:00",
+          "fecho_aproximado": true,
+          "clv": -0.1317
         }
       ],
       "notes": "Igual ao curto real: as três pernas já são vitórias, não há nada para trocar."
@@ -334,7 +398,15 @@
           "fonte_justa": "Pinnacle Poisson",
           "mercado_ref": "poisson Home/under 5.5",
           "ev_justo": -0.0372,
-          "justo_at": "2026-11-28T05:26:19+00:00"
+          "justo_at": "2026-11-28T05:26:19+00:00",
+          "clv_api": -0.0467,
+          "fecho_idade_min": 120,
+          "odd_fecho_ref": 1.479,
+          "fonte_fecho": "Pinnacle Poisson",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-11-28T18:00:29+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0467
         },
         {
           "sport": "football",
@@ -362,7 +434,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "16:over 1.5",
           "ev_justo": -0.0859,
-          "justo_at": "2026-11-28T01:42:20+00:00"
+          "justo_at": "2026-11-28T01:42:20+00:00",
+          "clv_api": -0.1108,
+          "fecho_idade_min": 145,
+          "odd_fecho_ref": 1.417,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-11-28T09:35:26+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.1108
         }
       ],
       "notes": "Em sombra desde 10/11, sem stake. Jogos diferentes, nenhum noutro boletim do dia."

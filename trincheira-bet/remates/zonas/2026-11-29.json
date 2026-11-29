@@ -1,0 +1,645 @@
+{
+  "gerado": "2026-11-29T07:07:02.471Z",
+  "aposta": false,
+  "nota": "Sombra, excepto o campo aposta (Eredivisie e Bundesliga, desde 09/10/2026): esse vira tip baliza pelo tips/WORKFLOW.md.",
+  "jogos": [
+    {
+      "fixture": 1552235,
+      "data": "2026-11-29T11:15:00+00:00",
+      "liga": "Eredivisie",
+      "jogo": "ADO Den Haag - Utrecht",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -0.86,
+      "def": -0.281,
+      "zona": null
+    },
+    {
+      "fixture": 1550215,
+      "data": "2026-11-29T11:30:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Udinese - Fiorentina",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.637,
+      "def": -0.726,
+      "zona": null
+    },
+    {
+      "fixture": 1557480,
+      "data": "2026-11-29T12:00:00+00:00",
+      "liga": "Premier",
+      "jogo": "Everton - Liverpool",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": -0.071,
+      "def": 0.687,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.05,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.14,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1570472,
+      "data": "2026-11-29T13:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Valencia - Osasuna",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -1.226,
+      "def": 0.836,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.15,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.33,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1552237,
+      "data": "2026-11-29T13:30:00+00:00",
+      "liga": "Eredivisie",
+      "jogo": "Feyenoord - Ajax",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": 1.756,
+      "def": -0.589,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      },
+      "aposta": null
+    },
+    {
+      "fixture": 1552241,
+      "data": "2026-11-29T13:30:00+00:00",
+      "liga": "Eredivisie",
+      "jogo": "Fortuna Sittard - Heerenveen",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -0.167,
+      "def": 1.181,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "mediana de 3",
+          "odd": 1.07,
+          "preferida": false
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.13,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1550213,
+      "data": "2026-11-29T14:00:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Sassuolo - Napoli",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.22,
+      "def": -0.392,
+      "zona": null
+    },
+    {
+      "fixture": 1552829,
+      "data": "2026-11-29T14:00:00+00:00",
+      "liga": "Ligue 1",
+      "jogo": "Auxerre - Marseille",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": 0.464,
+      "def": -1.292,
+      "zona": null
+    },
+    {
+      "fixture": 1557478,
+      "data": "2026-11-29T14:05:00+00:00",
+      "liga": "Premier",
+      "jogo": "Brighton - Newcastle",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": 0.929,
+      "def": -0.585,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1557479,
+      "data": "2026-11-29T14:05:00+00:00",
+      "liga": "Premier",
+      "jogo": "Crystal Palace - Hull City",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": -0.526,
+      "def": -0.131,
+      "zona": null
+    },
+    {
+      "fixture": 1557481,
+      "data": "2026-11-29T14:05:00+00:00",
+      "liga": "Premier",
+      "jogo": "Fulham - Bournemouth",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": -0.162,
+      "def": 0.506,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.06,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.17,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1557486,
+      "data": "2026-11-29T14:05:00+00:00",
+      "liga": "Premier",
+      "jogo": "Sunderland - Tottenham",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": -0.98,
+      "def": 1.233,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.11,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.27,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1575233,
+      "data": "2026-11-29T14:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "SC Freiburg - RB Leipzig",
+      "jogos_tabela": 10,
+      "amostra_fraca": false,
+      "atq": 1.842,
+      "def": -0.783,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      },
+      "aposta": null
+    },
+    {
+      "fixture": 1570465,
+      "data": "2026-11-29T15:15:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Deportivo La Coruna - Barcelona",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": 2.236,
+      "def": -1.78,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1552242,
+      "data": "2026-11-29T15:45:00+00:00",
+      "liga": "Eredivisie",
+      "jogo": "PEC Zwolle - AZ Alkmaar",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -0.398,
+      "def": 1.027,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "mediana de 3",
+          "odd": 1.07,
+          "preferida": false
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.14,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1552836,
+      "data": "2026-11-29T16:15:00+00:00",
+      "liga": "Ligue 1",
+      "jogo": "Toulouse - Rennes",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": 0.464,
+      "def": -0.837,
+      "zona": null
+    },
+    {
+      "fixture": 1557477,
+      "data": "2026-11-29T16:30:00+00:00",
+      "liga": "Premier",
+      "jogo": "Arsenal - Manchester City",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": 0.747,
+      "def": 0.142,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": {
+          "casa": "Bet365",
+          "odd": 2,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1575232,
+      "data": "2026-11-29T16:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "1899 Hoffenheim - FC Augsburg",
+      "jogos_tabela": 10,
+      "amostra_fraca": false,
+      "atq": 0.442,
+      "def": -0.883,
+      "zona": null
+    },
+    {
+      "fixture": 1550207,
+      "data": "2026-11-29T17:00:00+00:00",
+      "liga": "Serie A",
+      "jogo": "AS Roma - Monza",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 1.53,
+      "def": -1.392,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1570464,
+      "data": "2026-11-29T17:30:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Celta Vigo - Villarreal",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -0.61,
+      "def": 1.22,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.17,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.36,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1575550,
+      "data": "2026-11-29T18:00:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "GIL Vicente - Estoril",
+      "jogos_tabela": 10,
+      "amostra_fraca": false,
+      "atq": -1.193,
+      "def": 1.168,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.14,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.31,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1575230,
+      "data": "2026-11-29T18:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "Borussia Dortmund - Bayer Leverkusen",
+      "jogos_tabela": 10,
+      "amostra_fraca": false,
+      "atq": 0.642,
+      "def": 0.417,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      },
+      "aposta": null
+    },
+    {
+      "fixture": 1492474,
+      "data": "2026-11-29T19:00:00+00:00",
+      "liga": "Brasileirao",
+      "jogo": "Coritiba - Flamengo",
+      "jogos_tabela": 36,
+      "amostra_fraca": false,
+      "atq": 0.541,
+      "def": -0.192,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1492479,
+      "data": "2026-11-29T19:00:00+00:00",
+      "liga": "Brasileirao",
+      "jogo": "Vitoria - Santos",
+      "jogos_tabela": 36,
+      "amostra_fraca": false,
+      "atq": -0.071,
+      "def": -0.192,
+      "zona": null
+    },
+    {
+      "fixture": 1552239,
+      "data": "2026-11-29T19:00:00+00:00",
+      "liga": "Eredivisie",
+      "jogo": "NEC Nijmegen - Twente",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": 0.217,
+      "def": 0.719,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.09,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.22,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1550209,
+      "data": "2026-11-29T19:45:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Como - Juventus",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 0.113,
+      "def": 1.191,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.1,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.24,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1552833,
+      "data": "2026-11-29T19:45:00+00:00",
+      "liga": "Ligue 1",
+      "jogo": "Lyon - Monaco",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": -0.263,
+      "def": 1.345,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.09,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.23,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1570471,
+      "data": "2026-11-29T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Real Sociedad - Sevilla",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": 0.236,
+      "def": -0.626,
+      "zona": null
+    },
+    {
+      "fixture": 1575549,
+      "data": "2026-11-29T20:30:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "FC Porto - Sporting CP",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": 2.034,
+      "def": -0.887,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": {
+          "casa": "Bet365",
+          "odd": 1.83,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1492473,
+      "data": "2026-11-29T21:30:00+00:00",
+      "liga": "Brasileirao",
+      "jogo": "Corinthians - Gremio",
+      "jogos_tabela": 36,
+      "amostra_fraca": false,
+      "atq": -0.404,
+      "def": 0.558,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "mediana de 3",
+          "odd": 1.08,
+          "preferida": false
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.11,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1492476,
+      "data": "2026-11-29T21:30:00+00:00",
+      "liga": "Brasileirao",
+      "jogo": "Internacional - RB Bragantino",
+      "jogos_tabela": 36,
+      "amostra_fraca": false,
+      "atq": -0.237,
+      "def": 0.391,
+      "zona": null
+    },
+    {
+      "fixture": 1492477,
+      "data": "2026-11-29T21:30:00+00:00",
+      "liga": "Brasileirao",
+      "jogo": "Mirassol - Atletico Paranaense",
+      "jogos_tabela": 36,
+      "amostra_fraca": false,
+      "atq": -0.015,
+      "def": 0.002,
+      "zona": null
+    },
+    {
+      "fixture": 1492470,
+      "data": "2026-11-29T22:30:00+00:00",
+      "liga": "Brasileirao",
+      "jogo": "Atletico-MG - Vasco DA Gama",
+      "jogos_tabela": 36,
+      "amostra_fraca": false,
+      "atq": -0.098,
+      "def": 0.169,
+      "zona": null
+    }
+  ]
+}

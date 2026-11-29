@@ -1,0 +1,1905 @@
+{
+  "date": "2026-11-28",
+  "units": "stakes",
+  "curated_tips": {
+    "tips": [
+      {
+        "market": "over25",
+        "marketLabel": "Mais/menos 2.5 golos",
+        "pick": "Mais de 2.5 golos",
+        "fixtureId": 1564431,
+        "home": {
+          "name": "Luton",
+          "logo": "https://media.api-sports.io/football/teams/1359.png"
+        },
+        "away": {
+          "name": "Oxford United",
+          "logo": "https://media.api-sports.io/football/teams/1338.png"
+        },
+        "match": "Luton vs Oxford United",
+        "league": "League One (Inglaterra), 17.ª jornada",
+        "leagueId": 41,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/41.png",
+        "kickoff": "2026-11-28T15:00:00Z",
+        "odds": 1.62,
+        "bookmaker": "Bet365",
+        "score": 76,
+        "stake": 0.5,
+        "context_depth": "partial",
+        "modelo": "gap",
+        "gap": {
+          "pressao": 41.4,
+          "prob_modelo": 0.652,
+          "prob_mercado": 0.588,
+          "valor": 0.056
+        },
+        "tese": "Quinto contra terceiro da League One, duas equipas que marcam dos dois lados. O Luton em casa marca 1,71 por jogo e só ficou em branco uma vez em sete; o Oxford fora marca 1,83 por jogo, não ficou em branco em nenhuma das seis deslocações e deixa criar muito (1,69 de golos esperados contra). Nos últimos dez em casa o Luton teve mais de 2.5 em sete e ambas marcam em oito. Os últimos cinco encontros oficiais entre os dois deram todos três golos ou mais. O que pesa contra: o Oxford fechou o último mês com vários jogos curtos (1-0, 2-0, 1-1) e não há notícias de equipa publicadas para confirmar as baixas; por isso fica na meia stake de sempre neste mercado.",
+        "factors": [
+          "FootyStats, League One 2026/27: Luton em casa (n=7) 4V 2E 1D, 1,71 marcados e 1,00 sofridos, xG 1,72 a favor e 1,15 contra, ambas marcam 71%, em branco 14%; Oxford fora (n=6) 3V 2E 1D, 1,83 marcados e 1,17 sofridos, xG 1,59 a favor e 1,69 contra, ambas marcam 83%, em branco 0%",
+          "SportsGambler, últimos 10 da liga: Luton mais de 2.5 em 7/10 em casa e ambas marcam 8/10 em casa, 2,8 golos por jogo em casa; Oxford mais de 2.5 em 5/10 fora, ambas marcam 6/10 fora, 2,7 golos por jogo fora",
+          "H2H oficial (API), últimos 5: Oxford 3-2 Luton (Championship, 01/2025), Luton 2-2 Oxford (Championship, 10/2024), Luton 3-1 (League One, 2019), Oxford 1-2 (League One, 2018), Luton 2-3 (EFL Trophy, 2017) — 5/5 com mais de 2.5",
+          "Forma API, últimos 7 oficiais: Luton 2-1 (fora), 3-0 (Trophy), 2-0 (Taça), 1-1 (fora), 2-0 (fora), 3-1, 2-1 — mais de 2.5 em 4/7; Oxford 2-1 (Trophy), 4-3, 4-0 (Trophy), 0-1 (Taça), 2-0, 1-1 (fora), 1-0 — mais de 2.5 em 3/7",
+          "Modelo de golos: 65,2% para mais de 2.5 contra 58,8% do mercado; Bet365 1.62 (valor +5,6% no ficheiro), Pinnacle 1.62, 1xBet 1.59, Marathonbet 1.59",
+          "Baixas: a API não lista nenhuma; o SportsGambler não publicou a secção de baixas e a pesquisa aberta só trouxe antevisões de 2015-2025 — uma fonte só, por isso partial",
+          "Terceiros: footballpredictions.com mais de 2.5 (1.62); SportsGambler vai no Luton vence (1.73) e dá o mais de 2.5 a 1.55; FootyStats 62% para mais de 2.5 e 77% para ambas marcam"
+        ],
+        "sources": [
+          "API-Football — /fixtures (last 7), /fixtures/headtohead, /injuries?fixture=1564431, /odds?fixture=1564431 (todas as casas)",
+          "golos/previsoes/2026-11-28.json (modelo de golos)",
+          "SportsGambler — luton-vs-oxford-prediction-lineups-odds-2026-11-28 (forma e golos; sem secção de baixas)",
+          "FootyStats — oxford-united-fc-vs-luton-town-fc-h2h-stats (splits casa/fora 2026/27)",
+          "footballpredictions.com — betting-tips 28-11-2026",
+          "Pesquisa aberta (team news Luton v Oxford) — sem notícias desta jornada"
+        ],
+        "odd_nossa": 1.62,
+        "justo_gravado_em": "2026-11-28T07:18:00.153Z",
+        "odd_justa_ref": 1.67,
+        "prob_justa": 0.5987,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "5:over 2.5",
+        "ev_justo": -0.0301,
+        "justo_at": "2026-11-28T05:16:15+00:00",
+        "clv_api": 0.0299,
+        "fecho_idade_min": 110,
+        "odd_fecho_ref": 1.573,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-11-28T13:10:19+00:00",
+        "fecho_aproximado": false,
+        "clv": 0.0299,
+        "result": "GREEN",
+        "hit": true,
+        "return": 0.81,
+        "pnl": 0.31,
+        "final_score": "2-2",
+        "note": "Luton 2-2 Oxford United: quatro golos, mais de 2.5 certo."
+      }
+    ],
+    "accumulators": [
+      {
+        "label": "curto",
+        "score": 65,
+        "stake": 0.5,
+        "combined_odds": 2.74,
+        "selections": [
+          {
+            "sport": "football",
+            "fixtureId": 1551153,
+            "match": "Botev Vratsa vs Ludogorets",
+            "league": "First League (Bulgária), 16.ª jornada",
+            "leagueId": 172,
+            "kickoff": "2026-11-28T13:15:00Z",
+            "bookmaker": "1xBet",
+            "pick": "Ludogorets vence",
+            "odds": 1.44,
+            "score": 65,
+            "tese": "O Ludogorets ganhou os últimos cinco ao Botev Vratsa, que não ganha um jogo da liga há cinco.",
+            "factors": [
+              "H2H oficial (API), últimos 5: 2-1, 2-0, 1-0 fora, 2-0 (Taça), 1-0 fora (Taça) — 5/5 vitórias do Ludogorets",
+              "Forma API, últimos 5 oficiais: 1-0, 2-2, 3-0 fora, 0-2 fora, 3-0 fora (Taça) — 3/5 vitórias",
+              "Botev Vratsa, últimos 5 da liga (API): 1-1, 1-2, 0-1, 1-1, 0-1 — nenhuma vitória",
+              "Baixas: nenhuma listada na API",
+              "Preço: 1xBet 1.44, Bet365 1.45, Pinnacle 1.45"
+            ],
+            "odd_nossa": 1.44,
+            "justo_gravado_em": "2026-11-28T07:18:00.158Z",
+            "odd_justa_ref": 1.484,
+            "prob_justa": 0.6736,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:away",
+            "ev_justo": -0.0299,
+            "justo_at": "2026-11-28T02:57:24+00:00",
+            "clv_api": -0.0144,
+            "fecho_idade_min": 43,
+            "odd_fecho_ref": 1.461,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-11-28T12:32:16+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0144,
+            "result": "PENDING",
+            "final_score": null,
+            "nota_leg": "API-Football devolve NS (jogo sem resultado), sem resultado verificavel"
+          },
+          {
+            "sport": "football",
+            "fixtureId": 1562131,
+            "match": "Crusaders FC vs Linfield",
+            "league": "Premiership (Irlanda do Norte), 18.ª jornada",
+            "leagueId": 408,
+            "kickoff": "2026-11-28T14:00:00Z",
+            "bookmaker": "1xBet",
+            "pick": "Linfield vence",
+            "odds": 1.26,
+            "score": 65,
+            "tese": "O Linfield ganhou os últimos cinco ao Crusaders e quatro dos últimos cinco oficiais; o Crusaders ganhou um dos últimos cinco.",
+            "factors": [
+              "H2H oficial (API), últimos 5: 1-0, 1-0 fora, 4-0, 1-0, 3-1 — 5/5 vitórias do Linfield",
+              "Forma API, últimos 5 oficiais: 1-0 fora (Taça da Liga), 5-0, 3-0 fora, 3-0, 1-1 — 4/5 vitórias",
+              "Crusaders, últimos 5 oficiais (API): 1-3, 1-1, 0-1, 4-1, 0-5",
+              "Baixas: nenhuma listada na API",
+              "Preço: 1xBet 1.26, Bet365 1.27, Pinnacle 1.30"
+            ],
+            "odd_nossa": 1.26,
+            "justo_gravado_em": "2026-11-28T07:18:00.159Z",
+            "odd_justa_ref": 1.324,
+            "prob_justa": 0.7555,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:away",
+            "ev_justo": -0.0481,
+            "justo_at": "2026-11-28T03:39:13+00:00",
+            "clv_api": -0.0555,
+            "fecho_idade_min": 54,
+            "odd_fecho_ref": 1.334,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-11-28T13:06:15+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0555,
+            "result": "GREEN",
+            "final_score": "0-3"
+          },
+          {
+            "sport": "football",
+            "fixtureId": 1505572,
+            "match": "Colo Colo vs D. La Serena",
+            "league": "Primera División (Chile), 29.ª jornada",
+            "leagueId": 265,
+            "kickoff": "2026-11-28T23:30:00Z",
+            "bookmaker": "1xBet",
+            "pick": "Colo Colo vence",
+            "odds": 1.51,
+            "score": 65,
+            "tese": "O Colo Colo ganhou quatro dos últimos cinco à La Serena e quatro dos últimos cinco oficiais, três deles em casa com três golos ou mais.",
+            "factors": [
+              "H2H oficial (API), últimos 5: 4-2 fora, 2-1, 3-1 fora, 3-0, 1-1 fora — 4/5 vitórias do Colo Colo",
+              "Forma API, últimos 5 oficiais (particular com o Racing excluído): 3-0, 2-1 fora, 3-0 (Taça), 6-1, 1-1 fora — 4/5 vitórias",
+              "D. La Serena, últimos 5 oficiais (API): 2-1 fora, 1-0, 0-0 fora, 3-1, 2-3 fora — está em boa forma, é o ponto fraco da perna",
+              "Baixas: nenhuma listada na API",
+              "Preço: 1xBet 1.51, Bet365 1.60, Pinnacle 1.59"
+            ],
+            "odd_nossa": 1.51,
+            "justo_gravado_em": "2026-11-28T07:18:00.159Z",
+            "odd_justa_ref": 1.628,
+            "prob_justa": 0.6142,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": -0.0726,
+            "justo_at": "2026-11-28T06:01:51+00:00",
+            "clv_api": -0.1317,
+            "fecho_idade_min": 197,
+            "odd_fecho_ref": 1.739,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-11-28T20:13:14+00:00",
+            "fecho_aproximado": true,
+            "clv": -0.1317,
+            "result": "RED",
+            "final_score": "2-2"
+          }
+        ],
+        "notes": "Três vitórias, todas na 1xBet, de três países diferentes (Bulgária, Irlanda do Norte, Chile). Nenhuma de ambas marcam. A perna mais fraca é a do Colo Colo, porque a La Serena chega em boa forma.",
+        "result": "RED",
+        "return": 0,
+        "pnl": -0.5,
+        "note": "Perdeu: Colo Colo vence 2-2 (empate). Linfield ganhou 0-3 a Crusaders. A perna do Botev Vratsa-Ludogorets ficou sem resultado na API (NS), mas o bilhete ja estava perdido."
+      }
+    ],
+    "summary": {
+      "total": 1,
+      "green": 1,
+      "red": 0,
+      "hit_rate": 100,
+      "total_stake": 0.5,
+      "total_return": 0.81,
+      "pnl": 0.31,
+      "roi_pct": 62,
+      "accumulators_total": 1,
+      "accumulators_green": 0,
+      "accumulators_red": 1,
+      "accumulators_stake": 0.5,
+      "accumulators_return": 0,
+      "accumulators_pnl": -0.5,
+      "combined_stake": 1,
+      "combined_return": 0.81,
+      "combined_pnl": -0.19,
+      "combined_roi_pct": -19
+    },
+    "sombra": [
+      {
+        "market": "favorites",
+        "marketLabel": "Vitória",
+        "pick": "Nice vence",
+        "fixtureId": 1552834,
+        "home": {
+          "name": "Nice",
+          "logo": "https://media.api-sports.io/football/teams/84.png"
+        },
+        "away": {
+          "name": "Estac Troyes",
+          "logo": "https://media.api-sports.io/football/teams/110.png"
+        },
+        "match": "Nice vs Estac Troyes",
+        "league": "Ligue 1 (França), 12.ª jornada",
+        "leagueId": 61,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/61.png",
+        "kickoff": "2026-11-28T19:45:00Z",
+        "odds": 1.7,
+        "bookmaker": "Bet365",
+        "score": 66,
+        "stake": 0,
+        "shadow": true,
+        "stake_proposta": 0.5,
+        "context_depth": "partial",
+        "motivo_sombra": "Score 66, abaixo do piso de 75: o Nice em casa concede mais golos esperados do que cria, o preço está no justo (Pinnacle 1.71) e as baixas na defesa do Nice não batem entre fontes.",
+        "tese": "O Nice recebe um Troyes recém-promovido que fora quase não marca: 0,40 golos por jogo e em branco em quatro das cinco deslocações. O Nice ganhou três dos últimos cinco da liga e só perdeu com o PSG e o Lyon. Mas em casa está longe de mandar: cria 1,23 golos esperados e concede 1,56, e ganhou três dos seis jogos em casa. O preço já diz isso e não há valor; fica em registo.",
+        "factors": [
+          "FootyStats, Ligue 1 2026/27: Nice em casa (n=6) 3V 2E 1D, 2,00 marcados e 1,33 sofridos, xG 1,23 a favor e 1,56 contra; Troyes fora (n=5) 1V 1E 3D, 0,40 marcados e 1,20 sofridos, em branco 80%",
+          "SportsGambler, últimos 5 da liga: Nice 2-3 PSG, 2-0 em Angers, 5-2 Rennes, 2-1 em Brest, 1-2 em Lyon; Troyes 3-1 Le Havre, 0-1 no PSG, 2-0 Le Mans, 0-0 em Toulouse, 1-3 Lens",
+          "H2H oficial (API), últimos 5 da Ligue 1: 1-0 fora (2023), 3-2, 1-0, 0-1 fora, 2-0 fora (2018) — 4/5 do Nice",
+          "Baixas: API Abergel, Mendy, Bombito no Nice e Donkor, Gozzi, Kone, Titi no Troyes; SportsGambler Abergel, Mendy, Abdelmonem no Nice e Gozzi no Troyes — batem Abergel, Mendy e Gozzi; Bombito e Abdelmonem (defesas) não",
+          "Preço: Bet365 1.70, 1xBet 1.69, Pinnacle 1.71; terceiros: SportsGambler Nice vence (1.65), footballpredictions menos de 2.5 e ambas marcam não, FootyStats 50% para o Nice"
+        ],
+        "sources": [
+          "API-Football — /fixtures, /fixtures/headtohead, /injuries?fixture=1552834, /odds",
+          "SportsGambler — nice-vs-troyes-prediction-lineups-odds-2026-11-28",
+          "FootyStats — ogc-nice-cote-dazur-vs-esperance-sportive-troyes-aube-champagne-h2h-stats",
+          "footballpredictions.com — betting-tips 28-11-2026"
+        ],
+        "odd_nossa": 1.7,
+        "justo_gravado_em": "2026-11-28T07:18:00.156Z",
+        "odd_justa_ref": 1.742,
+        "prob_justa": 0.5742,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "1:home",
+        "ev_justo": -0.0239,
+        "justo_at": "2026-11-28T04:43:20+00:00",
+        "clv_api": -0.0513,
+        "fecho_idade_min": 105,
+        "odd_fecho_ref": 1.792,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-11-28T18:00:28+00:00",
+        "fecho_aproximado": false,
+        "clv": -0.0513,
+        "result": "GREEN",
+        "hit": true,
+        "final_score": "4-1",
+        "return": 0,
+        "pnl": 0,
+        "note": "Nice 4-1 Troyes: o Nice venceu, em sombra."
+      }
+    ],
+    "sombra_summary": {
+      "total": 1,
+      "green": 1,
+      "red": 0,
+      "push": 0,
+      "pending": 0,
+      "pnl_se_apostadas": 0.7,
+      "curto_vence": {
+        "total": 1,
+        "green": 0,
+        "red": 1,
+        "iguais": 1,
+        "pnl_se_apostado": -1
+      },
+      "corvo": {
+        "total": 1,
+        "green": 0,
+        "red": 1,
+        "pnl_se_apostado": -1
+      }
+    },
+    "sombra_accumulators": [
+      {
+        "label": "curto-vence",
+        "score": 65,
+        "stake": 0,
+        "shadow": true,
+        "igual_ao_real": true,
+        "combined_odds": 2.74,
+        "selections": [
+          {
+            "sport": "football",
+            "fixtureId": 1551153,
+            "match": "Botev Vratsa vs Ludogorets",
+            "league": "First League (Bulgária), 16.ª jornada",
+            "leagueId": 172,
+            "kickoff": "2026-11-28T13:15:00Z",
+            "bookmaker": "1xBet",
+            "pick": "Ludogorets vence",
+            "odds": 1.44,
+            "score": 65,
+            "tese": "O Ludogorets ganhou os últimos cinco ao Botev Vratsa, que não ganha um jogo da liga há cinco.",
+            "factors": [
+              "H2H oficial (API), últimos 5: 2-1, 2-0, 1-0 fora, 2-0 (Taça), 1-0 fora (Taça) — 5/5 vitórias do Ludogorets",
+              "Forma API, últimos 5 oficiais: 1-0, 2-2, 3-0 fora, 0-2 fora, 3-0 fora (Taça) — 3/5 vitórias",
+              "Botev Vratsa, últimos 5 da liga (API): 1-1, 1-2, 0-1, 1-1, 0-1 — nenhuma vitória",
+              "Baixas: nenhuma listada na API",
+              "Preço: 1xBet 1.44, Bet365 1.45, Pinnacle 1.45"
+            ],
+            "odd_nossa": 1.44,
+            "justo_gravado_em": "2026-11-28T07:18:00.160Z",
+            "odd_justa_ref": 1.484,
+            "prob_justa": 0.6736,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:away",
+            "ev_justo": -0.0299,
+            "justo_at": "2026-11-28T02:57:24+00:00",
+            "clv_api": -0.0144,
+            "fecho_idade_min": 43,
+            "odd_fecho_ref": 1.461,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-11-28T12:32:16+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0144,
+            "result": "PENDING",
+            "final_score": null,
+            "nota_leg": "API-Football devolve NS (jogo sem resultado), sem resultado verificavel"
+          },
+          {
+            "sport": "football",
+            "fixtureId": 1562131,
+            "match": "Crusaders FC vs Linfield",
+            "league": "Premiership (Irlanda do Norte), 18.ª jornada",
+            "leagueId": 408,
+            "kickoff": "2026-11-28T14:00:00Z",
+            "bookmaker": "1xBet",
+            "pick": "Linfield vence",
+            "odds": 1.26,
+            "score": 65,
+            "tese": "O Linfield ganhou os últimos cinco ao Crusaders e quatro dos últimos cinco oficiais; o Crusaders ganhou um dos últimos cinco.",
+            "factors": [
+              "H2H oficial (API), últimos 5: 1-0, 1-0 fora, 4-0, 1-0, 3-1 — 5/5 vitórias do Linfield",
+              "Forma API, últimos 5 oficiais: 1-0 fora (Taça da Liga), 5-0, 3-0 fora, 3-0, 1-1 — 4/5 vitórias",
+              "Crusaders, últimos 5 oficiais (API): 1-3, 1-1, 0-1, 4-1, 0-5",
+              "Baixas: nenhuma listada na API",
+              "Preço: 1xBet 1.26, Bet365 1.27, Pinnacle 1.30"
+            ],
+            "odd_nossa": 1.26,
+            "justo_gravado_em": "2026-11-28T07:18:00.160Z",
+            "odd_justa_ref": 1.324,
+            "prob_justa": 0.7555,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:away",
+            "ev_justo": -0.0481,
+            "justo_at": "2026-11-28T03:39:13+00:00",
+            "clv_api": -0.0555,
+            "fecho_idade_min": 54,
+            "odd_fecho_ref": 1.334,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-11-28T13:06:15+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0555,
+            "result": "GREEN",
+            "final_score": "0-3"
+          },
+          {
+            "sport": "football",
+            "fixtureId": 1505572,
+            "match": "Colo Colo vs D. La Serena",
+            "league": "Primera División (Chile), 29.ª jornada",
+            "leagueId": 265,
+            "kickoff": "2026-11-28T23:30:00Z",
+            "bookmaker": "1xBet",
+            "pick": "Colo Colo vence",
+            "odds": 1.51,
+            "score": 65,
+            "tese": "O Colo Colo ganhou quatro dos últimos cinco à La Serena e quatro dos últimos cinco oficiais, três deles em casa com três golos ou mais.",
+            "factors": [
+              "H2H oficial (API), últimos 5: 4-2 fora, 2-1, 3-1 fora, 3-0, 1-1 fora — 4/5 vitórias do Colo Colo",
+              "Forma API, últimos 5 oficiais (particular com o Racing excluído): 3-0, 2-1 fora, 3-0 (Taça), 6-1, 1-1 fora — 4/5 vitórias",
+              "D. La Serena, últimos 5 oficiais (API): 2-1 fora, 1-0, 0-0 fora, 3-1, 2-3 fora — está em boa forma, é o ponto fraco da perna",
+              "Baixas: nenhuma listada na API",
+              "Preço: 1xBet 1.51, Bet365 1.60, Pinnacle 1.59"
+            ],
+            "odd_nossa": 1.51,
+            "justo_gravado_em": "2026-11-28T07:18:00.160Z",
+            "odd_justa_ref": 1.628,
+            "prob_justa": 0.6142,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": -0.0726,
+            "justo_at": "2026-11-28T06:01:51+00:00",
+            "clv_api": -0.1317,
+            "fecho_idade_min": 197,
+            "odd_fecho_ref": 1.739,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-11-28T20:13:14+00:00",
+            "fecho_aproximado": true,
+            "clv": -0.1317,
+            "result": "RED",
+            "final_score": "2-2"
+          }
+        ],
+        "notes": "Igual ao curto real: as três pernas já são vitórias, não há nada para trocar.",
+        "result": "RED",
+        "return": 0,
+        "pnl": 0,
+        "pnl_se_apostado": -1,
+        "note": "Perdeu: Colo Colo vence 2-2 (empate). Linfield ganhou 0-3 a Crusaders. A perna do Botev Vratsa-Ludogorets ficou sem resultado na API (NS), mas o bilhete ja estava perdido."
+      },
+      {
+        "label": "corvo",
+        "score": 70,
+        "stake": 0,
+        "shadow": true,
+        "combined_odds": 1.78,
+        "selections": [
+          {
+            "sport": "football",
+            "fixtureId": 1570470,
+            "match": "Real Madrid vs Alaves",
+            "league": "La Liga (Espanha), 14.ª jornada",
+            "leagueId": 140,
+            "kickoff": "2026-11-28T20:00:00Z",
+            "bookmaker": "Marathonbet",
+            "pick": "Real Madrid vence e menos de 5.5 golos",
+            "odds": 1.41,
+            "score": 70,
+            "tese": "O Real Madrid ganhou os últimos cinco ao Alavés, todos com cinco golos ou menos, e ganhou os últimos cinco oficiais.",
+            "factors": [
+              "H2H oficial (API), últimos 5: 2-1, 2-1 fora, 1-0 fora, 3-2, 5-0 — 5/5 vitória e menos de 5.5",
+              "Forma API, últimos 5 oficiais: 5-1 (PSV), 2-1, 3-0 fora, 3-2 fora, 3-0 fora — 5/5 vitórias, 4/5 com menos de 5.5",
+              "Baixas: API Alexander-Arnold, Asencio, Endrick, Rodrygo; SportsGambler Asencio e Endrick — batem em dois; Mbappé, Vinícius e Bellingham no onze provável do SportsGambler",
+              "Preço Marathonbet: vitória 1.16, vitória e menos de 5.5 a 1.41"
+            ],
+            "odd_nossa": 1.41,
+            "justo_gravado_em": "2026-11-28T07:18:00.163Z",
+            "odd_justa_ref": 1.464,
+            "prob_justa": 0.6828,
+            "fonte_justa": "Pinnacle Poisson",
+            "mercado_ref": "poisson Home/under 5.5",
+            "ev_justo": -0.0372,
+            "justo_at": "2026-11-28T05:26:19+00:00",
+            "clv_api": -0.0467,
+            "fecho_idade_min": 120,
+            "odd_fecho_ref": 1.479,
+            "fonte_fecho": "Pinnacle Poisson",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-11-28T18:00:29+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0467,
+            "result": "RED",
+            "final_score": "1-2"
+          },
+          {
+            "sport": "football",
+            "fixtureId": 1576246,
+            "match": "Hertha BSC vs Karlsruher SC",
+            "league": "2. Bundesliga (Alemanha), 13.ª jornada",
+            "leagueId": 79,
+            "kickoff": "2026-11-28T12:00:00Z",
+            "bookmaker": "Marathonbet",
+            "pick": "Hertha BSC marca mais de 1.5 golos",
+            "odds": 1.26,
+            "score": 72,
+            "tese": "O Hertha ganhou os últimos cinco oficiais e marcou dois ou mais em quatro; marcou dois ou mais em quatro dos últimos cinco com o Karlsruhe.",
+            "factors": [
+              "H2H oficial (API), golos do Hertha nos últimos 5: 2, 0, 3, 3, 2 — 4/5 com 2+",
+              "Forma API, últimos 5 oficiais: 4-0 fora, 2-1, 3-0 fora, 2-0 fora (Taça), 1-0 — 4/5 com 2+",
+              "SportsGambler: Hertha em casa nos últimos 10 da liga 7V 1E 2D, 1,60 marcados",
+              "Baixas: API nenhuma; SportsGambler Gechter (vermelho) no Hertha e Beifus no Karlsruhe — não batem, os dois são defesas",
+              "Preço Marathonbet: Hertha mais de 1.5 golos 1.26"
+            ],
+            "odd_nossa": 1.26,
+            "justo_gravado_em": "2026-11-28T07:18:00.166Z",
+            "odd_justa_ref": 1.378,
+            "prob_justa": 0.7255,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "16:over 1.5",
+            "ev_justo": -0.0859,
+            "justo_at": "2026-11-28T01:42:20+00:00",
+            "clv_api": -0.1108,
+            "fecho_idade_min": 145,
+            "odd_fecho_ref": 1.417,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-11-28T09:35:26+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.1108,
+            "result": "GREEN",
+            "final_score": "4-0"
+          }
+        ],
+        "notes": "Em sombra desde 10/11, sem stake. Jogos diferentes, nenhum noutro boletim do dia.",
+        "result": "RED",
+        "return": 0,
+        "pnl": 0,
+        "pnl_se_apostado": -1,
+        "note": "Perdeu: Real Madrid vence e menos de 5.5 golos 1-2 (Real Madrid perdeu). Hertha BSC marca mais de 1.5 golos 4-0 certo."
+      }
+    ],
+    "duplo_sombra": {
+      "selections": [],
+      "motivo": "Nenhuma perna de 1.40 a 1.60 chega a 75 com investigação completa: o mais de 2.5 do Luton está a 1.62 na Bet365 e as baixas só têm uma fonte; o Ludogorets (Bet365 1.45) e o Colo Colo (Pinnacle 1.59) só têm a curadoria do curto; o Nice (1.70) está fora da banda e abaixo do piso."
+    }
+  },
+  "btts": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "cards": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "over25": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "corners": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "live_alerts": {
+    "alerts": [
+      {
+        "fixtureId": 1563292,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 13.5 cantos no jogo",
+        "match": "Preston vs Norwich",
+        "league": "Championship",
+        "elapsed": 45,
+        "score": "0-0",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.666,
+        "oddMinima": 1.5,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            0,
+            9
+          ],
+          "amarelos": [
+            2,
+            2
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Norwich teve 79% de bola e já ganhou 9 cantos contra 0 de um Preston todo encolhido lá atrás. Só faltam 5 cantos na 2ª parte, e o Norwich vai ter de carregar para desfazer o 0-0.",
+        "confianca": 66,
+        "probImplicita": 0.6,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T13:17:54+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Player Shots",
+              "linha": "-",
+              "lado": "mathias kvistgaarden/over 4.5",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Player Shots",
+              "linha": "-",
+              "lado": "kenny mclean/over 3.5",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "13",
+              "lado": "over",
+              "odd": 1.666
+            },
+            {
+              "mercado": "1st Goal in Interval",
+              "linha": "70",
+              "lado": "yes",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "13.5",
+              "lado": "over",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Away 1st Goal in Interval",
+              "linha": "70",
+              "lado": "no",
+              "odd": 1.666
+            }
+          ]
+        },
+        "sentAt": 1795872048646,
+        "probModeloA": 0.7236,
+        "pushA": 0,
+        "valorA": 0.2056,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.6139,
+        "golos2pB": 1.6108,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "GREEN",
+        "finalHome": 1,
+        "finalAway": 1,
+        "pnl": 0.33299999999999996,
+        "return": 0.833,
+        "resolvedAt": 1795877128064
+      },
+      {
+        "fixtureId": 1584483,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 7.5 cantos no jogo",
+        "match": "Samsunspor vs Gençlerbirliği S.K.",
+        "league": "Süper Lig",
+        "elapsed": 45,
+        "score": "3-0",
+        "homeGoalsAtAlert": 3,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.85,
+        "oddMinima": 1.8,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            3,
+            0
+          ],
+          "amarelos": [
+            3,
+            3
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "Há 3 cantos ao intervalo, todos do Samsunspor, e bastam mais 5 na 2ª parte. Na Süper Lig, nos jogos com dois ou mais golos de diferença e poucos cantos na 1ª parte, saíram 5 ou mais cantos na 2ª parte em 66% das vezes, e o Gençlerbirliği vai ter de ir à frente.",
+        "confianca": 57,
+        "probImplicita": 0.541,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T13:47:47+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Corners",
+              "linha": "7.5",
+              "lado": "over",
+              "odd": 1.85
+            }
+          ]
+        },
+        "sentAt": 1795873788044,
+        "probModeloA": 0.5257,
+        "pushA": 0,
+        "valorA": -0.0275,
+        "aprovaA": false,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.5291,
+        "golos2pB": 1.5956,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": 0.5132,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 3,
+        "finalAway": 1,
+        "pnl": -0.5,
+        "return": 0,
+        "resolvedAt": 1795879467467
+      },
+      {
+        "fixtureId": 1557483,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 12.5 cantos no jogo",
+        "match": "Leeds vs Coventry",
+        "league": "Premier League",
+        "elapsed": 45,
+        "score": "2-0",
+        "homeGoalsAtAlert": 2,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.85,
+        "oddMinima": 1.7,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            7,
+            1
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "Já há 8 cantos (7 do Leeds e 1 do Coventry), por isso bastam 5 na 2ª parte. Na Premier, com dois golos de vantagem ao intervalo, saem 5 ou mais cantos na 2ª parte em cerca de 6 jogos em cada 10.",
+        "confianca": 60,
+        "probImplicita": 0.541,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T15:48:30+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Over/Under Line",
+              "linha": "3.5",
+              "lado": "under",
+              "odd": 1.85
+            },
+            {
+              "mercado": "Asian Corners",
+              "linha": "12.5",
+              "lado": "over",
+              "odd": 1.85
+            }
+          ]
+        },
+        "sentAt": 1795880990773,
+        "probModeloA": 0.5936,
+        "pushA": 0,
+        "valorA": 0.0981,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.7832,
+        "golos2pB": 1.6344,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 3,
+        "finalAway": 0,
+        "pnl": -0.5,
+        "return": 0,
+        "resolvedAt": 1795886173367
+      },
+      {
+        "fixtureId": 1556712,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Aberdeen marca na 2ª parte",
+        "match": "Aberdeen vs Dundee",
+        "league": "Premiership",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.533,
+        "oddMinima": 1.5,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            7,
+            2
+          ],
+          "amarelos": [
+            0,
+            2
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Aberdeen tem 1.8 de xG contra 0.34, 66% de bola e 7 cantos contra 2, e ainda falhou um penálti. Ganha só por 1-0 e o Dundee quase não sai, por isso o segundo golo deve aparecer.",
+        "confianca": 68,
+        "probImplicita": 0.652,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T15:48:13+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Home Team Score a Goal (2nd Half)",
+              "linha": "-",
+              "lado": "yes",
+              "odd": 1.533
+            },
+            {
+              "mercado": "Home Team Goals",
+              "linha": "1.5",
+              "lado": "over",
+              "odd": 1.533
+            },
+            {
+              "mercado": "Race to the 9th corner?",
+              "linha": "-",
+              "lado": "1",
+              "odd": 1.533
+            }
+          ]
+        },
+        "sentAt": 1795880991701,
+        "probModeloA": 0.7016,
+        "pushA": 0,
+        "valorA": 0.0756,
+        "aprovaA": true,
+        "probModeloB": 0.6212,
+        "pushB": 0,
+        "valorB": -0.0477,
+        "aprovaB": false,
+        "golos2pA": 1.7204,
+        "golos2pB": 1.7048,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 0,
+        "pnl": 0.26649999999999996,
+        "return": 0.7665,
+        "resolvedAt": 1795886173367
+      },
+      {
+        "fixtureId": 1563296,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 5 cantos na 2ª parte",
+        "match": "West Brom vs Bristol City",
+        "league": "Championship",
+        "elapsed": 45,
+        "score": "0-0",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.952,
+        "oddMinima": 1.75,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            6,
+            1
+          ],
+          "amarelos": [
+            0,
+            2
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O West Brom já ganhou 6 cantos contra 1, com 71% de bola, e o Bristol City fica com dez para a 2ª parte toda depois da expulsão do Eissat no fim da 1ª. Vai ser ataque contra defesa encostada, e o 6.º canto da 2ª parte é o que se pede.",
+        "confianca": 57,
+        "probImplicita": 0.512,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T15:50:27+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Total Corners (3way) (2nd Half)",
+              "linha": "5",
+              "lado": "over",
+              "odd": 1.952
+            }
+          ]
+        },
+        "sentAt": 1795881210261,
+        "probModeloA": 0.5158,
+        "pushA": 0.1578,
+        "valorA": 0.1646,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.492,
+        "golos2pB": 1.4664,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": 0.4682,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 1,
+        "finalAway": 0,
+        "pnl": 0.476,
+        "return": 0.976,
+        "resolvedAt": 1795886173367
+      },
+      {
+        "fixtureId": 1563287,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Bolton vence o jogo",
+        "match": "Birmingham vs Bolton",
+        "league": "Championship",
+        "elapsed": 45,
+        "score": "1-1",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 1,
+        "odds": 2,
+        "oddMinima": 1.95,
+        "precoAoVivo": true,
+        "tipo": "resultado",
+        "aoIntervalo": {
+          "cantos": [
+            1,
+            3
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            1,
+            0
+          ]
+        },
+        "padrao": "contra",
+        "stake": 0.5,
+        "contraFavorito": true,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Birmingham joga com dez desde os 28 minutos, por vermelho ao guarda-redes, e o Bolton já mandava no jogo: 12 remates contra 2 e 5 à baliza contra 1. Tem a 2ª parte inteira com mais um para desfazer o 1-1.",
+        "confianca": 52,
+        "probImplicita": 0.5,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T15:50:09+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "2-Way Handicap",
+              "linha": "-0.5",
+              "lado": "away",
+              "odd": 2
+            },
+            {
+              "mercado": "Player Shots",
+              "linha": "-",
+              "lado": "josh sheehan/over 4.5",
+              "odd": 2
+            },
+            {
+              "mercado": "Match Goals",
+              "linha": "3.5",
+              "lado": "over",
+              "odd": 2
+            },
+            {
+              "mercado": "Race to the 7th corner?",
+              "linha": "-",
+              "lado": "neither",
+              "odd": 2
+            },
+            {
+              "mercado": "Fulltime Result",
+              "linha": "-",
+              "lado": "away",
+              "odd": 2
+            },
+            {
+              "mercado": "Total Cards",
+              "linha": "4.5",
+              "lado": "over",
+              "odd": 2
+            }
+          ]
+        },
+        "sentAt": 1795881210974,
+        "probModeloA": 0.4104,
+        "pushA": 0,
+        "valorA": -0.1793,
+        "aprovaA": false,
+        "probModeloB": 0.163,
+        "pushB": 0,
+        "valorB": -0.6741,
+        "aprovaB": false,
+        "golos2pA": 1.4025,
+        "golos2pB": 1.7686,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": true,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 4,
+        "pnl": 0.5,
+        "return": 1,
+        "resolvedAt": 1795886173367
+      },
+      {
+        "fixtureId": 1563297,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 12 cantos no jogo",
+        "match": "West Ham vs Stoke City",
+        "league": "Championship",
+        "elapsed": 45,
+        "score": "0-0",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.8,
+        "oddMinima": 1.6,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            5,
+            2
+          ],
+          "amarelos": [
+            1,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "Já se viram 7 cantos e o West Ham tem 63% de bola contra uma Stoke fechada atrás. Com 0-0 a equipa da casa vai carregar, e na Championship com este cenário saem 5 ou mais cantos na 2ª parte em 70% dos jogos (com 5 o dinheiro volta, com 6 ou mais ganha).",
+        "confianca": 52,
+        "probImplicita": 0.556,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T15:54:19+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "2-Way Handicap",
+              "linha": "0.5",
+              "lado": "away",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "12.5",
+              "lado": "over",
+              "odd": 1.8
+            },
+            {
+              "mercado": "1st Goal in Interval",
+              "linha": "70",
+              "lado": "yes",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "12",
+              "lado": "over",
+              "odd": 1.8
+            },
+            {
+              "mercado": "3-Way Handicap",
+              "linha": "1",
+              "lado": "away",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Match Goals",
+              "linha": "1.5",
+              "lado": "under",
+              "odd": 1.8
+            }
+          ]
+        },
+        "sentAt": 1795881379444,
+        "probModeloA": 0.5023,
+        "pushA": 0.1594,
+        "valorA": 0.0637,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.4325,
+        "golos2pB": 1.4675,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": true,
+          "odd170": false
+        },
+        "result": "PUSH",
+        "finalHome": 1,
+        "finalAway": 0,
+        "pnl": 0,
+        "return": 0.5,
+        "resolvedAt": 1795886173367
+      },
+      {
+        "fixtureId": 1575552,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 10.5 cantos no jogo",
+        "match": "Moreirense vs Santa Clara",
+        "league": "Primeira Liga",
+        "elapsed": 45,
+        "score": "0-1",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 1,
+        "odds": 1.8,
+        "oddMinima": 1.75,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            1,
+            5
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "Já há 6 cantos (1-5) e o Moreirense perde em casa com um autogolo, por isso vai ter de carregar na 2ª parte. Bastam 5 cantos até ao fim, e na Primeira Liga isso aconteceu em cerca de 6 jogos em cada 10 com um resultado assim.",
+        "confianca": 58,
+        "probImplicita": 0.556,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T16:17:36+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Handicap",
+              "linha": "0",
+              "lado": "home",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Away Team Goals",
+              "linha": "1.5",
+              "lado": "under",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "10",
+              "lado": "over",
+              "odd": 1.8
+            },
+            {
+              "mercado": "2nd Goal in Interval",
+              "linha": "70",
+              "lado": "no",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Home Team Score a Goal (2nd Half)",
+              "linha": "-",
+              "lado": "yes",
+              "odd": 1.8
+            },
+            {
+              "mercado": "How many goals will Away Team score?",
+              "linha": "-",
+              "lado": "1",
+              "odd": 1.8
+            }
+          ]
+        },
+        "sentAt": 1795882759048,
+        "probModeloA": 0.5503,
+        "pushA": 0,
+        "valorA": -0.0094,
+        "aprovaA": false,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.4593,
+        "golos2pB": 1.2967,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 0,
+        "finalAway": 2,
+        "pnl": 0.4,
+        "return": 0.9,
+        "resolvedAt": 1795887995287
+      },
+      {
+        "fixtureId": 1561973,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 2.5 golos no jogo",
+        "match": "Austria Vienna vs Wolfsberger AC",
+        "league": "Bundesliga (Áustria)",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 2.2,
+        "oddMinima": 1.95,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            1,
+            1
+          ],
+          "amarelos": [
+            0,
+            2
+          ],
+          "vermelhos": [
+            1,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "golos-mais-de-2026-11-09",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "O Austria Viena ganha 1-0 mas fica com dez desde os 38 minutos, com o Dragović expulso. O Wolfsberger vai ter de carregar e vai deixar espaço atrás, e chegam mais dois golos para isto entrar a 2.20.",
+        "confianca": 51,
+        "probImplicita": 0.455,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T16:46:38+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Over/Under Line",
+              "linha": "2.5",
+              "lado": "over",
+              "odd": 2.2
+            },
+            {
+              "mercado": "Match Goals",
+              "linha": "2.5",
+              "lado": "over",
+              "odd": 2.2
+            }
+          ]
+        },
+        "sentAt": 1795884543986,
+        "probModeloA": 0.4418,
+        "pushA": 0,
+        "valorA": -0.0281,
+        "aprovaA": false,
+        "probModeloB": 0.4534,
+        "pushB": 0,
+        "valorB": -0.0026,
+        "aprovaB": false,
+        "golos2pA": 1.4988,
+        "golos2pB": 1.5336,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": true,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 4,
+        "finalAway": 1,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1795889747409,
+        "pnlSombra": 0.6000000000000001
+      },
+      {
+        "fixtureId": 1494816,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Menos de 13.5 cantos no jogo",
+        "match": "Rosenborg vs Molde",
+        "league": "Eliteserien",
+        "elapsed": 45,
+        "score": "1-1",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 1,
+        "odds": 1.666,
+        "oddMinima": 1.4,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            6,
+            0
+          ],
+          "amarelos": [
+            0,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "Já se viram 6 cantos, todos do Rosenborg. Para isto perder têm de sair 8 ou mais na 2ª parte, e em jogos assim saem uns 5.",
+        "confianca": 70,
+        "probImplicita": 0.6,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T17:49:05+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Corners",
+              "linha": "14",
+              "lado": "under",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Home Team Goals",
+              "linha": "2.5",
+              "lado": "under",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "13.5",
+              "lado": "under",
+              "odd": 1.666
+            }
+          ]
+        },
+        "sentAt": 1795888358403,
+        "probModeloA": 0.7708,
+        "pushA": 0,
+        "valorA": 0.2842,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.7396,
+        "golos2pB": 2.1722,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": true,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 1,
+        "pnl": 0.33299999999999996,
+        "return": 0.833,
+        "resolvedAt": 1795893429990
+      },
+      {
+        "fixtureId": 1570466,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 5.5 cantos no jogo",
+        "match": "Elche vs Atletico Madrid",
+        "league": "La Liga",
+        "elapsed": 45,
+        "score": "1-3",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 3,
+        "odds": 2.15,
+        "oddMinima": 1.9,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            1,
+            0
+          ],
+          "amarelos": [
+            0,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "Só houve 1 canto na 1ª parte, mas o Elche perde por dois em casa e vai ter de carregar, e o Atlético deve recuar. Na La Liga, em jogos com dois golos de diferença ao intervalo e poucos cantos, saíram 5 ou mais cantos na 2ª parte em 56% das vezes, e a 2.15 paga bem mais do que isso.",
+        "confianca": 53,
+        "probImplicita": 0.465,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T18:21:05+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Corners",
+              "linha": "5.5",
+              "lado": "over",
+              "odd": 2.15
+            }
+          ]
+        },
+        "sentAt": 1795890208502,
+        "probModeloA": 0.506,
+        "pushA": 0,
+        "valorA": 0.088,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.435,
+        "golos2pB": 1.6553,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": 0.4379,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": true,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 3,
+        "pnl": 0.575,
+        "return": 1.075,
+        "resolvedAt": 1795895168202
+      },
+      {
+        "fixtureId": 1603081,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 11 cantos no jogo (asiático: com 11 devolve)",
+        "match": "Al-Ahli Jeddah vs Al Taawon",
+        "league": "Pro League",
+        "elapsed": 45,
+        "score": "1-1",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 1,
+        "odds": 1.95,
+        "oddMinima": 1.85,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            6,
+            0
+          ],
+          "amarelos": [
+            1,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Al-Ahli já leva 6 cantos contra 0 e 12 remates contra 1, e com o 1-1 vai continuar a carregar na 2ª parte. Faltam 6 cantos para ganhar; com 5 a aposta é devolvida. Nesta liga, empates com golos e 4 a 6 cantos ao intervalo deram 5 ou mais cantos na 2ª parte em 66% dos jogos.",
+        "confianca": 55,
+        "probImplicita": 0.513,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T18:24:04+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Corners",
+              "linha": "11",
+              "lado": "over",
+              "odd": 1.95
+            }
+          ]
+        },
+        "sentAt": 1795890382945,
+        "probModeloA": 0.4217,
+        "pushA": 0.1657,
+        "valorA": -0.0119,
+        "aprovaA": false,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.698,
+        "golos2pB": 1.6839,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": 0.4868,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": true,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 3,
+        "finalAway": 1,
+        "pnl": 0.475,
+        "return": 0.975,
+        "resolvedAt": 1795895168202
+      },
+      {
+        "fixtureId": 1552834,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 16 cantos no jogo (asiático: com 16 cantos devolve)",
+        "match": "Nice vs Estac Troyes",
+        "league": "Ligue 1",
+        "elapsed": 45,
+        "score": "2-1",
+        "homeGoalsAtAlert": 2,
+        "awayGoalsAtAlert": 1,
+        "odds": 2.025,
+        "oddMinima": 1.85,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            6,
+            5
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "Já vão 11 cantos ao intervalo (6 do Nice, 5 do Troyes) e o Troyes tem de ir atrás do empate. Com 6 cantos na 2ª parte ganha, com 5 devolve o dinheiro.",
+        "confianca": 46,
+        "probImplicita": 0.494,
+        "oddAoVivoMercado": {
+          "at": "2026-11-28T20:32:27+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Corners",
+              "linha": "16",
+              "lado": "over",
+              "odd": 2.025
+            }
+          ]
+        },
+        "sentAt": 1795898101389,
+        "probModeloA": 0.3748,
+        "pushA": 0.1664,
+        "valorA": -0.0747,
+        "aprovaA": false,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.7903,
+        "golos2pB": 1.5488,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": 0.4671,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": true,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 4,
+        "finalAway": 1,
+        "pnl": -0.5,
+        "return": 0,
+        "resolvedAt": 1795903291212
+      },
+      {
+        "fixtureId": 1552234,
+        "jogo": "Cambuur vs Sparta Rotterdam",
+        "liga": "Eredivisie",
+        "pais": "Netherlands",
+        "ko": "2026-11-28T20:00:00+00:00",
+        "casa": "Cambuur",
+        "visitante": "Sparta Rotterdam",
+        "pVisitanteMarca": 0.9125,
+        "pCasaMarca": 0.9163,
+        "pRegra": 0.8361,
+        "lambdaFora": 2.436,
+        "lambdaCasa": 2.4806,
+        "foraMarcou": 6,
+        "foraJogos": 6,
+        "casaSofreu": 5,
+        "casaJogos": 7,
+        "taxaLiga": {
+          "casa": 1.75,
+          "fora": 1.892,
+          "n": 118
+        },
+        "odd1xbet": 1.36,
+        "pJustaFormula": 0.6822,
+        "pConsenso": 0.6845,
+        "nCasas": 6,
+        "evFormula": -0.0722,
+        "evConsenso": -0.0691,
+        "oddJusta": 1.47,
+        "fonteJusta": "fórmula",
+        "oddMinima": 1.51,
+        "stake": 0,
+        "semValor": true,
+        "oddsUpdate": "2026-11-28T04:42:15+00:00",
+        "tipo": "manha",
+        "mercado": "ambas sim",
+        "stakeSombra": 0.5,
+        "shadow": true,
+        "sombraMotivo": "ambas-sem-valor",
+        "noticia": {
+          "baixa_grave": false,
+          "quem": [],
+          "resumo": "Não encontrei nenhuma notícia de hoje ou de ontem sobre baixas no ataque do Sparta Rotterdam. As pesquisas só deram jogos antigos e a página do jogo no FCUpdate devolveu 403.",
+          "link": null,
+          "onze_publicado": false,
+          "pesquisas": 2
+        },
+        "saltos": [],
+        "segundaCandidata": {
+          "fixtureId": 1563292,
+          "jogo": "Preston vs Norwich",
+          "ko": "2026-11-28T12:30:00+00:00",
+          "pVisitanteMarca": 0.905,
+          "pCasaMarca": 0.6748
+        },
+        "porque": "regra do dono: Sparta Rotterdam marca fora 91%, Cambuur marca em casa 92%; sem valor (EV -7.2% na fórmula, -6.9% no consenso de 6 casas)",
+        "origem": "ambas",
+        "strategy": "🟢🟢 AMBAS",
+        "match": "Cambuur vs Sparta Rotterdam",
+        "league": "Eredivisie",
+        "market": "Ambas marcam: Sim",
+        "odds": 1.36,
+        "frase": "O Sparta Rotterdam marcou em 6 dos últimos 6 jogos fora, e o Cambuur sofreu em 5 dos últimos 7 em casa.",
+        "sentAt": 1795850423734,
+        "textoGrupo": "🟢🟢 <b>Ambas marcam — Cambuur vs Sparta Rotterdam</b> (20:00)\n\n📊 Sparta Rotterdam marca fora 91% · Cambuur marca em casa 92%\n💰 1xBet <b>@1.36</b> · justo @1.47 · sem valor hoje (stake 0)\n\nO Sparta Rotterdam marcou em 6 dos últimos 6 jogos fora, e o Cambuur sofreu em 5 dos últimos 7 em casa.",
+        "vaiNoBomDia": true,
+        "pertoEm": "2026-11-28T18:40:11.685Z",
+        "oddPertoDoJogo": 1.36,
+        "evPertoDoJogo": {
+          "formula": -0.0753,
+          "consenso": -0.0773
+        },
+        "stakePertoDoJogo": 0,
+        "noticiaPertoDoJogo": {
+          "baixa_grave": false,
+          "quem": [],
+          "resumo": "Não encontrei nenhuma notícia de hoje ou de ontem sobre baixas no ataque do Sparta Rotterdam. As pesquisas só devolveram antevisões antigas, de 2021 a 2023, e o onze ainda não estava publicado.",
+          "link": null,
+          "onze_publicado": false,
+          "pesquisas": 2
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 2,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1795935639920,
+        "pnlSombra": 0.18,
+        "odd_fecho_ref": 1.412,
+        "prob_fecho": 0.7083,
+        "fonte_fecho": "mediana 7 casas",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-11-28T18:00:29+00:00",
+        "fecho_idade_min": 120,
+        "clv": -0.0367,
+        "prob_fecho_formula": 0.6928,
+        "clv_formula": -0.0578
+      }
+    ],
+    "summary": {
+      "total": 12,
+      "green": 8,
+      "red": 3,
+      "push": 1,
+      "pending": 0,
+      "hit_rate": 72.727,
+      "stake_total": 6,
+      "stake_mensuravel": 6,
+      "return_mensuravel": 7.8585,
+      "pnl_mensuravel": 1.8585,
+      "roi_pct_mensuravel": 30.975,
+      "odds_registadas": 12,
+      "by_strategy": {
+        "⏸️ INTERVALO": {
+          "total": 12,
+          "green": 8,
+          "red": 3,
+          "push": 1,
+          "pending": 0
+        }
+      }
+    },
+    "shadow_summary": {
+      "total": 2,
+      "green": 2,
+      "red": 0,
+      "push": 0,
+      "pending": 0,
+      "hit_rate": 100,
+      "stake_nocional": 1,
+      "return_nocional": 1.78,
+      "pnl_nocional": 0.78,
+      "by_strategy": {
+        "⏸️ INTERVALO": {
+          "total": 1,
+          "green": 1,
+          "red": 0,
+          "push": 0,
+          "pending": 0
+        },
+        "🟢🟢 AMBAS": {
+          "total": 1,
+          "green": 1,
+          "red": 0,
+          "push": 0,
+          "pending": 0
+        }
+      }
+    }
+  },
+  "balance": 37.85,
+  "notes": "Fecho de 28/11. Tip: Luton-Oxford mais de 2.5 verde (2-2). Curto vermelho: o Colo Colo empatou 2-2 com o La Serena e a perna do Ludogorets ficou sem resultado na API (jogo ainda NS), mas o bilhete ja estava perdido. Em sombra: Nice venceu (4-1), curto-vence e corvo vermelhos (Colo Colo empatou; Real Madrid perdeu 1-2). Intervalo: 12 apostados, 8 verdes, 3 vermelhos e 1 devolvido, +1.86 stakes. Em sombra: mais de 2.5 do Austria Viena-Wolfsberger verde e a ambas marcam Cambuur-Sparta verde (2-2, sem valor, +0.18 se apostada). A multipla da jornada continua pendente: Leuven falhou (2-2), mas fecha so no fim, falta a perna do Union. Dia +1.67 stakes, banca 37.85 stakes."
+}

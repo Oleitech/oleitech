@@ -1,15 +1,15 @@
 {
-  "atualizado": "2026-11-28T07:20:23.747Z",
+  "atualizado": "2026-11-29T07:25:07.057Z",
   "units": "stakes",
   "resumo": {
-    "escolhas": 19,
-    "liquidadas": 18,
-    "acertos": 13,
-    "clvMedio": -0.0615,
-    "nClv": 18,
+    "escolhas": 20,
+    "liquidadas": 19,
+    "acertos": 14,
+    "clvMedio": -0.0602,
+    "nClv": 19,
     "comStake": 0,
     "pnl": 0,
-    "pnlSombra": 1.06,
+    "pnlSombra": 1.24,
     "live": {
       "escolhas": 0,
       "liquidadas": 0,
@@ -23,6 +23,24 @@
   },
   "dias": [
     {
+      "date": "2026-11-29",
+      "jogo": "NEC Nijmegen vs Twente",
+      "liga": "Eredivisie",
+      "ko": "2026-11-29T19:00:00+00:00",
+      "odd": 1.36,
+      "oddJusta": 1.47,
+      "stake": 0,
+      "semValor": true,
+      "pVisitanteMarca": 0.9532,
+      "pCasaMarca": 0.6656,
+      "result": null,
+      "final": null,
+      "clv": null,
+      "pnl": 0,
+      "pnlSombra": null,
+      "live": []
+    },
+    {
       "date": "2026-11-28",
       "jogo": "Cambuur vs Sparta Rotterdam",
       "liga": "Eredivisie",
@@ -33,11 +51,11 @@
       "semValor": true,
       "pVisitanteMarca": 0.9125,
       "pCasaMarca": 0.9163,
-      "result": null,
-      "final": null,
-      "clv": null,
+      "result": "GREEN",
+      "final": "2-2",
+      "clv": -0.0367,
       "pnl": 0,
-      "pnlSombra": null,
+      "pnlSombra": 0.18,
       "live": []
     },
     {
