@@ -1,0 +1,367 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:20:11.962Z",
+  "units": "stakes",
+  "notes": "Segunda-feira magra: Serie A, o fecho da jornada em Portugal, o dérbi de Istambul e pouco mais. Sai uma tip só, do modelo de golos, com meia stake.\n\nÉ o mais de 2.5 no Oviedo-Celta B. O Oviedo tem jogado tudo aberto, com os últimos oito jogos todos acima dos dois golos, e o Celta B é penúltimo e sofre quase dois por jogo fora. É a mais arriscada do dia por duas razões: na época, só três em sete dos jogos de cada um, deste lado, passaram dos dois golos, e não há lista de baixas publicada.\n\nO Milan em Cagliari e a Atalanta em Lecce pareciam óbvios, mas não chegam lá. O Milan vai sem Modrić, Pavlović e mais quatro, jogou na quinta em Atenas e a odd está ao preço justo. A Atalanta sofre golos a rodos e não tem o guarda-redes nem dois centrais. Não se força boletim.\n\nHá um curto, meia stake: Ural vence, Atalanta ou empate e Braga vence, a 2.86. A perna mais exposta é a do Ural, que já perdeu três vezes em casa esta época. Não há acumulador standard, que só há uma tip, nem múltipla, que é segunda.\n\nExposição do dia: uma stake.",
+  "tips": [
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Mais de 2.5 golos",
+      "fixtureId": 1570045,
+      "home": {
+        "name": "Oviedo",
+        "logo": "https://media.api-sports.io/football/teams/718.png"
+      },
+      "away": {
+        "name": "Celta de Vigo II",
+        "logo": "https://media.api-sports.io/football/teams/9571.png"
+      },
+      "match": "Oviedo vs Celta de Vigo II",
+      "league": "Segunda División (Espanha), 16.ª jornada",
+      "leagueId": 141,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/141.png",
+      "kickoff": "2026-11-30T19:30:00Z",
+      "odds": 1.7,
+      "bookmaker": "Bet365",
+      "score": 66,
+      "stake": 0.5,
+      "context_depth": "partial",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 37,
+        "prob_modelo": 0.629,
+        "prob_mercado": 0.567,
+        "valor": 0.07
+      },
+      "tese": "O Oviedo, que desceu e anda a meio da tabela da Segunda, tem jogado tudo aberto: os últimos oito jogos oficiais passaram todos dos dois golos, com seis golos sofridos nos três últimos. Em casa cria muito (quase dois golos esperados por jogo) e concede perto de um e meio, por isso os golos ainda estão abaixo do que o jogo promete. O Celta B é penúltimo, sofre quase dois por jogo fora e só não sofreu em dois de sete. O que pesa contra é a amostra da época por lado: só três dos sete jogos do Oviedo em casa e três dos sete do Celta B fora passaram dos dois golos. Não há lista de baixas publicada em lado nenhum, por isso é meia stake, como sempre neste mercado.",
+      "factors": [
+        "Modelo de golos (golos/previsoes/2026-11-30.json): 62,9% para mais de 2.5 contra 56,7% do mercado; Bet365 1.70 (valor +7,0%), Marathonbet 1.62 (+1,9%), 1xBet 1.66, Pinnacle 1.72",
+        "Forma API, últimos 8 oficiais do Oviedo (Segunda e Taça): 0-3 em Córdoba, 1-2 Girona, 2-1 em Cádiz, 2-3 Las Palmas, 3-3 em Numancia (Taça), 2-2 em Almería, 2-1 em Ceuta, 3-1 Eibar — mais de 2.5 em 8/8",
+        "Forma API, últimos 8 oficiais do Celta B (Segunda): 1-1 Valladolid, 0-1 em Albacete, 1-2 em Burgos, 2-2 Córdoba, 1-5 em Girona, 1-1 Tenerife, 4-1 Real Sociedad B, 2-3 em Gijón — mais de 2.5 em 5/8",
+        "FootyStats, Segunda 2026/27, Oviedo em casa (n=7): 2V 2E 3D, 1,14 marcados e 1,00 sofridos, mais de 2.5 em 43% (3/7), ambas marcam 43%, xG 1,87 a favor e 1,33 contra",
+        "API /teams/statistics, Segunda 2026/27, Celta B fora (n=7): 0,9 marcados e 1,9 sofridos por jogo, 2 sem sofrer, 3 em branco; resultados fora (API): 0-0 em Cádiz, 2-0 em Ceuta (vitória), 0-2 em Almería, 2-3 em Gijón, 1-5 em Girona, 1-2 em Burgos, 0-1 em Albacete — mais de 2.5 em 3/7",
+        "Classificação (laliga.com, antes da jornada 16): Oviedo 12.º com 21 pontos (20-21 em golos), Celta B 19.º com 14 pontos (20-27); o Oviedo perdeu três dos últimos quatro da liga",
+        "H2H: nunca se defrontaram em jogo oficial (API sem registos; o Celta B subiu esta época)",
+        "Baixas: API /injuries vazia para este jogo; laliga.com sem onzes nem baixas; pesquisa em espanhol só trouxe notícias de outras jornadas — sem segunda fonte, por isso partial",
+        "Terceiros: footballpredictions.com dá mais de 2.5 a 1.70 e 2-1; o SportsGambler não tem página deste jogo; Forebet devolveu 403"
+      ],
+      "sources": [
+        "API-Football — /fixtures?team=718&last=8, /fixtures?team=9571&last=8, /fixtures?team=9571&season=2026&league=141, /teams/statistics (718 e 9571, liga 141), /fixtures/headtohead (vazio), /injuries?fixture=1570045 (vazio), /odds?fixture=1570045 (todas as casas), /predictions",
+        "golos/previsoes/2026-11-30.json (modelo de golos)",
+        "FootyStats — clubs/real-oviedo-309 (splits de casa 2026/27, xG)",
+        "laliga.com — temporada-2026-2027-laliga-hypermotion-real-oviedo-rc-celta-fortuna-16 (data, hora e classificação; sem baixas)",
+        "footballpredictions.com/betting-tips/?date=30-11-2026",
+        "Pesquisa aberta em espanhol (bajas Oviedo / Celta Fortuna) — nada desta jornada"
+      ],
+      "odd_nossa": 1.7,
+      "justo_gravado_em": "2026-11-30T07:20:15.608Z",
+      "odd_justa_ref": 1.778,
+      "prob_justa": 0.5625,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:over 2.5",
+      "ev_justo": -0.0437,
+      "justo_at": "2026-11-30T06:00:17+00:00"
+    }
+  ],
+  "sombra": [
+    {
+      "market": "1x2",
+      "marketLabel": "Resultado final",
+      "pick": "AC Milan vence",
+      "fixtureId": 1550208,
+      "home": {
+        "name": "Cagliari",
+        "logo": "https://media.api-sports.io/football/teams/490.png"
+      },
+      "away": {
+        "name": "AC Milan",
+        "logo": "https://media.api-sports.io/football/teams/489.png"
+      },
+      "match": "Cagliari vs AC Milan",
+      "league": "Serie A (Itália), 13.ª jornada",
+      "leagueId": 135,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/135.png",
+      "kickoff": "2026-11-30T19:45:00Z",
+      "odds": 1.77,
+      "bookmaker": "1xBet",
+      "score": 73,
+      "stake": 0,
+      "shadow": true,
+      "stake_proposta": 0.5,
+      "context_depth": "full",
+      "motivo_sombra": "Score 73, abaixo do piso de 75: três dimensões firmes (forma, defesa do Cagliari, motivação) e três a meio (baixas do Milan, preço sem folga contra a Pinnacle, consenso de só duas fontes).",
+      "tese": "O Cagliari perdeu cinco dos últimos seis da liga e em casa marca 0,6 por jogo, e o Milan fora ainda não perdeu e nunca ficou em branco. O problema é o resto: o Milan chega sem Modrić, Pavlović, Gabbia, Saelemaekers e Loftus-Cheek, jogou na quinta em Atenas e empatou metade dos jogos fora. O Cagliari ganhou-lhe em San Siro em Maio. A 1.77 o preço está em linha com a Pinnacle, sem folga. Fica em sombra.",
+      "factors": [
+        "FootyStats, Serie A 2026/27: Cagliari em casa (n=5) 2V 1E 2D, 0,60 marcados e 0,80 sofridos, xG 1,11 e xGA 2,25, ambas marcam 20%; Milan fora (n=6) 3V 3E 0D, 1,67 marcados e 1,00 sofridos, nunca em branco, ambas marcam 83%",
+        "Forma API: Cagliari 0-2 em Como, 1-0 Frosinone, 1-2 na Lazio, 2-4 na Roma, 0-2 Bologna, 0-4 em Monza (Serie A); Milan 4-2 no Olympiakos (Liga Europa, quinta), 5-1 Frosinone, 2-1 em Génova, 0-2 Ferencváros (Liga Europa), 3-1 Inter",
+        "H2H oficial (API), últimos 5: Milan 1-2 Cagliari (05/2026), Cagliari 0-1 Milan (01/2026), 1-1, 3-3 em Cagliari, 5-1 — 2/5 vitórias do Milan",
+        "Baixas Milan, duas fontes (SportsGambler + API /injuries): Modrić, Loftus-Cheek, Saelemaekers, Gabbia, Chukwueze, Bartesaghi, Terracciano; Pavlović e Camarda só na API; Giménez castigado só no SportsGambler",
+        "Baixas Cagliari, duas fontes: Winks e Felici (SportsGambler + API), Liteta (API e texto do SportsGambler); Gagliardini castigado só no SportsGambler; Mina em dúvida (API)",
+        "Preço: 1xBet 1.77, Pinnacle 1.77, Bet365 1.73, Marathonbet 1.74 — justo da Pinnacle sem margem perto de 1.83",
+        "Terceiros: SportsGambler vai na vitória do Milan a 1.71; footballpredictions.com dá 0-1 e Milan ou empate no acumulador; Forebet 403"
+      ],
+      "sources": [
+        "API-Football — /fixtures?team=489&last=8, /fixtures?team=490&last=8, /fixtures/headtohead?h2h=490-489, /injuries?fixture=1550208, /odds?fixture=1550208, /predictions",
+        "SportsGambler — cagliari-vs-ac-milan-prediction-lineups-odds-2026-11-30 (onzes, baixas, forma últimos 10)",
+        "FootyStats — italy/cagliari-calcio-vs-ac-milan-h2h-stats (splits casa/fora 2026/27, xG)",
+        "footballpredictions.com/betting-tips/?date=30-11-2026"
+      ],
+      "odd_nossa": 1.77,
+      "justo_gravado_em": "2026-11-30T07:20:15.611Z",
+      "odd_justa_ref": 1.804,
+      "prob_justa": 0.5544,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:away",
+      "ev_justo": -0.0188,
+      "justo_at": "2026-11-30T04:08:19+00:00"
+    },
+    {
+      "market": "1x2",
+      "marketLabel": "Resultado final",
+      "pick": "Atalanta vence",
+      "fixtureId": 1550212,
+      "home": {
+        "name": "Lecce",
+        "logo": "https://media.api-sports.io/football/teams/867.png"
+      },
+      "away": {
+        "name": "Atalanta",
+        "logo": "https://media.api-sports.io/football/teams/499.png"
+      },
+      "match": "Lecce vs Atalanta",
+      "league": "Serie A (Itália), 13.ª jornada",
+      "leagueId": 135,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/135.png",
+      "kickoff": "2026-11-30T17:30:00Z",
+      "odds": 1.89,
+      "bookmaker": "1xBet",
+      "score": 71,
+      "stake": 0,
+      "shadow": true,
+      "stake_proposta": 0.5,
+      "context_depth": "full",
+      "motivo_sombra": "Score 71, abaixo do piso de 75: o Lecce está péssimo, mas a Atalanta de Sarri ganhou um dos últimos cinco da liga, sofre 2,3 por jogo e chega sem o guarda-redes titular e sem dois centrais.",
+      "tese": "O Lecce perdeu cinco dos últimos seis e a Atalanta ganhou quatro dos últimos cinco ao Lecce. Mas esta Atalanta sofre muito (4-4 com o Inter e com o Frosinone, 0-3 com o Parma), jogou na quinta na Bósnia e não tem Carnesecchi, Hien nem Kossounou. A 1.89 paga o que a Pinnacle diz que vale, não mais. Fica em sombra.",
+      "factors": [
+        "SportsGambler, últimos 10 da Serie A: Lecce em casa 3V 1E 6D, 0,90 marcados e 1,80 sofridos; Atalanta fora 3V 3E 4D, 1,60 marcados e 1,60 sofridos; Atalanta nos últimos 10 gerais 2,30 sofridos por jogo",
+        "Forma API: Lecce 0-3 na Lazio, 1-1 em Turim, 1-2 Genoa, 1-5 em Frosinone, 0-2 Juventus; Atalanta 3-2 no Borac (Conference, quinta), 4-4 Inter, 1-0 em Monza, 1-1 Kairat (Conference), 0-3 Parma",
+        "H2H oficial (API), últimos 5: 0-3 em Lecce (04/2026), 4-1, 1-1, 0-4 em Lecce, 0-2 em Lecce — 4/5 vitórias da Atalanta",
+        "Baixas Atalanta, duas fontes (SportsGambler + API): Carnesecchi, Hien, Kossounou; Raspadori só no texto do SportsGambler. Lecce, duas fontes: Kaba, Pierotti (mais Ilic na API e Marchwinski no SportsGambler)",
+        "Preço: 1xBet 1.89, Pinnacle 1.84, Bet365 1.80 — justo da Pinnacle sem margem perto de 1.90",
+        "Terceiros: SportsGambler vai no mais de 2.5 (vitória da Atalanta só no criador); footballpredictions.com dá 1-2; o modelo de golos inclina para menos de 2.5"
+      ],
+      "sources": [
+        "API-Football — /fixtures?team=499&last=8, /fixtures?team=867&last=8, /fixtures/headtohead?h2h=867-499, /injuries?fixture=1550212, /odds?fixture=1550212, /predictions",
+        "SportsGambler — lecce-vs-atalanta-prediction-lineups-odds-2026-11-30",
+        "footballpredictions.com/betting-tips/?date=30-11-2026"
+      ],
+      "odd_nossa": 1.89,
+      "justo_gravado_em": "2026-11-30T07:20:15.613Z",
+      "odd_justa_ref": 1.878,
+      "prob_justa": 0.5324,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:away",
+      "ev_justo": 0.0063,
+      "justo_at": "2026-11-30T00:08:22+00:00"
+    }
+  ],
+  "accumulators": [
+    {
+      "label": "curto",
+      "score": 65,
+      "stake": 0.5,
+      "bookmaker": "1xBet",
+      "combined_odds": 2.86,
+      "selections": [
+        {
+          "sport": "football",
+          "fixtureId": 1577607,
+          "match": "Ural vs Shinnik Yaroslavl",
+          "league": "First League (Rússia), 20.ª jornada",
+          "leagueId": 236,
+          "kickoff": "2026-11-30T14:00:00Z",
+          "bookmaker": "1xBet",
+          "pick": "Ural vence",
+          "odds": 1.49,
+          "score": 65,
+          "tese": "O Ural, segundo e a lutar pela subida, ganhou quatro dos últimos cinco e três dos últimos cinco ao Shinnik.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 1-1 em Yaroslavl (09/2026), 0-1 (05/2026), 1-0 fora, 2-0 fora, 2-1 — 3/5 vitórias do Ural",
+            "Forma API, últimos 5 oficiais (First League): 1-1 Arsenal Tula, 2-0 em Ufa, 2-0 Volga, 2-0 em Sochi, 3-1 em Chelyabinsk — 4/5 vitórias",
+            "Classificação (API): Ural 2.º com 38 pontos em 19 jogos (casa 5V 1E 3D, 15-6); Shinnik 8.º com 28 (fora 2V 4E 2D, 7-8)",
+            "Shinnik, últimos 5 oficiais (API): 1-1, 0-0 fora, 2-1, 0-2 fora, 2-1 — sofre pouco fora; é a perna mais exposta, pelas três derrotas do Ural em casa",
+            "Baixas: nenhuma listada na API",
+            "Preço: 1xBet 1.49, Pinnacle 1.48, Marathonbet 1.44"
+          ],
+          "odd_nossa": 1.49,
+          "justo_gravado_em": "2026-11-30T07:20:15.615Z",
+          "odd_justa_ref": 1.515,
+          "prob_justa": 0.6602,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0163,
+          "justo_at": "2026-11-30T03:20:13+00:00"
+        },
+        {
+          "sport": "football",
+          "fixtureId": 1550212,
+          "match": "Lecce vs Atalanta",
+          "league": "Serie A (Itália), 13.ª jornada",
+          "leagueId": 135,
+          "kickoff": "2026-11-30T17:30:00Z",
+          "bookmaker": "1xBet",
+          "pick": "Atalanta ou empate (dupla hipótese X2)",
+          "odds": 1.28,
+          "score": 65,
+          "tese": "A Atalanta não perde com o Lecce há cinco jogos e o Lecce perdeu cinco dos últimos seis.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 0-3 em Lecce, 4-1, 1-1, 0-4 em Lecce, 0-2 em Lecce — 5/5 sem perder",
+            "Forma API, últimos 5 oficiais: 3-2 no Borac (Conference), 4-4 Inter, 1-0 em Monza, 1-1 Kairat (Conference), 0-3 Parma — 4/5 sem perder",
+            "Lecce, últimos 5 oficiais (API): 0-3, 1-1, 1-2, 1-5, 0-2 — uma vitória nos últimos seis",
+            "Baixas Atalanta (SportsGambler + API): Carnesecchi, Hien e Kossounou — a defesa vem remendada",
+            "Preço: 1xBet 1.28, Marathonbet 1.26, Bet365 1.22"
+          ],
+          "odd_nossa": 1.28,
+          "justo_gravado_em": "2026-11-30T07:20:15.615Z",
+          "odd_justa_ref": 1.291,
+          "prob_justa": 0.7748,
+          "fonte_justa": "Pinnacle 1X2",
+          "mercado_ref": "1:Draw/Away",
+          "ev_justo": -0.0083,
+          "justo_at": "2026-11-30T00:08:22+00:00"
+        },
+        {
+          "sport": "football",
+          "fixtureId": 1575548,
+          "match": "Casa Pia vs SC Braga",
+          "league": "Primeira Liga (Portugal), 12.ª jornada",
+          "leagueId": 94,
+          "kickoff": "2026-11-30T20:15:00Z",
+          "bookmaker": "1xBet",
+          "pick": "SC Braga vence",
+          "odds": 1.5,
+          "score": 65,
+          "tese": "O Casa Pia não ganha em casa há dez jornadas e marca 0,3 por jogo; o Braga ganhou quatro dos últimos cinco oficiais e o treinador garante que não vai poupar.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 0-1 em Rio Maior (04/2026), 4-0, 1-2 fora (05/2025), 1-2 (12/2024), 4-3 — 3/5 vitórias do Braga",
+            "Forma API, últimos 5 oficiais: 4-0 KuPS (Conference), 2-0 em Guimarães (Taça), 1-0 em Vila do Conde, 0-0 em Aarhus (Conference), 3-0 Famalicão — 4/5 vitórias",
+            "SportsGambler, últimos 10 da liga: Casa Pia em casa 0V 3E 7D, 0,30 marcados e 1,90 sofridos; Braga fora 4V 3E 3D",
+            "Baixas Braga: Niakaté e Vítor Carvalho (SportsGambler + A Bola, 29/11), Arrey-Mbi com gripe (A Bola); Franclim Carvalho: «Não vai haver gestão amanhã»",
+            "Preço: 1xBet 1.50, Pinnacle 1.49, Bet365 1.48"
+          ],
+          "odd_nossa": 1.5,
+          "justo_gravado_em": "2026-11-30T07:20:15.616Z",
+          "odd_justa_ref": 1.519,
+          "prob_justa": 0.6582,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.0127,
+          "justo_at": "2026-11-30T04:25:14+00:00"
+        }
+      ],
+      "notes": "Duas vitórias e uma dupla hipótese, três ligas diferentes. Não há terceira vitória na lista curta que passe nos filtros."
+    },
+    {
+      "label": "curto-vence",
+      "score": 65,
+      "stake": 0,
+      "bookmaker": "1xBet",
+      "combined_odds": 2.86,
+      "selections": [
+        {
+          "sport": "football",
+          "fixtureId": 1577607,
+          "match": "Ural vs Shinnik Yaroslavl",
+          "league": "First League (Rússia), 20.ª jornada",
+          "leagueId": 236,
+          "kickoff": "2026-11-30T14:00:00Z",
+          "bookmaker": "1xBet",
+          "pick": "Ural vence",
+          "odds": 1.49,
+          "score": 65,
+          "tese": "O Ural, segundo e a lutar pela subida, ganhou quatro dos últimos cinco e três dos últimos cinco ao Shinnik.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 1-1 em Yaroslavl (09/2026), 0-1 (05/2026), 1-0 fora, 2-0 fora, 2-1 — 3/5 vitórias do Ural",
+            "Forma API, últimos 5 oficiais (First League): 1-1 Arsenal Tula, 2-0 em Ufa, 2-0 Volga, 2-0 em Sochi, 3-1 em Chelyabinsk — 4/5 vitórias",
+            "Classificação (API): Ural 2.º com 38 pontos em 19 jogos (casa 5V 1E 3D, 15-6); Shinnik 8.º com 28 (fora 2V 4E 2D, 7-8)",
+            "Shinnik, últimos 5 oficiais (API): 1-1, 0-0 fora, 2-1, 0-2 fora, 2-1 — sofre pouco fora; é a perna mais exposta, pelas três derrotas do Ural em casa",
+            "Baixas: nenhuma listada na API",
+            "Preço: 1xBet 1.49, Pinnacle 1.48, Marathonbet 1.44"
+          ],
+          "odd_nossa": 1.49,
+          "justo_gravado_em": "2026-11-30T07:20:15.617Z",
+          "odd_justa_ref": 1.515,
+          "prob_justa": 0.6602,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0163,
+          "justo_at": "2026-11-30T03:20:13+00:00"
+        },
+        {
+          "sport": "football",
+          "fixtureId": 1550212,
+          "match": "Lecce vs Atalanta",
+          "league": "Serie A (Itália), 13.ª jornada",
+          "leagueId": 135,
+          "kickoff": "2026-11-30T17:30:00Z",
+          "bookmaker": "1xBet",
+          "pick": "Atalanta ou empate (dupla hipótese X2)",
+          "odds": 1.28,
+          "score": 65,
+          "tese": "A Atalanta não perde com o Lecce há cinco jogos e o Lecce perdeu cinco dos últimos seis.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 0-3 em Lecce, 4-1, 1-1, 0-4 em Lecce, 0-2 em Lecce — 5/5 sem perder",
+            "Forma API, últimos 5 oficiais: 3-2 no Borac (Conference), 4-4 Inter, 1-0 em Monza, 1-1 Kairat (Conference), 0-3 Parma — 4/5 sem perder",
+            "Lecce, últimos 5 oficiais (API): 0-3, 1-1, 1-2, 1-5, 0-2 — uma vitória nos últimos seis",
+            "Baixas Atalanta (SportsGambler + API): Carnesecchi, Hien e Kossounou — a defesa vem remendada",
+            "Preço: 1xBet 1.28, Marathonbet 1.26, Bet365 1.22"
+          ],
+          "odd_nossa": 1.28,
+          "justo_gravado_em": "2026-11-30T07:20:15.617Z",
+          "odd_justa_ref": 1.291,
+          "prob_justa": 0.7748,
+          "fonte_justa": "Pinnacle 1X2",
+          "mercado_ref": "1:Draw/Away",
+          "ev_justo": -0.0083,
+          "justo_at": "2026-11-30T00:08:22+00:00"
+        },
+        {
+          "sport": "football",
+          "fixtureId": 1575548,
+          "match": "Casa Pia vs SC Braga",
+          "league": "Primeira Liga (Portugal), 12.ª jornada",
+          "leagueId": 94,
+          "kickoff": "2026-11-30T20:15:00Z",
+          "bookmaker": "1xBet",
+          "pick": "SC Braga vence",
+          "odds": 1.5,
+          "score": 65,
+          "tese": "O Casa Pia não ganha em casa há dez jornadas e marca 0,3 por jogo; o Braga ganhou quatro dos últimos cinco oficiais e o treinador garante que não vai poupar.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 0-1 em Rio Maior (04/2026), 4-0, 1-2 fora (05/2025), 1-2 (12/2024), 4-3 — 3/5 vitórias do Braga",
+            "Forma API, últimos 5 oficiais: 4-0 KuPS (Conference), 2-0 em Guimarães (Taça), 1-0 em Vila do Conde, 0-0 em Aarhus (Conference), 3-0 Famalicão — 4/5 vitórias",
+            "SportsGambler, últimos 10 da liga: Casa Pia em casa 0V 3E 7D, 0,30 marcados e 1,90 sofridos; Braga fora 4V 3E 3D",
+            "Baixas Braga: Niakaté e Vítor Carvalho (SportsGambler + A Bola, 29/11), Arrey-Mbi com gripe (A Bola); Franclim Carvalho: «Não vai haver gestão amanhã»",
+            "Preço: 1xBet 1.50, Pinnacle 1.49, Bet365 1.48"
+          ],
+          "odd_nossa": 1.5,
+          "justo_gravado_em": "2026-11-30T07:20:15.617Z",
+          "odd_justa_ref": 1.519,
+          "prob_justa": 0.6582,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.0127,
+          "justo_at": "2026-11-30T04:25:14+00:00"
+        }
+      ],
+      "notes": "Igual ao curto real: a perna a trocar seria a dupla hipótese da Atalanta, e não há outra vitória na lista curta (Shakhtar, Omonia, Spartak e Oviedo caíram no filtro).",
+      "shadow": true,
+      "igual_ao_real": true
+    }
+  ],
+  "duplo_sombra": {
+    "selections": [],
+    "motivo": "Só o Braga vence (Bet365 1.48, score 78, baixas em duas fontes) chega a 75 com investigação completa na banda 1.40–1.60. Beşiktaş ou empate 1.40 fica em 74 (o Galatasaray ganhou os últimos onze, mesmo sem Osimhen e Leão) e o ambas marcam no OB-Nordsjælland 1.44 tem o SportsGambler contra (ambas não, no criador). Sem segunda perna, não há duplo."
+  }
+}

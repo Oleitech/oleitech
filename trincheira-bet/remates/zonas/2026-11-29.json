@@ -39,17 +39,25 @@
         "cantos_6_5": {
           "casa": "Marathonbet",
           "odd": 1.05,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.05
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.14,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.14
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 7,
+        "cantos": 14
       }
     },
     {
@@ -66,17 +74,25 @@
         "cantos_6_5": {
           "casa": "Marathonbet",
           "odd": 1.15,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.15
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.33,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.33
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 8,
+        "cantos": 11
       }
     },
     {
@@ -90,14 +106,24 @@
       "def": -0.589,
       "zona": "ataque",
       "linhas": {
-        "baliza_7_5": null,
-        "baliza_8_5": null
+        "baliza_7_5": {
+          "ganhou": true,
+          "retorno": null
+        },
+        "baliza_8_5": {
+          "ganhou": true,
+          "retorno": null
+        }
       },
       "historico": {
         "baliza_7_5": 0.731,
         "baliza_8_5": 0.565
       },
-      "aposta": null
+      "aposta": null,
+      "real": {
+        "baliza": 9,
+        "cantos": 10
+      }
     },
     {
       "fixture": 1552241,
@@ -113,17 +139,25 @@
         "cantos_6_5": {
           "casa": "mediana de 3",
           "odd": 1.07,
-          "preferida": false
+          "preferida": false,
+          "ganhou": true,
+          "retorno": 0.07
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.13,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.13
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 9,
+        "cantos": 12
       }
     },
     {
@@ -159,12 +193,22 @@
       "def": -0.585,
       "zona": "ataque",
       "linhas": {
-        "baliza_7_5": null,
-        "baliza_8_5": null
+        "baliza_7_5": {
+          "ganhou": true,
+          "retorno": null
+        },
+        "baliza_8_5": {
+          "ganhou": true,
+          "retorno": null
+        }
       },
       "historico": {
         "baliza_7_5": 0.731,
         "baliza_8_5": 0.565
+      },
+      "real": {
+        "baliza": 10,
+        "cantos": 8
       }
     },
     {
@@ -192,17 +236,25 @@
         "cantos_6_5": {
           "casa": "Marathonbet",
           "odd": 1.06,
-          "preferida": true
+          "preferida": true,
+          "ganhou": false,
+          "retorno": -1
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.17,
-          "preferida": true
+          "preferida": true,
+          "ganhou": false,
+          "retorno": -1
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 9,
+        "cantos": 5
       }
     },
     {
@@ -219,17 +271,25 @@
         "cantos_6_5": {
           "casa": "Marathonbet",
           "odd": 1.11,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.11
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.27,
-          "preferida": true
+          "preferida": true,
+          "ganhou": false,
+          "retorno": -1
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 5,
+        "cantos": 7
       }
     },
     {
@@ -243,14 +303,24 @@
       "def": -0.783,
       "zona": "ataque",
       "linhas": {
-        "baliza_7_5": null,
-        "baliza_8_5": null
+        "baliza_7_5": {
+          "ganhou": true,
+          "retorno": null
+        },
+        "baliza_8_5": {
+          "ganhou": true,
+          "retorno": null
+        }
       },
       "historico": {
         "baliza_7_5": 0.731,
         "baliza_8_5": 0.565
       },
-      "aposta": null
+      "aposta": null,
+      "real": {
+        "baliza": 9,
+        "cantos": 8
+      }
     },
     {
       "fixture": 1570465,
@@ -263,12 +333,22 @@
       "def": -1.78,
       "zona": "ataque",
       "linhas": {
-        "baliza_7_5": null,
-        "baliza_8_5": null
+        "baliza_7_5": {
+          "ganhou": true,
+          "retorno": null
+        },
+        "baliza_8_5": {
+          "ganhou": true,
+          "retorno": null
+        }
       },
       "historico": {
         "baliza_7_5": 0.731,
         "baliza_8_5": 0.565
+      },
+      "real": {
+        "baliza": 17,
+        "cantos": 12
       }
     },
     {
@@ -285,17 +365,25 @@
         "cantos_6_5": {
           "casa": "mediana de 3",
           "odd": 1.07,
-          "preferida": false
+          "preferida": false,
+          "ganhou": true,
+          "retorno": 0.07
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.14,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.14
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 8,
+        "cantos": 13
       }
     },
     {
@@ -320,16 +408,25 @@
       "def": 0.142,
       "zona": "ataque",
       "linhas": {
-        "baliza_7_5": null,
+        "baliza_7_5": {
+          "ganhou": true,
+          "retorno": null
+        },
         "baliza_8_5": {
           "casa": "Bet365",
           "odd": 2,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 1
         }
       },
       "historico": {
         "baliza_7_5": 0.731,
         "baliza_8_5": 0.565
+      },
+      "real": {
+        "baliza": 10,
+        "cantos": 9
       }
     },
     {
@@ -354,12 +451,22 @@
       "def": -1.392,
       "zona": "ataque",
       "linhas": {
-        "baliza_7_5": null,
-        "baliza_8_5": null
+        "baliza_7_5": {
+          "ganhou": true,
+          "retorno": null
+        },
+        "baliza_8_5": {
+          "ganhou": true,
+          "retorno": null
+        }
       },
       "historico": {
         "baliza_7_5": 0.731,
         "baliza_8_5": 0.565
+      },
+      "real": {
+        "baliza": 11,
+        "cantos": 7
       }
     },
     {
@@ -376,17 +483,25 @@
         "cantos_6_5": {
           "casa": "Marathonbet",
           "odd": 1.17,
-          "preferida": true
+          "preferida": true,
+          "ganhou": false,
+          "retorno": -1
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.36,
-          "preferida": true
+          "preferida": true,
+          "ganhou": false,
+          "retorno": -1
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 5,
+        "cantos": 5
       }
     },
     {
@@ -403,17 +518,25 @@
         "cantos_6_5": {
           "casa": "Marathonbet",
           "odd": 1.14,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.14
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.31,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.31
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 11,
+        "cantos": 9
       }
     },
     {
@@ -427,14 +550,24 @@
       "def": 0.417,
       "zona": "ataque",
       "linhas": {
-        "baliza_7_5": null,
-        "baliza_8_5": null
+        "baliza_7_5": {
+          "ganhou": true,
+          "retorno": null
+        },
+        "baliza_8_5": {
+          "ganhou": true,
+          "retorno": null
+        }
       },
       "historico": {
         "baliza_7_5": 0.731,
         "baliza_8_5": 0.565
       },
-      "aposta": null
+      "aposta": null,
+      "real": {
+        "baliza": 11,
+        "cantos": 7
+      }
     },
     {
       "fixture": 1492474,
@@ -447,12 +580,22 @@
       "def": -0.192,
       "zona": "ataque",
       "linhas": {
-        "baliza_7_5": null,
-        "baliza_8_5": null
+        "baliza_7_5": {
+          "ganhou": true,
+          "retorno": null
+        },
+        "baliza_8_5": {
+          "ganhou": true,
+          "retorno": null
+        }
       },
       "historico": {
         "baliza_7_5": 0.731,
         "baliza_8_5": 0.565
+      },
+      "real": {
+        "baliza": 14,
+        "cantos": 7
       }
     },
     {
@@ -480,17 +623,25 @@
         "cantos_6_5": {
           "casa": "Marathonbet",
           "odd": 1.09,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.09
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.22,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.22
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 7,
+        "cantos": 8
       }
     },
     {
@@ -507,17 +658,25 @@
         "cantos_6_5": {
           "casa": "Marathonbet",
           "odd": 1.1,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.1
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.24,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.24
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 9,
+        "cantos": 14
       }
     },
     {
@@ -534,17 +693,25 @@
         "cantos_6_5": {
           "casa": "Marathonbet",
           "odd": 1.09,
-          "preferida": true
+          "preferida": true,
+          "ganhou": false,
+          "retorno": -1
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.23,
-          "preferida": true
+          "preferida": true,
+          "ganhou": false,
+          "retorno": -1
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 8,
+        "cantos": 4
       }
     },
     {
@@ -569,16 +736,25 @@
       "def": -0.887,
       "zona": "ataque",
       "linhas": {
-        "baliza_7_5": null,
+        "baliza_7_5": {
+          "ganhou": true,
+          "retorno": null
+        },
         "baliza_8_5": {
           "casa": "Bet365",
           "odd": 1.83,
-          "preferida": true
+          "preferida": true,
+          "ganhou": true,
+          "retorno": 0.83
         }
       },
       "historico": {
         "baliza_7_5": 0.731,
         "baliza_8_5": 0.565
+      },
+      "real": {
+        "baliza": 10,
+        "cantos": 6
       }
     },
     {
@@ -595,17 +771,25 @@
         "cantos_6_5": {
           "casa": "mediana de 3",
           "odd": 1.08,
-          "preferida": false
+          "preferida": false,
+          "ganhou": false,
+          "retorno": -1
         },
         "cantos_7_5": {
           "casa": "Marathonbet",
           "odd": 1.11,
-          "preferida": true
+          "preferida": true,
+          "ganhou": false,
+          "retorno": -1
         }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 6,
+        "cantos": 6
       }
     },
     {

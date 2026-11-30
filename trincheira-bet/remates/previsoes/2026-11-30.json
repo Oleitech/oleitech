@@ -1,0 +1,59 @@
+{
+  "gerado": "2026-11-30T07:03:09.234Z",
+  "aposta": false,
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "jogos": [
+    {
+      "fixture": 1570467,
+      "data": "2026-11-30T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Espanyol - Getafe",
+      "amostra": {
+        "casa": 9,
+        "fora": 9,
+        "descartados": 1
+      },
+      "amostra_fraca": false,
+      "mercados": {
+        "remates": {
+          "previsao_bruta": 26.6,
+          "previsao": 26.2,
+          "media_da_liga": 25,
+          "linha_mediana_da_casa": 23.5,
+          "discordancia": 2.7,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 23.5,
+            "lado": "Over",
+            "odd": 1.91,
+            "minha_prob": 0.649,
+            "prob_da_casa": 0.485,
+            "edge": 24,
+            "margem": 7.9
+          },
+          "real": null,
+          "quem_acertou": null
+        },
+        "baliza": {
+          "previsao_bruta": 8.7,
+          "previsao": 8.7,
+          "media_da_liga": 8.7,
+          "linha_mediana_da_casa": 7.5,
+          "discordancia": 1.2,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 7.5,
+            "lado": "Over",
+            "odd": 1.91,
+            "minha_prob": 0.586,
+            "prob_da_casa": 0.485,
+            "edge": 12,
+            "margem": 7.9
+          },
+          "real": null,
+          "quem_acertou": null
+        }
+      }
+    }
+  ]
+}

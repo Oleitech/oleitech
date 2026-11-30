@@ -1,0 +1,102 @@
+{
+  "gerado": "2026-11-30T07:03:09.321Z",
+  "aposta": false,
+  "nota": "Sombra, excepto o campo aposta (Eredivisie e Bundesliga, desde 09/10/2026): esse vira tip baliza pelo tips/WORKFLOW.md.",
+  "jogos": [
+    {
+      "fixture": 1550212,
+      "data": "2026-11-30T17:30:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Lecce - Atalanta",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.352,
+      "def": -0.63,
+      "zona": null
+    },
+    {
+      "fixture": 1550208,
+      "data": "2026-11-30T19:45:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Cagliari - AC Milan",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 0.065,
+      "def": 0.453,
+      "zona": null
+    },
+    {
+      "fixture": 1570467,
+      "data": "2026-11-30T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Espanyol - Getafe",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -1.264,
+      "def": 1.528,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.14,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.31,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1575547,
+      "data": "2026-11-30T20:15:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "Benfica - Famalicao",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": 1.472,
+      "def": -1.035,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1575548,
+      "data": "2026-11-30T20:15:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "Casa Pia - SC Braga",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": -0.892,
+      "def": 0.693,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.13,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.28,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    }
+  ]
+}
