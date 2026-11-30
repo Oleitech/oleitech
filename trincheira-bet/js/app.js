@@ -262,7 +262,8 @@ const App = {
       const cfgKey = tip.sport === 'nba' ? 'nba'
         : tip.sport === 'tennis' ? 'tennis'
         : tip.market;
-      const cfg = this.GRIDS[cfgKey];
+      // handicap e dupla hipotese nao tem grelha propria: vao para a dos favoritos (antes eram descartados em silencio)
+      const cfg = this.GRIDS[cfgKey] || (['handicap', 'double_chance'].includes(cfgKey) ? this.GRIDS.favorites : null);
       if (!cfg) {
         console.warn('[TB] Unknown market/sport in tip:', tip.sport, tip.market);
         return;
