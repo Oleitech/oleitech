@@ -62,12 +62,18 @@
       "justo_at": "2026-11-28T05:16:15+00:00",
       "clv_api": 0.0299,
       "fecho_idade_min": 110,
-      "odd_fecho_ref": 1.573,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.652,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-11-28T13:10:19+00:00",
       "fecho_aproximado": false,
-      "clv": 0.0299
+      "clv": -0.0193,
+      "odd_fecho_api": 1.573,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0193,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "E2: Luton - Oxford",
+      "fecho_real_em": "2026-11-30T22:34:52.045Z"
     }
   ],
   "sombra": [
@@ -121,12 +127,18 @@
       "justo_at": "2026-11-28T04:43:20+00:00",
       "clv_api": -0.0513,
       "fecho_idade_min": 105,
-      "odd_fecho_ref": 1.792,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.775,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-11-28T18:00:28+00:00",
       "fecho_aproximado": false,
-      "clv": -0.0513
+      "clv": -0.0423,
+      "odd_fecho_api": 1.792,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0423,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "F1: Nice - Troyes",
+      "fecho_real_em": "2026-11-30T22:34:52.046Z"
     }
   ],
   "accumulators": [
@@ -401,12 +413,18 @@
           "justo_at": "2026-11-28T05:26:19+00:00",
           "clv_api": -0.0467,
           "fecho_idade_min": 120,
-          "odd_fecho_ref": 1.479,
-          "fonte_fecho": "Pinnacle Poisson",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.511,
+          "fonte_fecho": "football-data BFEC Poisson",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-11-28T18:00:29+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0467
+          "clv": -0.0667,
+          "odd_fecho_api": 1.479,
+          "fonte_fecho_api": "Pinnacle Poisson",
+          "clv_fecho_real": -0.0667,
+          "fecho_real_col": "BFEC Poisson",
+          "fecho_real_jogo": "SP1: Real Madrid - Alaves",
+          "fecho_real_em": "2026-11-30T22:34:52.052Z"
         },
         {
           "sport": "football",
@@ -442,7 +460,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-11-28T09:35:26+00:00",
           "fecho_aproximado": false,
-          "clv": -0.1108
+          "clv": -0.1108,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ],
       "notes": "Em sombra desde 10/11, sem stake. Jogos diferentes, nenhum noutro boletim do dia."

@@ -62,7 +62,8 @@
       "fecho_fonte": "api",
       "fecho_at": "2026-11-27T18:00:18+00:00",
       "fecho_aproximado": false,
-      "clv": -0.1279
+      "clv": -0.1279,
+      "fecho_real_motivo": "mercado sem fecho no football-data"
     },
     {
       "market": "over25",
@@ -122,12 +123,18 @@
       "justo_at": "2026-11-27T05:03:17+00:00",
       "clv_api": -0.0018,
       "fecho_idade_min": 135,
-      "odd_fecho_ref": 1.703,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.732,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-11-27T18:00:18+00:00",
       "fecho_aproximado": false,
-      "clv": -0.0018
+      "clv": -0.0185,
+      "odd_fecho_api": 1.703,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0185,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "P1: Maritimo - Nacional",
+      "fecho_real_em": "2026-11-30T22:34:52.031Z"
     }
   ],
   "sombra": [],
@@ -167,7 +174,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-11-27T18:00:18+00:00",
           "fecho_aproximado": false,
-          "clv": -0.1279
+          "clv": -0.1279,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         },
         {
           "sport": "football",
@@ -192,12 +200,18 @@
           "justo_at": "2026-11-27T05:03:17+00:00",
           "clv_api": -0.0018,
           "fecho_idade_min": 135,
-          "odd_fecho_ref": 1.703,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.732,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-11-27T18:00:18+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0018
+          "clv": -0.0185,
+          "odd_fecho_api": 1.703,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": -0.0185,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "P1: Maritimo - Nacional",
+          "fecho_real_em": "2026-11-30T22:34:52.033Z"
         }
       ]
     },
@@ -515,7 +529,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-11-27T18:00:18+00:00",
           "fecho_aproximado": false,
-          "clv": 0.0248
+          "clv": 0.0248,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ]
     },
@@ -568,12 +583,18 @@
           "jogado_em": "2026-11-27T19:45:00+00:00",
           "clv_api": -0.0543,
           "fecho_idade_min": 105,
-          "odd_fecho_ref": 2.062,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 2.058,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-11-27T18:00:17+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0543
+          "clv": -0.0526,
+          "odd_fecho_api": 2.062,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": -0.0526,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "B1: Oud-Heverlee Leuven - Kortrijk",
+          "fecho_real_em": "2026-11-30T22:34:52.038Z"
         },
         {
           "sport": "football",
@@ -600,12 +621,18 @@
           "jogado_em": "2026-11-28T15:00:00+00:00",
           "clv_api": -0.0013,
           "fecho_idade_min": 128,
-          "odd_fecho_ref": 1.532,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.494,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-11-28T12:52:22+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0013
+          "clv": 0.024,
+          "odd_fecho_api": 1.532,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": 0.024,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "E0: Leeds - Coventry",
+          "fecho_real_em": "2026-11-30T22:34:52.040Z"
         },
         {
           "sport": "football",
@@ -632,12 +659,18 @@
           "jogado_em": "2026-11-29T18:15:00+00:00",
           "clv_api": -0.002,
           "fecho_idade_min": 15,
-          "odd_fecho_ref": 1.493,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.445,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-11-29T18:00:21+00:00",
           "fecho_aproximado": false,
-          "clv": -0.002
+          "clv": 0.031,
+          "odd_fecho_api": 1.493,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": 0.031,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "B1: St. Gilloise - Gent",
+          "fecho_real_em": "2026-11-30T22:34:52.041Z"
         }
       ],
       "redecidido": "redecidido a 27/11 às 10:14 por decisão do dono: piso 65 (às 07:21 tinha ficado \"não sai esta jornada\" com o piso de 75)",

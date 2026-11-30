@@ -1,0 +1,315 @@
+{
+  "date": "2026-11-30",
+  "units": "stakes",
+  "alerts": [
+    {
+      "fixtureId": 1565318,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 5.5 cantos no jogo",
+      "match": "Universitatea Craiova vs Dinamo Bucuresti",
+      "league": "Liga I (Roménia)",
+      "elapsed": 45,
+      "score": "2-0",
+      "homeGoalsAtAlert": 2,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.2,
+      "oddMinima": 1.85,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          0
+        ],
+        "amarelos": [
+          1,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "shortlist",
+      "justificacao": "Na 1ª parte só houve 1 canto, por isso são precisos 5 na 2ª. O Dinamo perde 2-0 e tem de ir para cima, e em jogos assim saem 5 ou mais cantos na 2ª parte mais de metade das vezes, a 2.20 paga bem.",
+      "confianca": 52,
+      "probImplicita": 0.455,
+      "oddAoVivoMercado": {
+        "at": "2026-11-30T18:50:57+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Home Team Goals",
+            "linha": "2.5",
+            "lado": "under",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Home Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "no",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Total Corners",
+            "linha": "5.5",
+            "lado": "over",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Match Corners",
+            "linha": "5",
+            "lado": "over",
+            "odd": 2.2
+          },
+          {
+            "mercado": "How many goals will Home Team score?",
+            "linha": "-",
+            "lado": "2",
+            "odd": 2.2
+          }
+        ]
+      },
+      "sentAt": 1796064793372,
+      "probModeloA": 0.4955,
+      "pushA": 0,
+      "valorA": 0.0901,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.3925,
+      "golos2pB": 1.4414,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 3,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796069743572,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1550208,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 8.5 cantos no jogo",
+      "match": "Cagliari vs AC Milan",
+      "league": "Serie A (Itália)",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.95,
+      "oddMinima": 1.85,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          0,
+          4
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "shortlist",
+      "justificacao": "Já há 4 cantos, todos do Milan, e chegam mais 5 na 2ª parte. O Cagliari perde em casa, tem mais bola (53%) e ainda não ganhou nenhum canto, por isso vai ter de carregar.",
+      "confianca": 55,
+      "probImplicita": 0.513,
+      "oddAoVivoMercado": {
+        "at": "2026-11-30T20:33:41+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Home Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.95
+          },
+          {
+            "mercado": "Both Teams to Score",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.95
+          },
+          {
+            "mercado": "Asian Corners",
+            "linha": "8.5",
+            "lado": "over",
+            "odd": 1.95
+          }
+        ]
+      },
+      "sentAt": 1796070957551,
+      "probModeloA": 0.5456,
+      "pushA": 0,
+      "valorA": 0.0638,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.4239,
+      "golos2pB": 1.4984,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 0,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796075113484,
+      "pnlSombra": 0.475
+    },
+    {
+      "fixtureId": 1570467,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 1.5 golos no jogo",
+      "match": "Espanyol vs Getafe",
+      "league": "La Liga",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.5,
+      "oddMinima": 2.4,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          0
+        ],
+        "amarelos": [
+          1,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Está 0-0 e a 1ª parte foi fraca, só com 1 remate à baliza. Mas em 147 jogos da La Liga que chegaram ao intervalo assim, 45% tiveram 2 ou mais golos na 2ª parte, e a 2.50 o preço paga mais do que isso vale.",
+      "confianca": 42,
+      "probImplicita": 0.4,
+      "oddAoVivoMercado": {
+        "at": "2026-11-30T20:47:01+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "javi puado/over 3.5",
+            "odd": 2.5
+          },
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "johan mojica/over 0.5",
+            "odd": 2.5
+          },
+          {
+            "mercado": "Over/Under Line",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.5
+          },
+          {
+            "mercado": "Asian Handicap",
+            "linha": "-0.5",
+            "lado": "home",
+            "odd": 2.5
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.5
+          },
+          {
+            "mercado": "To Win 2nd Half",
+            "linha": "-",
+            "lado": "home",
+            "odd": 2.5
+          }
+        ]
+      },
+      "sentAt": 1796071731033,
+      "probModeloA": 0.4123,
+      "pushA": 0,
+      "valorA": 0.0307,
+      "aprovaA": true,
+      "probModeloB": 0.3379,
+      "pushB": 0,
+      "valorB": -0.1552,
+      "aprovaB": false,
+      "golos2pA": 1.412,
+      "golos2pB": 1.2015,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 0,
+      "finalAway": 0,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796076928540,
+      "pnlSombra": -0.5
+    }
+  ]
+}
