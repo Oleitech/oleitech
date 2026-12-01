@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T07:14:35.289Z",
+  "units": "stakes",
+  "notes": "Terça de taças: oitavos da Taça da Alemanha, Taça de Itália, a eliminatória grande da Taça do Rei e a League One inglesa à noite. Muito jogo, pouco que valha.\n\nSai uma tip, do modelo de golos, com meia stake: mais de 2.5 no Blackpool-Luton. O Blackpool marcou e sofreu em quase todos os jogos em casa e o Luton marcou em todos os jogos fora. É a mais arriscada do dia pelo preço, 1.53, abaixo do que costumamos aceitar, e porque não há lista de baixas publicada de nenhum dos lados.\n\nO menos de 2.5 no Dunfermline-Arbroath tem números muito fortes, mas o preço está entre 1.90 e 2.10, e aí só sai se a 1xBet pagar acima do justo. Não paga (1.89 contra um justo perto de 2.07), por isso fica em sombra.\n\nNas taças não há nada: o Bayern e o Estugarda chegam sem ganhar, o Colónia ainda não ganhou fora na liga, e os grandes de Espanha vão rodar contra equipas de escalões abaixo, a preços sem folga. Não se força boletim.\n\nHá um curto, meia stake: Al Arabi vence, Maccabi Tel Aviv vence e Oxford ou empate, a 2.51. A perna mais exposta é a do Oxford, porque o Sheffield Wednesday ganha muito fora. Não há acumulador standard nem múltipla.\n\nExposição do dia: uma stake.",
+  "tips": [
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Mais de 2.5 golos",
+      "fixtureId": 1564440,
+      "home": {
+        "name": "Blackpool",
+        "logo": "https://media.api-sports.io/football/teams/1356.png"
+      },
+      "away": {
+        "name": "Luton",
+        "logo": "https://media.api-sports.io/football/teams/1359.png"
+      },
+      "match": "Blackpool vs Luton",
+      "league": "League One (Inglaterra), 18.ª jornada",
+      "leagueId": 41,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/41.png",
+      "kickoff": "2026-12-01T19:45:00Z",
+      "odds": 1.53,
+      "bookmaker": "Bet365",
+      "score": 68,
+      "stake": 0.5,
+      "context_depth": "partial",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 41.9,
+        "prob_modelo": 0.698,
+        "prob_mercado": 0.628,
+        "valor": 0.068
+      },
+      "tese": "O Blackpool é 20.º e em casa joga tudo aberto: marcou em todos os oito jogos em Bloomfield Road esta época e sofreu tantos como marcou (14-14), com cinco desses oito acima dos dois golos. O Luton, quarto, é das equipas que mais golos dão fora: marcou em todos os oito jogos fora e seis deles passaram dos dois golos. Os golos esperados dizem o mesmo, perto de três e meio por jogo somando os dois lados. O que pesa contra é o preço, 1.53, abaixo do que costumamos aceitar, e não haver lista de baixas publicada de nenhum dos lados. Meia stake, como sempre neste mercado.",
+      "factors": [
+        "Modelo de golos (golos/previsoes/2026-12-01.json): 69,8% para mais de 2.5 contra 62,8% do mercado. Às 07:00 o ficheiro tinha a Bet365 a 1.50 (+4,6%, abaixo do corte de 5%); confirmada por fixture às ~07:15 a 1.53 (+6,8%). Marathonbet 1.44, 1xBet 1.44, Pinnacle 1.50",
+        "API /fixtures, League One 2026/27, Blackpool em casa (n=8): 1-1, 4-0, 2-2, 2-4, 2-0, 1-4, 1-2, 1-1 — mais de 2.5 em 5/8, 14 marcados e 14 sofridos",
+        "API /fixtures, League One 2026/27, Luton fora (n=8), do lado do Luton: 4-3, 2-5, 1-2, 4-1, 1-2, 2-0, 1-1, 2-1 — mais de 2.5 em 6/8, 17 marcados e 15 sofridos",
+        "FootyStats, League One 2026/27: Blackpool em casa (n=8) 1,75 marcados e 1,75 sofridos, ambas marcam 75%, baliza a zero 25%, nunca em branco, xG 1,62 e xGA 1,93; Luton fora (n=8) 2,13 marcados e 1,88 sofridos, ambas marcam 88%, baliza a zero 13%, nunca em branco, xG 1,47 e xGA 1,62; projecção de mais de 2.5 69%",
+        "Classificação (API, antes da jornada 18): Blackpool 20.º com 14 pontos (19-25), Luton 4.º com 28 (31-24)",
+        "H2H oficial (API), últimos 5: 0-1 em Luton (01/2026), 2-2 em Blackpool (09/2025), 3-1 em Luton (04/2023), 0-1 em Blackpool (11/2022), 1-1 (04/2022) — mais de 2.5 em 2/5",
+        "Baixas: API /injuries vazia para o jogo; Goal.com (antevisão de 30/11, 19:45) diz que não há baixas listadas para nenhum dos lados — as duas fontes batem, mas nenhuma traz lista positiva, por isso partial. Blackpool com Steve Thompson no banco (Goal)",
+        "Terceiros: nenhum tipster encontrado para este jogo; footballpredictions.com deu 502; SportsGambler sem página da League One"
+      ],
+      "sources": [
+        "API-Football — /fixtures?team=1356&season=2026&league=41, /fixtures?team=1359&season=2026&league=41, /fixtures/headtohead?h2h=1356-1359, /injuries?fixture=1564440 (vazio), /odds?fixture=1564440 (todas as casas), /standings?league=41&season=2026",
+        "golos/previsoes/2026-12-01.json (modelo de golos)",
+        "FootyStats — england/blackpool-fc-vs-luton-town-fc-h2h-stats (splits casa/fora 2026/27, xG, projecção)",
+        "Goal.com — blackpool-v-luton-town-preview-team-news-injury-latest (30/11/2026; baixas: nenhuma listada)"
+      ],
+      "odd_nossa": 1.53,
+      "justo_gravado_em": "2026-12-01T07:14:40.062Z",
+      "odd_justa_ref": 1.55,
+      "prob_justa": 0.6453,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:over 2.5",
+      "ev_justo": -0.0127,
+      "justo_at": "2026-12-01T06:00:28+00:00"
+    }
+  ],
+  "sombra": [
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Menos de 2.5 golos",
+      "fixtureId": 1556897,
+      "home": {
+        "name": "Dunfermline",
+        "logo": "https://media.api-sports.io/football/teams/1388.png"
+      },
+      "away": {
+        "name": "Arbroath",
+        "logo": "https://media.api-sports.io/football/teams/4249.png"
+      },
+      "match": "Dunfermline vs Arbroath",
+      "league": "Championship (Escócia), 15.ª jornada",
+      "leagueId": 180,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/180.png",
+      "kickoff": "2026-12-01T19:45:00Z",
+      "odds": 1.95,
+      "bookmaker": "Bet365",
+      "score": 70,
+      "stake": 0,
+      "context_depth": "partial",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 23.1,
+        "prob_modelo": 0.585,
+        "prob_mercado": 0.489,
+        "valor": 0.141,
+        "lado": "menos"
+      },
+      "tese": "Os jogos do Dunfermline quase nunca passam dos dois golos: em casa só um em seis passou (o 5-1 ao Inverness) e fora nenhum em oito. Sofre pouco, três golos em seis jogos em casa. O Arbroath fora quase não marca, dois golos em sete jogos, e quatro desses sete ficaram abaixo dos dois golos. Os últimos quatro encontros entre os dois acabaram 1-1, 0-0, 1-0 e 0-0. O preço está entre 1.90 e 2.10, por isso só sai se a 1xBet pagar acima do justo, e não há lista de baixas publicada. Meia stake, como sempre neste mercado.",
+      "factors": [
+        "Modelo de golos (golos/previsoes/2026-12-01.json): 58,5% para menos de 2.5 contra 48,9% do mercado; Bet365 1.95 (valor +14,1%), Marathonbet 1.89 (+10,5%), 1xBet 1.89, Pinnacle 1.97 (confirmado por fixture às ~07:15)",
+        "API /fixtures, Championship escocês 2026/27, Dunfermline em casa (n=6): 1-1, 1-0, 2-0, 0-0, 1-1, 5-1 — menos de 2.5 em 5/6, 10 marcados e 3 sofridos",
+        "API /fixtures, Championship escocês 2026/27, Dunfermline fora (n=8): 0-0, 0-2, 1-1, 1-0, 1-1, 1-0, 1-0, 0-0 — menos de 2.5 em 8/8",
+        "API /fixtures, Championship escocês 2026/27, Arbroath fora (n=7), do lado do Arbroath: 0-2, 2-1, 0-4, 0-1, 0-3, 0-2, 0-1 — 2 golos marcados em 7, menos de 2.5 em 4/7",
+        "Forma API, últimos 8 oficiais do Dunfermline: 5-1 em Queen of the South (Taça), 3-0 Kelty (Challenge Cup), 0-0 em Raith, 4-2 em Bonnyrigg (Challenge Cup), 5-1 Inverness, 1-0 em Stenhousemuir, 1-0 em Queen’s Park, 1-1 Partick — invicto, mas com golos nas taças",
+        "H2H oficial (API), últimos 5: 1-1 em Arbroath (09/2026), 0-0 e 1-0 (play-off, 05/2026), 0-0 (05/2026), 4-2 em Arbroath (02/2026) — menos de 2.5 em 4/5",
+        "Baixas: API /injuries vazia; pesquisa aberta só trouxe notícias de épocas anteriores — sem segunda fonte, por isso partial",
+        "Preço: na banda 1.90–2.10, a publicação depende do EV da 1xBet contra o justo (decide o preco-justo); Pinnacle 1.85/1.97 no mais/menos"
+      ],
+      "sources": [
+        "API-Football — /fixtures?team=1388&season=2026&league=180, /fixtures?team=4249&season=2026&league=180, /fixtures?team=1388&last=8, /fixtures/headtohead?h2h=1388-4249, /injuries?fixture=1556897 (vazio), /odds?fixture=1556897 (todas as casas)",
+        "golos/previsoes/2026-12-01.json (modelo de golos)",
+        "Pesquisa aberta (Dunfermline Arbroath team news) — nada desta jornada"
+      ],
+      "odd_nossa": 1.95,
+      "justo_gravado_em": "2026-12-01T07:14:40.065Z",
+      "odd_justa_ref": 2.07,
+      "prob_justa": 0.4831,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:under 2.5",
+      "ev_justo": -0.0579,
+      "justo_at": "2026-12-01T04:14:14+00:00",
+      "banda_190_210": true,
+      "odd_1xbet": 1.89,
+      "ev_publicacao": -0.0869,
+      "stake_proposta": 0.5,
+      "shadow": true,
+      "motivo_sombra": "Odd 1.95, na banda 1.90–2.10 sem valor: EV -8.7% na 1xBet a 1.89 contra o justo 2.07 (Pinnacle), abaixo de +2% (decisão do dono 09/11)."
+    }
+  ],
+  "accumulators": [
+    {
+      "label": "curto",
+      "score": 65,
+      "stake": 0.5,
+      "bookmaker": "1xBet",
+      "combined_odds": 2.51,
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1622669,
+          "match": "Al Tadhamon vs Al Arabi",
+          "league": "Premier League (Kuwait), 9.ª jornada",
+          "leagueId": 330,
+          "kickoff": "2026-12-01T14:20:00Z",
+          "pick": "Al Arabi vence",
+          "odds": 1.39,
+          "tese": "O Al Arabi ganhou quatro dos últimos cinco ao Al Tadhamon, que perdeu quatro dos cinco jogos em casa e sofre quase três por jogo.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 1-1 (05/2026), 2-1 fora (12/2025), 4-0 fora (05/2025), 1-0 (01/2025), 3-2 fora (08/2024) — 4/5 vitórias do Al Arabi",
+            "Forma API, últimos 5 oficiais: 2-2 Khaitan (Taça do Emir), 2-1 Al Nasr, 3-0 em Al Qadsia, 2-0 Al Fahaheel (liga), 1-3 Al Nejmeh (Taça AFC) — 3/5 vitórias",
+            "Classificação (API): Al Arabi 6.º com 12 pontos em 7 jogos (15-10); Al Tadhamon 10.º com 6 em 8 (11-22, casa 1V 0E 4D)",
+            "Baixas: nenhuma listada na API; liga sem antevisões publicadas — é a perna com menos informação",
+            "Preço: 1xBet 1.39, Pinnacle 1.44, Bet365 1.40, Marathonbet 1.42"
+          ],
+          "odd_nossa": 1.39,
+          "justo_gravado_em": "2026-12-01T07:14:40.067Z",
+          "odd_justa_ref": 1.496,
+          "prob_justa": 0.6686,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.0706,
+          "justo_at": "2026-12-01T06:00:29+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1555560,
+          "match": "Ironi Kiryat Shmona vs Maccabi Tel Aviv",
+          "league": "Ligat Ha’al (Israel), 12.ª jornada",
+          "leagueId": 383,
+          "kickoff": "2026-12-01T18:00:00Z",
+          "pick": "Maccabi Tel Aviv vence",
+          "odds": 1.34,
+          "tese": "O Maccabi Tel Aviv é líder, invicto fora (4V 1E) e ganhou três dos últimos cinco ao Kiryat Shmona, que é 12.º e não ganha fora.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 4-1 fora (02/2026), 3-1 (10/2025), 2-1 fora (02/2025), 0-1 (11/2024), 1-1 fora (12/2022) — 3/5 vitórias do Maccabi",
+            "Forma API, últimos 5 oficiais: 3-1 Hapoel Petah Tikva, 2-2 Maccabi Petah Tikva, 5-0 em Ramat Gan, 2-3 Hapoel Tel Aviv (Taça Toto), 6-2 Hapoel Haifa — 3/5 vitórias",
+            "Classificação (API): Maccabi 1.º com 27 pontos em 11 jogos (34-11; fora 4V 1E 0D); Kiryat Shmona 12.º com 7 (9-18; casa 2V 0E 3D)",
+            "Kiryat Shmona, últimos 8 oficiais (API): uma vitória (2-0 Hapoel Haifa) e seis derrotas",
+            "Baixas: nenhuma listada na API",
+            "Preço: 1xBet 1.34, Pinnacle 1.34, Bet365 1.30, Marathonbet 1.33"
+          ],
+          "odd_nossa": 1.34,
+          "justo_gravado_em": "2026-12-01T07:14:40.068Z",
+          "odd_justa_ref": 1.371,
+          "prob_justa": 0.7294,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.0225,
+          "justo_at": "2026-12-01T04:13:15+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1564448,
+          "match": "Oxford United vs Sheffield Wednesday",
+          "league": "League One (Inglaterra), 18.ª jornada",
+          "leagueId": 41,
+          "kickoff": "2026-12-01T19:45:00Z",
+          "pick": "Oxford United ou empate (dupla hipótese 1X)",
+          "odds": 1.35,
+          "tese": "O Oxford ainda não perdeu em casa na liga (5V 3E) e não perde com o Sheffield Wednesday em quatro dos últimos cinco.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 4-1 (04/2026), 2-1 fora (10/2025), 1-0 fora (04/2025), 1-3 (12/2024), 1-1 (04/2023) — 4/5 sem perder",
+            "Forma API, últimos 5 oficiais: 2-2 em Luton, 2-1 Tottenham sub-21 (EFL Trophy), 4-3 Wycombe, 4-0 Cheltenham (EFL Trophy), 0-1 Stevenage (Taça) — 4/5 sem perder",
+            "API /fixtures, League One 2026/27, Oxford em casa (n=8): 2-2, 3-0, 1-1, 2-1, 0-0, 1-0, 2-0, 4-3 — invicto; FootyStats: baliza a zero em 50% em casa",
+            "Contra: o Sheffield Wednesday é 5.º e ganhou 4 dos 8 jogos fora (API: 4V 2E 2D) — é a perna mais exposta do bilhete",
+            "Baixas: nenhuma listada na API",
+            "Preço: 1xBet 1.35, Bet365 1.36, Marathonbet 1.35 (Pinnacle sem dupla hipótese)"
+          ],
+          "odd_nossa": 1.35,
+          "justo_gravado_em": "2026-12-01T07:14:40.070Z",
+          "odd_justa_ref": 1.411,
+          "prob_justa": 0.7086,
+          "fonte_justa": "Pinnacle 1X2",
+          "mercado_ref": "1:Home/Draw",
+          "ev_justo": -0.0434,
+          "justo_at": "2026-12-01T06:00:28+00:00"
+        }
+      ],
+      "notes": "Duas vitórias e uma dupla hipótese, três ligas diferentes. Não há terceira vitória na lista curta que passe nos filtros."
+    },
+    {
+      "label": "curto-vence",
+      "score": 65,
+      "stake": 0,
+      "shadow": true,
+      "igual_ao_real": true,
+      "bookmaker": "1xBet",
+      "combined_odds": 2.51,
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1622669,
+          "match": "Al Tadhamon vs Al Arabi",
+          "league": "Premier League (Kuwait), 9.ª jornada",
+          "leagueId": 330,
+          "kickoff": "2026-12-01T14:20:00Z",
+          "pick": "Al Arabi vence",
+          "odds": 1.39,
+          "tese": "O Al Arabi ganhou quatro dos últimos cinco ao Al Tadhamon, que perdeu quatro dos cinco jogos em casa e sofre quase três por jogo.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 1-1 (05/2026), 2-1 fora (12/2025), 4-0 fora (05/2025), 1-0 (01/2025), 3-2 fora (08/2024) — 4/5 vitórias do Al Arabi",
+            "Forma API, últimos 5 oficiais: 2-2 Khaitan (Taça do Emir), 2-1 Al Nasr, 3-0 em Al Qadsia, 2-0 Al Fahaheel (liga), 1-3 Al Nejmeh (Taça AFC) — 3/5 vitórias",
+            "Classificação (API): Al Arabi 6.º com 12 pontos em 7 jogos (15-10); Al Tadhamon 10.º com 6 em 8 (11-22, casa 1V 0E 4D)",
+            "Baixas: nenhuma listada na API; liga sem antevisões publicadas — é a perna com menos informação",
+            "Preço: 1xBet 1.39, Pinnacle 1.44, Bet365 1.40, Marathonbet 1.42"
+          ],
+          "odd_nossa": 1.39,
+          "justo_gravado_em": "2026-12-01T07:14:40.070Z",
+          "odd_justa_ref": 1.496,
+          "prob_justa": 0.6686,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.0706,
+          "justo_at": "2026-12-01T06:00:29+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1555560,
+          "match": "Ironi Kiryat Shmona vs Maccabi Tel Aviv",
+          "league": "Ligat Ha’al (Israel), 12.ª jornada",
+          "leagueId": 383,
+          "kickoff": "2026-12-01T18:00:00Z",
+          "pick": "Maccabi Tel Aviv vence",
+          "odds": 1.34,
+          "tese": "O Maccabi Tel Aviv é líder, invicto fora (4V 1E) e ganhou três dos últimos cinco ao Kiryat Shmona, que é 12.º e não ganha fora.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 4-1 fora (02/2026), 3-1 (10/2025), 2-1 fora (02/2025), 0-1 (11/2024), 1-1 fora (12/2022) — 3/5 vitórias do Maccabi",
+            "Forma API, últimos 5 oficiais: 3-1 Hapoel Petah Tikva, 2-2 Maccabi Petah Tikva, 5-0 em Ramat Gan, 2-3 Hapoel Tel Aviv (Taça Toto), 6-2 Hapoel Haifa — 3/5 vitórias",
+            "Classificação (API): Maccabi 1.º com 27 pontos em 11 jogos (34-11; fora 4V 1E 0D); Kiryat Shmona 12.º com 7 (9-18; casa 2V 0E 3D)",
+            "Kiryat Shmona, últimos 8 oficiais (API): uma vitória (2-0 Hapoel Haifa) e seis derrotas",
+            "Baixas: nenhuma listada na API",
+            "Preço: 1xBet 1.34, Pinnacle 1.34, Bet365 1.30, Marathonbet 1.33"
+          ],
+          "odd_nossa": 1.34,
+          "justo_gravado_em": "2026-12-01T07:14:40.070Z",
+          "odd_justa_ref": 1.371,
+          "prob_justa": 0.7294,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.0225,
+          "justo_at": "2026-12-01T04:13:15+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1564448,
+          "match": "Oxford United vs Sheffield Wednesday",
+          "league": "League One (Inglaterra), 18.ª jornada",
+          "leagueId": 41,
+          "kickoff": "2026-12-01T19:45:00Z",
+          "pick": "Oxford United ou empate (dupla hipótese 1X)",
+          "odds": 1.35,
+          "tese": "O Oxford ainda não perdeu em casa na liga (5V 3E) e não perde com o Sheffield Wednesday em quatro dos últimos cinco.",
+          "factors": [
+            "H2H oficial (API), últimos 5: 4-1 (04/2026), 2-1 fora (10/2025), 1-0 fora (04/2025), 1-3 (12/2024), 1-1 (04/2023) — 4/5 sem perder",
+            "Forma API, últimos 5 oficiais: 2-2 em Luton, 2-1 Tottenham sub-21 (EFL Trophy), 4-3 Wycombe, 4-0 Cheltenham (EFL Trophy), 0-1 Stevenage (Taça) — 4/5 sem perder",
+            "API /fixtures, League One 2026/27, Oxford em casa (n=8): 2-2, 3-0, 1-1, 2-1, 0-0, 1-0, 2-0, 4-3 — invicto; FootyStats: baliza a zero em 50% em casa",
+            "Contra: o Sheffield Wednesday é 5.º e ganhou 4 dos 8 jogos fora (API: 4V 2E 2D) — é a perna mais exposta do bilhete",
+            "Baixas: nenhuma listada na API",
+            "Preço: 1xBet 1.35, Bet365 1.36, Marathonbet 1.35 (Pinnacle sem dupla hipótese)"
+          ],
+          "odd_nossa": 1.35,
+          "justo_gravado_em": "2026-12-01T07:14:40.071Z",
+          "odd_justa_ref": 1.411,
+          "prob_justa": 0.7086,
+          "fonte_justa": "Pinnacle 1X2",
+          "mercado_ref": "1:Home/Draw",
+          "ev_justo": -0.0434,
+          "justo_at": "2026-12-01T06:00:28+00:00"
+        }
+      ],
+      "notes": "Igual ao curto real: a perna a trocar seria Oxford ou empate, e não há outra vitória na lista curta que passe o H2H e a forma (Bayern, Estugarda, Gladbach, Dunfermline, Huddersfield, Grimsby, Reading e CSKA caíram no filtro; os grandes da Taça do Rei não têm H2H)."
+    }
+  ]
+}
