@@ -58,7 +58,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "5:over 2.5",
       "ev_justo": -0.0127,
-      "justo_at": "2026-12-01T06:00:28+00:00"
+      "justo_at": "2026-12-01T06:00:28+00:00",
+      "clv_api": -0.0091,
+      "fecho_idade_min": 105,
+      "odd_fecho_ref": 1.544,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-01T18:00:23+00:00",
+      "fecho_aproximado": false,
+      "clv": -0.0091
     }
   ],
   "sombra": [
@@ -122,7 +130,15 @@
       "ev_publicacao": -0.0869,
       "stake_proposta": 0.5,
       "shadow": true,
-      "motivo_sombra": "Odd 1.95, na banda 1.90–2.10 sem valor: EV -8.7% na 1xBet a 1.89 contra o justo 2.07 (Pinnacle), abaixo de +2% (decisão do dono 09/11)."
+      "motivo_sombra": "Odd 1.95, na banda 1.90–2.10 sem valor: EV -8.7% na 1xBet a 1.89 contra o justo 2.07 (Pinnacle), abaixo de +2% (decisão do dono 09/11).",
+      "clv_api": -0.0602,
+      "fecho_idade_min": 105,
+      "odd_fecho_ref": 2.075,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-01T18:00:23+00:00",
+      "fecho_aproximado": false,
+      "clv": -0.0602
     }
   ],
   "accumulators": [
@@ -159,7 +175,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0706,
-          "justo_at": "2026-12-01T06:00:29+00:00"
+          "justo_at": "2026-12-01T06:00:29+00:00",
+          "clv_api": -0.0831,
+          "fecho_idade_min": 83,
+          "odd_fecho_ref": 1.516,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-01T12:57:13+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0831
         },
         {
           "sport": "football",
@@ -188,7 +212,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0225,
-          "justo_at": "2026-12-01T04:13:15+00:00"
+          "justo_at": "2026-12-01T04:13:15+00:00",
+          "clv_api": 0.0175,
+          "fecho_idade_min": 106,
+          "odd_fecho_ref": 1.317,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-01T16:14:16+00:00",
+          "fecho_aproximado": false,
+          "clv": 0.0175
         },
         {
           "sport": "football",
@@ -217,7 +249,15 @@
           "fonte_justa": "Pinnacle 1X2",
           "mercado_ref": "1:Home/Draw",
           "ev_justo": -0.0434,
-          "justo_at": "2026-12-01T06:00:28+00:00"
+          "justo_at": "2026-12-01T06:00:28+00:00",
+          "clv_api": -0.1124,
+          "fecho_idade_min": 105,
+          "odd_fecho_ref": 1.521,
+          "fonte_fecho": "Pinnacle 1X2",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-01T18:00:23+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.1124
         }
       ],
       "notes": "Duas vitórias e uma dupla hipótese, três ligas diferentes. Não há terceira vitória na lista curta que passe nos filtros."
@@ -257,7 +297,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0706,
-          "justo_at": "2026-12-01T06:00:29+00:00"
+          "justo_at": "2026-12-01T06:00:29+00:00",
+          "clv_api": -0.0831,
+          "fecho_idade_min": 83,
+          "odd_fecho_ref": 1.516,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-01T12:57:13+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0831
         },
         {
           "sport": "football",
@@ -286,7 +334,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0225,
-          "justo_at": "2026-12-01T04:13:15+00:00"
+          "justo_at": "2026-12-01T04:13:15+00:00",
+          "clv_api": 0.0175,
+          "fecho_idade_min": 106,
+          "odd_fecho_ref": 1.317,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-01T16:14:16+00:00",
+          "fecho_aproximado": false,
+          "clv": 0.0175
         },
         {
           "sport": "football",
@@ -315,7 +371,15 @@
           "fonte_justa": "Pinnacle 1X2",
           "mercado_ref": "1:Home/Draw",
           "ev_justo": -0.0434,
-          "justo_at": "2026-12-01T06:00:28+00:00"
+          "justo_at": "2026-12-01T06:00:28+00:00",
+          "clv_api": -0.1124,
+          "fecho_idade_min": 105,
+          "odd_fecho_ref": 1.521,
+          "fonte_fecho": "Pinnacle 1X2",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-01T18:00:23+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.1124
         }
       ],
       "notes": "Igual ao curto real: a perna a trocar seria Oxford ou empate, e não há outra vitória na lista curta que passe o H2H e a forma (Bayern, Estugarda, Gladbach, Dunfermline, Huddersfield, Grimsby, Reading e CSKA caíram no filtro; os grandes da Taça do Rei não têm H2H)."

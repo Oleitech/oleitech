@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-01",
+  "units": "stakes",
+  "alerts": [
+    {
+      "fixtureId": 1564444,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Huddersfield -1.5 (handicap, jogo)",
+      "match": "Huddersfield vs Stevenage",
+      "league": "League One (Inglaterra)",
+      "elapsed": 45,
+      "score": "1-0",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.8,
+      "oddMinima": 1.75,
+      "precoAoVivo": true,
+      "tipo": "resultado",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          1
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "sem",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "shortlist",
+      "justificacao": "O Huddersfield fez 14 remates contra 2, 6 à baliza contra 0, e tem 1.78 de xG contra 0.14. Falta-lhe mais um golo sem que o Stevenage marque, e o Stevenage ainda não rematou à baliza.",
+      "confianca": 58,
+      "probImplicita": 0.556,
+      "oddAoVivoMercado": {
+        "at": "2026-12-01T20:34:05+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "2-Way Handicap",
+            "linha": "-1.5",
+            "lado": "home",
+            "odd": 1.8
+          },
+          {
+            "mercado": "3-Way Handicap",
+            "linha": "-1",
+            "lado": "home",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Goals Odd/Even",
+            "linha": "-",
+            "lado": "odd",
+            "odd": 1.8
+          }
+        ]
+      },
+      "sentAt": 1796157439841,
+      "probModeloA": 0.5009,
+      "pushA": 0,
+      "valorA": -0.0984,
+      "aprovaA": false,
+      "probModeloB": 0.4918,
+      "pushB": 0,
+      "valorB": -0.1147,
+      "aprovaB": false,
+      "golos2pA": 1.758,
+      "golos2pB": 1.4074,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 1,
+      "finalAway": 0,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1796162491381
+    }
+  ]
+}
