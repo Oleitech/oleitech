@@ -44,7 +44,15 @@
       "fonte_justa": "Pinnacle 1X2",
       "mercado_ref": "1:DNB home",
       "ev_justo": 0.0069,
-      "justo_at": "2026-12-02T06:01:27+00:00"
+      "justo_at": "2026-12-02T06:01:27+00:00",
+      "clv_api": 0.0154,
+      "fecho_idade_min": 135,
+      "odd_fecho_ref": 1.625,
+      "fonte_fecho": "Pinnacle 1X2",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-02T18:00:15+00:00",
+      "fecho_aproximado": false,
+      "clv": 0.0154
     },
     {
       "market": "1x2",
@@ -85,7 +93,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "1:away",
       "ev_justo": -0.0205,
-      "justo_at": "2026-12-02T04:18:15+00:00"
+      "justo_at": "2026-12-02T04:18:15+00:00",
+      "clv_api": -0.1209,
+      "fecho_idade_min": 43,
+      "odd_fecho_ref": 1.877,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-02T16:17:17+00:00",
+      "fecho_aproximado": false,
+      "clv": -0.1209
     }
   ],
   "accumulators": [
@@ -126,7 +142,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": 0.0208,
-          "justo_at": "2026-12-02T06:01:28+00:00"
+          "justo_at": "2026-12-02T06:01:28+00:00",
+          "clv_api": 0,
+          "fecho_idade_min": 94,
+          "odd_fecho_ref": 1.45,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-02T16:26:18+00:00",
+          "fecho_aproximado": false,
+          "clv": 0
         },
         {
           "sport": "football",
@@ -158,7 +182,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": 0.0269,
-          "justo_at": "2026-12-02T04:34:19+00:00"
+          "justo_at": "2026-12-02T04:34:19+00:00",
+          "clv_api": 0.0076,
+          "fecho_idade_min": 150,
+          "odd_fecho_ref": 1.449,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-02T18:00:15+00:00",
+          "fecho_aproximado": false,
+          "clv": 0.0076
         },
         {
           "sport": "football",
@@ -188,7 +220,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0301,
-          "justo_at": "2026-12-02T04:23:15+00:00"
+          "justo_at": "2026-12-02T04:23:15+00:00",
+          "clv_api": -0.0569,
+          "fecho_idade_min": 105,
+          "odd_fecho_ref": 1.389,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-02T18:00:15+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0569
         }
       ],
       "notes": "Três vitórias, todas da lista curta com H2H 4/5. Duas são da Liga espanhola (Real Madrid às 18:00 e Barcelona às 20:30): a alternativa de outra liga era o ambas marcam do Frankfurt-Dortmund, e a regra manda preferir a vitória quando a força é parecida."
@@ -232,7 +272,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": 0.0208,
-          "justo_at": "2026-12-02T06:01:28+00:00"
+          "justo_at": "2026-12-02T06:01:28+00:00",
+          "clv_api": 0,
+          "fecho_idade_min": 94,
+          "odd_fecho_ref": 1.45,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-02T16:26:18+00:00",
+          "fecho_aproximado": false,
+          "clv": 0
         },
         {
           "sport": "football",
@@ -264,7 +312,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": 0.0269,
-          "justo_at": "2026-12-02T04:34:19+00:00"
+          "justo_at": "2026-12-02T04:34:19+00:00",
+          "clv_api": 0.0076,
+          "fecho_idade_min": 150,
+          "odd_fecho_ref": 1.449,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-02T18:00:15+00:00",
+          "fecho_aproximado": false,
+          "clv": 0.0076
         },
         {
           "sport": "football",
@@ -294,7 +350,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0301,
-          "justo_at": "2026-12-02T04:23:15+00:00"
+          "justo_at": "2026-12-02T04:23:15+00:00",
+          "clv_api": -0.0569,
+          "fecho_idade_min": 105,
+          "odd_fecho_ref": 1.389,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-02T18:00:15+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0569
         }
       ],
       "notes": "Igual ao curto real: as três pernas já são vitórias, não há nada a trocar."
