@@ -1,0 +1,201 @@
+{
+  "gerado": "2026-12-02T07:02:44.289Z",
+  "aposta": false,
+  "nota": "Sombra, excepto o campo aposta (Eredivisie e Bundesliga, desde 09/10/2026): esse vira tip baliza pelo tips/WORKFLOW.md.",
+  "jogos": [
+    {
+      "fixture": 1570561,
+      "data": "2026-12-02T18:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Real Sociedad - Real Madrid",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": 1.279,
+      "def": -1.201,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1557490,
+      "data": "2026-12-02T19:30:00+00:00",
+      "liga": "Premier",
+      "jogo": "Chelsea - Crystal Palace",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 0.207,
+      "def": -1.83,
+      "zona": null
+    },
+    {
+      "fixture": 1557492,
+      "data": "2026-12-02T19:30:00+00:00",
+      "liga": "Premier",
+      "jogo": "Hull City - Nottingham Forest",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.46,
+      "def": 0.753,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.1,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.24,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1557493,
+      "data": "2026-12-02T19:30:00+00:00",
+      "liga": "Premier",
+      "jogo": "Liverpool - Sunderland",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.543,
+      "def": 0.837,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.06,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.16,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1557494,
+      "data": "2026-12-02T19:30:00+00:00",
+      "liga": "Premier",
+      "jogo": "Manchester City - Leeds",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 0.623,
+      "def": 0.087,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": {
+          "casa": "Bet365",
+          "odd": 1.73,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1557487,
+      "data": "2026-12-02T20:15:00+00:00",
+      "liga": "Premier",
+      "jogo": "Aston Villa - Everton",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.377,
+      "def": 0.337,
+      "zona": null
+    },
+    {
+      "fixture": 1557488,
+      "data": "2026-12-02T20:15:00+00:00",
+      "liga": "Premier",
+      "jogo": "Bournemouth - Brighton",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 1.04,
+      "def": -0.33,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": {
+          "casa": "Bet365",
+          "odd": 1.8,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1557489,
+      "data": "2026-12-02T20:15:00+00:00",
+      "liga": "Premier",
+      "jogo": "Brentford - Arsenal",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 0.79,
+      "def": 0.337,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": {
+          "casa": "Bet365",
+          "odd": 2,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1557495,
+      "data": "2026-12-02T20:15:00+00:00",
+      "liga": "Premier",
+      "jogo": "Newcastle - Manchester United",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.293,
+      "def": -0.663,
+      "zona": null
+    },
+    {
+      "fixture": 1570555,
+      "data": "2026-12-02T20:30:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Barcelona - Atletico Madrid",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": 3.136,
+      "def": -2.201,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    }
+  ]
+}
