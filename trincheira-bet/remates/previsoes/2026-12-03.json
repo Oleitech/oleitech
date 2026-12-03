@@ -1,0 +1,59 @@
+{
+  "gerado": "2026-12-03T07:01:46.490Z",
+  "aposta": false,
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "jogos": [
+    {
+      "fixture": 1557496,
+      "data": "2026-12-03T20:00:00+00:00",
+      "liga": "Premier",
+      "jogo": "Tottenham - Fulham",
+      "amostra": {
+        "casa": 8,
+        "fora": 10,
+        "descartados": 2
+      },
+      "amostra_fraca": false,
+      "mercados": {
+        "remates": {
+          "previsao_bruta": 26,
+          "previsao": 25.7,
+          "media_da_liga": 25,
+          "linha_mediana_da_casa": 26.5,
+          "discordancia": -0.8,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 26.5,
+            "lado": "Over",
+            "odd": 1.91,
+            "minha_prob": 0.414,
+            "prob_da_casa": 0.485,
+            "edge": -20.9,
+            "margem": 7.9
+          },
+          "real": null,
+          "quem_acertou": null
+        },
+        "baliza": {
+          "previsao_bruta": 8.5,
+          "previsao": 8.4,
+          "media_da_liga": 8.4,
+          "linha_mediana_da_casa": 8.5,
+          "discordancia": -0.1,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 8.5,
+            "lado": "Over",
+            "odd": 1.8,
+            "minha_prob": 0.429,
+            "prob_da_casa": 0.515,
+            "edge": -22.9,
+            "margem": 7.9
+          },
+          "real": null,
+          "quem_acertou": null
+        }
+      }
+    }
+  ]
+}

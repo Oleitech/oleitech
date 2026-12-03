@@ -1,0 +1,41 @@
+{
+  "gerado": "2026-12-03T07:03:00.281Z",
+  "aposta": false,
+  "modelo": {
+    "lambda": 0.2,
+    "phi": 0.5,
+    "limiar": 0.05,
+    "csv_ate": "2026-09-03"
+  },
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "sem_par": [],
+  "jogos": [
+    {
+      "fixture": 1557496,
+      "data": "2026-12-03T20:00:00+00:00",
+      "liga": "E0",
+      "jogo": "Tottenham - Fulham",
+      "pressao": 36.2,
+      "prob_mais": 0.527,
+      "prob_mercado": 0.515,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Bet365",
+        "odd": 1.91,
+        "valor": 0.007
+      },
+      "marathonbet": {
+        "odd": 1.83,
+        "valor": -0.035
+      },
+      "bet365": {
+        "odd": 1.91,
+        "valor": 0.007
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    }
+  ]
+}
