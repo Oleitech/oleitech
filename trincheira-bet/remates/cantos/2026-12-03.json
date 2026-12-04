@@ -22,7 +22,9 @@
           "odd": 2,
           "prob": 0.432,
           "valor": -13.6,
-          "sinal": false
+          "sinal": false,
+          "ganhou": false,
+          "retorno": -1
         },
         {
           "equipa": "casa",
@@ -32,7 +34,9 @@
           "odd": 1.73,
           "prob": 0.568,
           "valor": -1.8,
-          "sinal": false
+          "sinal": false,
+          "ganhou": true,
+          "retorno": 0.73
         },
         {
           "equipa": "fora",
@@ -42,7 +46,9 @@
           "odd": 2.1,
           "prob": 0.405,
           "valor": -15,
-          "sinal": false
+          "sinal": false,
+          "ganhou": false,
+          "retorno": -1
         },
         {
           "equipa": "fora",
@@ -52,7 +58,9 @@
           "odd": 1.67,
           "prob": 0.595,
           "valor": -0.6,
-          "sinal": false
+          "sinal": false,
+          "ganhou": true,
+          "retorno": 0.67
         },
         {
           "equipa": "casa",
@@ -62,7 +70,9 @@
           "odd": 1.62,
           "prob": 0.562,
           "valor": -9,
-          "sinal": false
+          "sinal": false,
+          "ganhou": false,
+          "retorno": -1
         },
         {
           "equipa": "casa",
@@ -72,7 +82,9 @@
           "odd": 2.13,
           "prob": 0.438,
           "valor": -6.7,
-          "sinal": false
+          "sinal": false,
+          "ganhou": true,
+          "retorno": 1.13
         },
         {
           "equipa": "casa",
@@ -82,7 +94,9 @@
           "odd": 2.1,
           "prob": 0.432,
           "valor": -9.2,
-          "sinal": false
+          "sinal": false,
+          "ganhou": false,
+          "retorno": -1
         },
         {
           "equipa": "casa",
@@ -92,7 +106,9 @@
           "odd": 1.64,
           "prob": 0.568,
           "valor": -6.9,
-          "sinal": false
+          "sinal": false,
+          "ganhou": true,
+          "retorno": 0.64
         },
         {
           "equipa": "fora",
@@ -102,7 +118,9 @@
           "odd": 1.53,
           "prob": 0.563,
           "valor": -13.9,
-          "sinal": false
+          "sinal": false,
+          "ganhou": false,
+          "retorno": -1
         },
         {
           "equipa": "fora",
@@ -112,7 +130,9 @@
           "odd": 2.31,
           "prob": 0.437,
           "valor": 1,
-          "sinal": false
+          "sinal": false,
+          "ganhou": true,
+          "retorno": 1.31
         },
         {
           "equipa": "fora",
@@ -122,7 +142,9 @@
           "odd": 2.08,
           "prob": 0.405,
           "valor": -15.8,
-          "sinal": false
+          "sinal": false,
+          "ganhou": false,
+          "retorno": -1
         },
         {
           "equipa": "fora",
@@ -132,10 +154,15 @@
           "odd": 1.65,
           "prob": 0.595,
           "valor": -1.8,
-          "sinal": false
+          "sinal": false,
+          "ganhou": true,
+          "retorno": 0.65
         }
       ],
-      "real": null
+      "real": {
+        "casa": 5,
+        "fora": 1
+      }
     }
   ]
 }

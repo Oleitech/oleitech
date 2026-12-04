@@ -29,10 +29,14 @@
             "minha_prob": 0.414,
             "prob_da_casa": 0.485,
             "edge": -20.9,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": false,
+            "retorno": -1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 21,
+          "quem_acertou": "modelo",
+          "erro_modelo": 4.7,
+          "erro_casa": 5.5
         },
         "baliza": {
           "previsao_bruta": 8.5,
@@ -48,12 +52,40 @@
             "minha_prob": 0.429,
             "prob_da_casa": 0.515,
             "edge": -22.9,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": false,
+            "retorno": -1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 5,
+          "quem_acertou": "modelo",
+          "erro_modelo": 3.4,
+          "erro_casa": 3.5
         }
       }
     }
-  ]
+  ],
+  "avaliado_em": "2026-12-04T07:00:19.508Z",
+  "balanco": {
+    "quem_ficou_mais_perto": {
+      "modelo": 2,
+      "casa": 0,
+      "empate": 0
+    },
+    "por_mercado": {
+      "remates": {
+        "modelo": 1,
+        "casa": 0,
+        "empate": 0
+      },
+      "baliza": {
+        "modelo": 1,
+        "casa": 0,
+        "empate": 0
+      }
+    },
+    "se_tivesse_apostado": {
+      "linhas": 2,
+      "retorno_em_stakes": -2
+    }
+  }
 }

@@ -1,0 +1,118 @@
+{
+  "gerado": "2026-12-04T07:01:53.529Z",
+  "aposta": false,
+  "nota": "Sombra, excepto o campo aposta (Eredivisie e Bundesliga, desde 09/10/2026): esse vira tip baliza pelo tips/WORKFLOW.md.",
+  "jogos": [
+    {
+      "fixture": 1552250,
+      "data": "2026-12-04T19:00:00+00:00",
+      "liga": "Eredivisie",
+      "jogo": "Telstar - Groningen",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": -0.254,
+      "def": -0.278,
+      "zona": null
+    },
+    {
+      "fixture": 1575239,
+      "data": "2026-12-04T19:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "Bayern München - SC Paderborn 07",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": 0.717,
+      "def": 0.384,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      },
+      "aposta": null
+    },
+    {
+      "fixture": 1550218,
+      "data": "2026-12-04T19:45:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Bologna - AS Roma",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": 1.3,
+      "def": -0.215,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": {
+          "casa": "Bet365",
+          "odd": 1.73,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1552844,
+      "data": "2026-12-04T19:45:00+00:00",
+      "liga": "Ligue 1",
+      "jogo": "Toulouse - Paris Saint Germain",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 0.824,
+      "def": -0.231,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1570473,
+      "data": "2026-12-04T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Alaves - Espanyol",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": -0.515,
+      "def": 1.101,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.1,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.24,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1575562,
+      "data": "2026-12-04T20:15:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "Sporting CP - Maritimo",
+      "jogos_tabela": 11,
+      "amostra_fraca": false,
+      "atq": 0.283,
+      "def": -0.831,
+      "zona": null
+    }
+  ]
+}
