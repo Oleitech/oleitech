@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-03",
+  "units": "stakes",
+  "alerts": [
+    {
+      "fixtureId": 1603096,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Al Taawon marca na 2ª parte",
+      "match": "Al Taawon vs Abha",
+      "league": "Pro League",
+      "elapsed": 45,
+      "score": "1-0",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.8,
+      "oddMinima": 1.7,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          0
+        ],
+        "amarelos": [
+          2,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "O Al Taawon ganha 1-0 e manda no jogo: 4 remates à baliza contra 0 e 0.64 de xG contra 0.07. O Abha vai ter de abrir para empatar, e isso deixa espaço para o segundo golo da casa.",
+      "confianca": 60,
+      "probImplicita": 0.556,
+      "oddAoVivoMercado": {
+        "at": "2026-12-03T15:33:36+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Over/Under Line",
+            "linha": "2.25",
+            "lado": "under",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Home Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Home Team Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Total Cards",
+            "linha": "4.5",
+            "lado": "under",
+            "odd": 1.8
+          }
+        ]
+      },
+      "sentAt": 1796312119421,
+      "probModeloA": 0.614,
+      "pushA": 0,
+      "valorA": 0.1051,
+      "aprovaA": true,
+      "probModeloB": 0.5868,
+      "pushB": 0,
+      "valorB": 0.0563,
+      "aprovaB": true,
+      "golos2pA": 1.5838,
+      "golos2pB": 1.4679,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 2,
+      "finalAway": 1,
+      "pnl": 0.4,
+      "return": 0.9,
+      "resolvedAt": 1796317310899
+    },
+    {
+      "fixtureId": 1551112,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 1.5 golos no jogo",
+      "match": "Levski Sofia vs Ludogorets",
+      "league": "Liga da Bulgária",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.625,
+      "oddMinima": 2.35,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          0
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "shortlist",
+      "justificacao": "O Levski fez 4 remates à baliza contra 1 do Ludogorets, e o 0-0 não conta o que se viu em campo. Em jogos parecidos, quase metade acabou com dois golos ou mais na 2ª parte, e aqui pagam 2.62.",
+      "confianca": 43,
+      "probImplicita": 0.381,
+      "oddAoVivoMercado": {
+        "at": "2026-12-03T17:16:23+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Result / Both Teams To Score",
+            "linha": "-",
+            "lado": "home/no",
+            "odd": 2.625
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.625
+          },
+          {
+            "mercado": "Away Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 2.625
+          }
+        ]
+      },
+      "sentAt": 1796318318971,
+      "probModeloA": 0.401,
+      "pushA": 0,
+      "valorA": 0.0527,
+      "aprovaA": true,
+      "probModeloB": 0.3423,
+      "pushB": 0,
+      "valorB": -0.1014,
+      "aprovaB": false,
+      "golos2pA": 1.3794,
+      "golos2pB": 1.2137,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 0,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796323586738,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1651661,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 8.5 cantos no jogo",
+      "match": "Atlético Paso vs Sevilla",
+      "league": "Taça do Rei",
+      "elapsed": 45,
+      "score": "1-3",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 3,
+      "odds": 1.666,
+      "oddMinima": 1.6,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          0
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "shortlist",
+      "justificacao": "Ao intervalo há só 2 cantos, os dois do Paso. O Sevilha ganha por 3-1 e não teve nenhum, por isso a 2.ª parte precisa de 7 cantos para esta aposta perder.",
+      "confianca": 64,
+      "probImplicita": 0.6,
+      "oddAoVivoMercado": {
+        "at": "2026-12-03T18:51:48+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Away Team Goals",
+            "linha": "4.5",
+            "lado": "under",
+            "odd": 1.666
+          },
+          {
+            "mercado": "Total Corners",
+            "linha": "8.5",
+            "lado": "under",
+            "odd": 1.666
+          }
+        ]
+      },
+      "sentAt": 1796324056554,
+      "probModeloA": 0.7796,
+      "pushA": 0,
+      "valorA": 0.2988,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.483,
+      "golos2pB": 1.952,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "GREEN",
+      "finalHome": 1,
+      "finalAway": 8,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796328925914,
+      "pnlSombra": 0.33299999999999996
+    }
+  ]
+}
