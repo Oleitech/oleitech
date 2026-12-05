@@ -1,0 +1,994 @@
+{
+  "date": "2026-12-05",
+  "units": "stakes",
+  "alerts": [
+    {
+      "fixtureId": 1603094,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 8.5 cantos no jogo",
+      "match": "Al Riyadh vs Al-Hazm",
+      "league": "Pro League",
+      "elapsed": 45,
+      "score": "2-3",
+      "homeGoalsAtAlert": 2,
+      "awayGoalsAtAlert": 3,
+      "odds": 2.05,
+      "oddMinima": 1.85,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          3
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Vão 4 cantos ao intervalo (1 para o Al Riyadh, 3 para o Al-Hazm), por isso faltam 5 na 2ª parte. O Al Riyadh perde em casa e tem 58% de bola, vai ter de carregar, e nesta liga, com jogos assim ao intervalo, a 2ª parte deu 5 ou mais cantos em cerca de 55% das vezes.",
+      "confianca": 55,
+      "probImplicita": 0.488,
+      "oddAoVivoMercado": {
+        "at": "2026-12-05T15:32:59+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Asian Corners",
+            "linha": "8.5",
+            "lado": "over",
+            "odd": 2.05
+          },
+          {
+            "mercado": "Which team will score the 6th goal?",
+            "linha": "-",
+            "lado": "1",
+            "odd": 2.05
+          }
+        ]
+      },
+      "sentAt": 1796484877700,
+      "probModeloA": 0.5322,
+      "pushA": 0,
+      "valorA": 0.0909,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.6086,
+      "golos2pB": 1.5723,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 2,
+      "finalAway": 6,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796489194108,
+      "pnlSombra": 0.5249999999999999
+    },
+    {
+      "fixtureId": 1557497,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 4.5 cartões no jogo",
+      "match": "Aston Villa vs Crystal Palace",
+      "league": "Premier League",
+      "elapsed": 45,
+      "score": "0-3",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 3,
+      "odds": 1.615,
+      "oddMinima": 1.4,
+      "precoAoVivo": true,
+      "tipo": "cartoes",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          0
+        ],
+        "amarelos": [
+          0,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Até agora só se viu um amarelo, o do Yeremy Pino, e houve só 8 faltas na 1ª parte. Com 3-0 o jogo está decidido. Para esta aposta perder tinham de sair mais 4 cartões, e na Premier, com dois ou mais golos de diferença ao intervalo, saem em média 2.2 a 2.5 amarelos na 2ª parte.",
+      "confianca": 72,
+      "probImplicita": 0.619,
+      "oddAoVivoMercado": {
+        "at": "2026-12-05T15:48:28+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "To Win 2nd Half",
+            "linha": "-",
+            "lado": "home",
+            "odd": 1.615
+          },
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "jean-philippe mateta/over 2.5",
+            "odd": 1.615
+          },
+          {
+            "mercado": "Method of 4th Goal",
+            "linha": "-",
+            "lado": "shot",
+            "odd": 1.615
+          },
+          {
+            "mercado": "Total Cards",
+            "linha": "4.5",
+            "lado": "under",
+            "odd": 1.615
+          }
+        ]
+      },
+      "sentAt": 1796485825880,
+      "probModeloA": 0.7143,
+      "pushA": 0,
+      "valorA": 0.1536,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.4604,
+      "golos2pB": 1.7744,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "RED",
+      "finalHome": 3,
+      "finalAway": 3,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1796490925823
+    },
+    {
+      "fixtureId": 1556726,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 1.5 golos no jogo",
+      "match": "Dundee vs Falkirk",
+      "league": "Premiership",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.2,
+      "oddMinima": 2.05,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          4
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Está 0-0, mas já houve 14 remates. O Falkirk acertou 3 vezes na baliza e o Dundee viu um golo anulado pelo VAR. Na liga escocesa, os jogos 0-0 ao intervalo com 3 a 5 remates à baliza deram 2 ou mais golos na 2ª parte em 56% das vezes.",
+      "confianca": 48,
+      "probImplicita": 0.455,
+      "oddAoVivoMercado": {
+        "at": "2026-12-05T15:48:22+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Home Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "no",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Corners 1x2",
+            "linha": "-",
+            "lado": "away",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.2
+          },
+          {
+            "mercado": "How many goals will Home Team score?",
+            "linha": "-",
+            "lado": "no goal",
+            "odd": 2.2
+          }
+        ]
+      },
+      "sentAt": 1796485826801,
+      "probModeloA": 0.4408,
+      "pushA": 0,
+      "valorA": -0.0303,
+      "aprovaA": false,
+      "probModeloB": 0.4242,
+      "pushB": 0,
+      "valorB": -0.0667,
+      "aprovaB": false,
+      "golos2pA": 1.4958,
+      "golos2pB": 1.4469,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 1,
+      "finalAway": 0,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796490925823,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1556728,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Kilmarnock vence o jogo",
+      "match": "Motherwell vs Kilmarnock",
+      "league": "Premiership",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.666,
+      "oddMinima": 1.6,
+      "precoAoVivo": true,
+      "tipo": "resultado",
+      "aoIntervalo": {
+        "cantos": [
+          4,
+          1
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": true,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "O Motherwell tem a bola, mas quem chega é o Kilmarnock: 5 remates à baliza contra 1 e 0.84 de xG contra 0.08. Na liga escocesa, quem ganha por um golo ao intervalo e manda no jogo acaba por vencer em 7 ou 8 de cada 10 jogos.",
+      "confianca": 64,
+      "probImplicita": 0.6,
+      "oddAoVivoMercado": {
+        "at": "2026-12-05T15:48:24+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "2-Way Handicap",
+            "linha": "-0.5",
+            "lado": "away",
+            "odd": 1.666
+          },
+          {
+            "mercado": "Fulltime Result",
+            "linha": "-",
+            "lado": "away",
+            "odd": 1.666
+          }
+        ]
+      },
+      "sentAt": 1796485826807,
+      "probModeloA": 0.6036,
+      "pushA": 0,
+      "valorA": 0.0057,
+      "aprovaA": true,
+      "probModeloB": 0.5331,
+      "pushB": 0,
+      "valorB": -0.1119,
+      "aprovaB": false,
+      "golos2pA": 1.4991,
+      "golos2pB": 1.7781,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "GREEN",
+      "finalHome": 0,
+      "finalAway": 1,
+      "pnl": 0.33299999999999996,
+      "return": 0.833,
+      "resolvedAt": 1796490925823
+    },
+    {
+      "fixtureId": 1557498,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 4.5 cartões no jogo",
+      "match": "Bournemouth vs Hull City",
+      "league": "Premier League",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 2.1,
+      "oddMinima": 1.65,
+      "precoAoVivo": true,
+      "tipo": "cartoes",
+      "aoIntervalo": {
+        "cantos": [
+          8,
+          2
+        ],
+        "amarelos": [
+          0,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Na 1ª parte viu-se só um amarelo, ao Gourna-Douath do Hull, e houve apenas 8 faltas no jogo todo. Para esta aposta perder são precisos mais 4 cartões na 2ª parte, e na Premier, em jogos com um golo de diferença ao intervalo, a média da 2ª parte anda nos 3 amarelos.",
+      "confianca": 62,
+      "probImplicita": 0.476,
+      "oddAoVivoMercado": {
+        "at": "2026-12-05T15:51:14+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "marcus tavernier/over 4.5",
+            "odd": 2.1
+          },
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "sorba thomas/over 0.5",
+            "odd": 2.1
+          },
+          {
+            "mercado": "Over/Under Line",
+            "linha": "2.5",
+            "lado": "under",
+            "odd": 2.1
+          },
+          {
+            "mercado": "Home Team Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.1
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "2.5",
+            "lado": "under",
+            "odd": 2.1
+          },
+          {
+            "mercado": "Action In Next 1 Minutes",
+            "linha": "45",
+            "lado": "yes_throw in",
+            "odd": 2.1
+          }
+        ]
+      },
+      "sentAt": 1796486012941,
+      "probModeloA": 0.6526,
+      "pushA": 0,
+      "valorA": 0.3704,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.7838,
+      "golos2pB": 1.7526,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 0,
+      "finalAway": 2,
+      "pnl": 0.55,
+      "return": 1.05,
+      "resolvedAt": 1796490925823
+    },
+    {
+      "fixtureId": 1494827,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 10.5 cantos no jogo",
+      "match": "Valerenga vs Rosenborg",
+      "league": "Eliteserien",
+      "elapsed": 45,
+      "score": "0-3",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 3,
+      "odds": 2.05,
+      "oddMinima": 1.75,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          2
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Houve só 4 cantos na 1ª parte (2 para cada lado). Para perder, a 2ª parte precisa de 7 ou mais, e nos jogos da Eliteserien que chegam assim ao intervalo a média da 2ª parte é de 5 a 6 cantos.",
+      "confianca": 58,
+      "probImplicita": 0.488,
+      "oddAoVivoMercado": {
+        "at": "2026-12-05T17:54:20+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Result / Both Teams To Score",
+            "linha": "-",
+            "lado": "away/no",
+            "odd": 2.05
+          },
+          {
+            "mercado": "Home Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "no",
+            "odd": 2.05
+          },
+          {
+            "mercado": "Asian Corners",
+            "linha": "10.5",
+            "lado": "under",
+            "odd": 2.05
+          },
+          {
+            "mercado": "Both Teams to Score",
+            "linha": "-",
+            "lado": "no",
+            "odd": 2.05
+          }
+        ]
+      },
+      "sentAt": 1796493377619,
+      "probModeloA": 0.6936,
+      "pushA": 0,
+      "valorA": 0.4219,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.6439,
+      "golos2pB": 2.088,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 3,
+      "finalAway": 3,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796498159552,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1557505,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 1.5 golos no jogo",
+      "match": "Nottingham Forest vs Brighton",
+      "league": "Premier League",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.3,
+      "oddMinima": 2.15,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          1
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Está 0-0, mas já há 1.02 de golos esperados somados e 11 remates. Na Premier, com 0-0 ao intervalo e números assim, a 2ª parte deu dois ou mais golos em metade dos jogos, e aqui paga 2.30.",
+      "confianca": 47,
+      "probImplicita": 0.435,
+      "oddAoVivoMercado": {
+        "at": "2026-12-05T18:17:51+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Race to the 5th corner?",
+            "linha": "-",
+            "lado": "1",
+            "odd": 2.3
+          },
+          {
+            "mercado": "Over/Under Line",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.3
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.3
+          }
+        ]
+      },
+      "sentAt": 1796494759540,
+      "probModeloA": 0.4429,
+      "pushA": 0,
+      "valorA": 0.0187,
+      "aprovaA": true,
+      "probModeloB": 0.3981,
+      "pushB": 0,
+      "valorB": -0.0843,
+      "aprovaB": false,
+      "golos2pA": 1.5021,
+      "golos2pB": 1.371,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 0,
+      "finalAway": 0,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796500018801,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1570047,
+      "strategy": "⏸️ INTERVALO",
+      "market": "FC Andorra marca na 2ª parte",
+      "match": "FC Andorra vs Oviedo",
+      "league": "Segunda División",
+      "elapsed": 45,
+      "score": "1-0",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.666,
+      "oddMinima": 1.65,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          4,
+          5
+        ],
+        "amarelos": [
+          0,
+          2
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "shortlist",
+      "justificacao": "O Andorra ganha 1-0 e manda nas ocasiões: 12 remates contra 2, 4 à baliza contra nenhum do Oviedo. Com o Oviedo a ter de sair para empatar, vão sobrar espaços para o segundo.",
+      "confianca": 61,
+      "probImplicita": 0.6,
+      "oddAoVivoMercado": {
+        "at": "2026-12-05T18:17:50+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Home Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.666
+          },
+          {
+            "mercado": "Home Team Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 1.666
+          }
+        ]
+      },
+      "sentAt": 1796494759559,
+      "probModeloA": 0.5773,
+      "pushA": 0,
+      "valorA": -0.0382,
+      "aprovaA": false,
+      "probModeloB": 0.5851,
+      "pushB": 0,
+      "valorB": -0.0253,
+      "aprovaB": false,
+      "golos2pA": 1.5758,
+      "golos2pB": 1.5401,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "RED",
+      "finalHome": 1,
+      "finalAway": 0,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1796500018801
+    },
+    {
+      "fixtureId": 1556729,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 8 cantos no jogo",
+      "match": "ST Mirren vs Heart Of Midlothian",
+      "league": "Premiership",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.571,
+      "oddMinima": 1.5,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          0,
+          4
+        ],
+        "amarelos": [
+          1,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Já há 4 cantos, todos do Hearts, e o St Mirren está a perder em casa, por isso vai ter de atacar. Na liga escocesa, com um golo de diferença ao intervalo, saem 5 ou mais cantos na 2ª parte em 68% dos jogos, e são esses 5 que esta aposta pede.",
+      "confianca": 64,
+      "probImplicita": 0.637,
+      "oddAoVivoMercado": {
+        "at": "2026-12-05T18:20:44+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "8",
+            "lado": "over",
+            "odd": 1.571
+          },
+          {
+            "mercado": "Away 2nd Goal in Interval",
+            "linha": "70",
+            "lado": "no",
+            "odd": 1.571
+          }
+        ]
+      },
+      "sentAt": 1796494926910,
+      "probModeloA": 0.6585,
+      "pushA": 0.145,
+      "valorA": 0.1795,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.5635,
+      "golos2pB": 1.717,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "GREEN",
+      "finalHome": 0,
+      "finalAway": 5,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796500018801,
+      "pnlSombra": 0.2855
+    },
+    {
+      "fixtureId": 1552841,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 8.5 cantos no jogo",
+      "match": "Paris FC vs Le Mans",
+      "league": "Ligue 1",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.875,
+      "oddMinima": 1.8,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          1
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Já há 4 cantos e faltam 5 na 2ª parte. O Paris FC teve 73% de bola e 8 remates contra 0 sem conseguir marcar, por isso vai continuar a carregar sobre um Le Mans todo atrás.",
+      "confianca": 57,
+      "probImplicita": 0.533,
+      "oddAoVivoMercado": {
+        "at": "2026-12-05T20:31:21+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Asian Corners",
+            "linha": "8.5",
+            "lado": "over",
+            "odd": 1.875
+          }
+        ]
+      },
+      "sentAt": 1796502796440,
+      "probModeloA": 0.5637,
+      "pushA": 0,
+      "valorA": 0.0569,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.6601,
+      "golos2pB": 1.6067,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": 0.5066,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 0,
+      "finalAway": 0,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796508082716,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1575555,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 3.5 golos no jogo",
+      "match": "SC Braga vs Arouca",
+      "league": "Primeira Liga (Portugal), 13.ª jornada",
+      "elapsed": 45,
+      "score": "2-1",
+      "homeGoalsAtAlert": 2,
+      "awayGoalsAtAlert": 1,
+      "odds": 2.1,
+      "oddMinima": 2.1,
+      "precoAoVivo": false,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          6,
+          0
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "boletim",
+      "justificacao": "Já vão 3 golos e o Braga continua por cima: fez 11 remates contra 2 e criou 1.72 de golos esperados só na 1ª parte. O Arouca tem de ir atrás do empate, por isso o jogo deve ficar aberto. Só entra a 2.10 ou mais.",
+      "confianca": 48,
+      "probImplicita": 0.476,
+      "oddAoVivoMercado": null,
+      "sentAt": 1796505665273,
+      "probModeloA": 0.8205,
+      "pushA": 0,
+      "valorA": 0.7231,
+      "aprovaA": true,
+      "probModeloB": 0.7715,
+      "pushB": 0,
+      "valorB": 0.6201,
+      "aprovaB": true,
+      "golos2pA": 1.7178,
+      "golos2pB": 1.4762,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 3,
+      "finalAway": 2,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796510743107,
+      "pnlSombra": 0.55
+    }
+  ]
+}

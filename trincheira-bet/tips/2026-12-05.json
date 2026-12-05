@@ -51,7 +51,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "1:home",
       "ev_justo": 0.0017,
-      "justo_at": "2026-12-05T06:01:35+00:00"
+      "justo_at": "2026-12-05T06:01:35+00:00",
+      "clv_api": 0.0273,
+      "fecho_idade_min": 74,
+      "odd_fecho_ref": 1.83,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-05T13:15:31+00:00",
+      "fecho_aproximado": false,
+      "clv": 0.0273
     }
   ],
   "sombra": [
@@ -100,7 +108,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "1:home",
       "ev_justo": -0.0114,
-      "justo_at": "2026-12-05T05:18:16+00:00"
+      "justo_at": "2026-12-05T05:18:16+00:00",
+      "clv_api": 0.0038,
+      "fecho_idade_min": 74,
+      "odd_fecho_ref": 1.574,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-05T13:15:31+00:00",
+      "fecho_aproximado": false,
+      "clv": 0.0038
     },
     {
       "market": "favorites",
@@ -148,7 +164,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "1:home",
       "ev_justo": 0.0197,
-      "justo_at": "2026-12-05T06:01:35+00:00"
+      "justo_at": "2026-12-05T06:01:35+00:00",
+      "clv_api": 0.0087,
+      "fecho_idade_min": 125,
+      "odd_fecho_ref": 1.844,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-05T13:10:27+00:00",
+      "fecho_aproximado": false,
+      "clv": 0.0087
     },
     {
       "market": "over25",
@@ -205,7 +229,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "5:over 2.5",
       "ev_justo": -0.0464,
-      "justo_at": "2026-12-05T05:12:14+00:00"
+      "justo_at": "2026-12-05T05:12:14+00:00",
+      "clv_api": -0.1481,
+      "fecho_idade_min": 24,
+      "odd_fecho_ref": 2.113,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-05T17:06:19+00:00",
+      "fecho_aproximado": false,
+      "clv": -0.1481
     },
     {
       "market": "over25",
@@ -259,7 +291,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "5:over 2.5",
       "ev_justo": -0.0782,
-      "justo_at": "2026-12-05T06:01:36+00:00"
+      "justo_at": "2026-12-05T06:01:36+00:00",
+      "clv_api": -0.0731,
+      "fecho_idade_min": 59,
+      "odd_fecho_ref": 1.888,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-05T12:01:08+00:00",
+      "fecho_aproximado": false,
+      "clv": -0.0731
     },
     {
       "market": "over25",
@@ -313,7 +353,15 @@
       "fonte_justa": "mediana 6 casas",
       "mercado_ref": "5:under 2.5",
       "ev_justo": -0.1115,
-      "justo_at": "2026-12-05T03:50:23+00:00"
+      "justo_at": "2026-12-05T03:50:23+00:00",
+      "clv_api": 0.101,
+      "fecho_idade_min": 120,
+      "odd_fecho_ref": 3.633,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-05T18:00:15+00:00",
+      "fecho_aproximado": false,
+      "clv": 0.101
     },
     {
       "market": "over25",
@@ -366,7 +414,15 @@
       "fonte_justa": "mediana 6 casas",
       "mercado_ref": "5:under 2.5",
       "ev_justo": -0.123,
-      "justo_at": "2026-12-05T04:24:19+00:00"
+      "justo_at": "2026-12-05T04:24:19+00:00",
+      "clv_api": -0.0732,
+      "fecho_idade_min": 36,
+      "odd_fecho_ref": 4.316,
+      "fonte_fecho": "mediana 6 casas",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-05T16:24:17+00:00",
+      "fecho_aproximado": false,
+      "clv": -0.0732
     }
   ],
   "accumulators": [
@@ -403,7 +459,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0184,
-          "justo_at": "2026-12-05T06:01:36+00:00"
+          "justo_at": "2026-12-05T06:01:36+00:00",
+          "clv_api": -0.0435,
+          "fecho_idade_min": 48,
+          "odd_fecho_ref": 1.516,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T17:12:18+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0435
         },
         {
           "sport": "football",
@@ -430,7 +494,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": 0.0114,
-          "justo_at": "2026-12-05T04:48:23+00:00"
+          "justo_at": "2026-12-05T04:48:23+00:00",
+          "clv_api": -0.014,
+          "fecho_idade_min": 135,
+          "odd_fecho_ref": 1.501,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T12:45:20+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.014
         },
         {
           "sport": "football",
@@ -457,7 +529,15 @@
           "fonte_justa": "mediana 7 casas",
           "mercado_ref": "8:yes",
           "ev_justo": -0.0402,
-          "justo_at": "2026-12-05T04:30:24+00:00"
+          "justo_at": "2026-12-05T04:30:24+00:00",
+          "clv_api": -0.04,
+          "fecho_idade_min": 60,
+          "odd_fecho_ref": 1.375,
+          "fonte_fecho": "mediana 7 casas",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T18:00:15+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.04
         }
       ]
     },
@@ -494,7 +574,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": -0.0062,
-          "justo_at": "2026-12-05T05:19:20+00:00"
+          "justo_at": "2026-12-05T05:19:20+00:00",
+          "clv_api": -0.0298,
+          "fecho_idade_min": 150,
+          "odd_fecho_ref": 1.577,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T18:00:15+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0298
         },
         {
           "sport": "football",
@@ -521,7 +609,15 @@
           "fonte_justa": "mediana 7 casas",
           "mercado_ref": "8:yes",
           "ev_justo": -0.0261,
-          "justo_at": "2026-12-05T06:01:36+00:00"
+          "justo_at": "2026-12-05T06:01:36+00:00",
+          "clv_api": -0.0306,
+          "fecho_idade_min": 20,
+          "odd_fecho_ref": 1.341,
+          "fonte_fecho": "mediana 7 casas",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T16:40:17+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0306
         },
         {
           "sport": "football",
@@ -548,7 +644,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "5:over 1.5",
           "ev_justo": -0.0433,
-          "justo_at": "2026-12-05T06:01:35+00:00"
+          "justo_at": "2026-12-05T06:01:35+00:00",
+          "clv_api": -0.0476,
+          "fecho_idade_min": 105,
+          "odd_fecho_ref": 1.365,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T18:00:15+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0476
         }
       ]
     },
@@ -580,7 +684,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": -0.0184,
-          "justo_at": "2026-12-05T06:01:36+00:00"
+          "justo_at": "2026-12-05T06:01:36+00:00",
+          "clv_api": -0.0435,
+          "fecho_idade_min": 48,
+          "odd_fecho_ref": 1.516,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T17:12:18+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0435
         },
         {
           "sport": "football",
@@ -600,7 +712,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": 0.0114,
-          "justo_at": "2026-12-05T04:48:23+00:00"
+          "justo_at": "2026-12-05T04:48:23+00:00",
+          "clv_api": -0.014,
+          "fecho_idade_min": 135,
+          "odd_fecho_ref": 1.501,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T12:45:20+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.014
         },
         {
           "sport": "football",
@@ -620,7 +740,15 @@
           "fonte_justa": "mediana 7 casas",
           "mercado_ref": "8:yes",
           "ev_justo": -0.0402,
-          "justo_at": "2026-12-05T04:30:24+00:00"
+          "justo_at": "2026-12-05T04:30:24+00:00",
+          "clv_api": -0.04,
+          "fecho_idade_min": 60,
+          "odd_fecho_ref": 1.375,
+          "fonte_fecho": "mediana 7 casas",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T18:00:15+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.04
         }
       ]
     },
@@ -657,7 +785,15 @@
           "fonte_justa": "Pinnacle Poisson",
           "mercado_ref": "poisson Away/under 5.5",
           "ev_justo": -0.0401,
-          "justo_at": "2026-12-05T03:58:18+00:00"
+          "justo_at": "2026-12-05T03:58:18+00:00",
+          "clv_api": -0.097,
+          "fecho_idade_min": 133,
+          "odd_fecho_ref": 1.484,
+          "fonte_fecho": "Pinnacle Poisson",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T13:16:31+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.097
         },
         {
           "sport": "football",
@@ -683,7 +819,15 @@
           "fonte_justa": "Pinnacle Poisson",
           "mercado_ref": "poisson Home/under 5.5",
           "ev_justo": -0.0554,
-          "justo_at": "2026-12-05T06:01:35+00:00"
+          "justo_at": "2026-12-05T06:01:35+00:00",
+          "clv_api": -0.0781,
+          "fecho_idade_min": 139,
+          "odd_fecho_ref": 1.562,
+          "fonte_fecho": "Pinnacle Poisson",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-05T12:41:18+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0781
         }
       ]
     }
