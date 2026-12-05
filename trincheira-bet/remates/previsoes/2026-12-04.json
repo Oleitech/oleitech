@@ -29,10 +29,14 @@
             "minha_prob": 0.386,
             "prob_da_casa": 0.5,
             "edge": -29.3,
-            "margem": 9.3
+            "margem": 9.3,
+            "teria_ganho": true,
+            "retorno": 0.83
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 41,
+          "quem_acertou": "casa",
+          "erro_modelo": 11.7,
+          "erro_casa": 9.5
         },
         "baliza": {
           "previsao_bruta": 10.4,
@@ -48,10 +52,14 @@
             "minha_prob": 0.385,
             "prob_da_casa": 0.557,
             "edge": -35.8,
-            "margem": 7.5
+            "margem": 7.5,
+            "teria_ganho": true,
+            "retorno": 0.67
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 14,
+          "quem_acertou": "casa",
+          "erro_modelo": 3.9,
+          "erro_casa": 2.5
         }
       }
     },
@@ -81,10 +89,14 @@
             "minha_prob": 0.572,
             "prob_da_casa": 0.5,
             "edge": 4.7,
-            "margem": 9.3
+            "margem": 9.3,
+            "teria_ganho": true,
+            "retorno": 0.83
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 34,
+          "quem_acertou": "modelo",
+          "erro_modelo": 7.9,
+          "erro_casa": 8.5
         },
         "baliza": {
           "previsao_bruta": 8.7,
@@ -100,12 +112,40 @@
             "minha_prob": 0.459,
             "prob_da_casa": 0.485,
             "edge": -12.4,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": true,
+            "retorno": 0.91
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 9,
+          "quem_acertou": "modelo",
+          "erro_modelo": 0.3,
+          "erro_casa": 0.5
         }
       }
     }
-  ]
+  ],
+  "avaliado_em": "2026-12-05T07:01:40.120Z",
+  "balanco": {
+    "quem_ficou_mais_perto": {
+      "modelo": 2,
+      "casa": 2,
+      "empate": 0
+    },
+    "por_mercado": {
+      "remates": {
+        "modelo": 1,
+        "casa": 1,
+        "empate": 0
+      },
+      "baliza": {
+        "modelo": 1,
+        "casa": 1,
+        "empate": 0
+      }
+    },
+    "se_tivesse_apostado": {
+      "linhas": 4,
+      "retorno_em_stakes": 3.24
+    }
+  }
 }

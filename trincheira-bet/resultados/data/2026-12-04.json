@@ -343,18 +343,18 @@
       "total": 2,
       "green": 1,
       "red": 1,
-      "hit_rate": 50.0,
-      "total_stake": 1.0,
+      "hit_rate": 50,
+      "total_stake": 1,
       "total_return": 0.785,
       "pnl": -0.215,
       "roi_pct": -21.5,
       "accumulators_total": 2,
       "accumulators_green": 0,
       "accumulators_red": 2,
-      "accumulators_stake": 1.0,
+      "accumulators_stake": 1,
       "accumulators_return": 0,
-      "accumulators_pnl": -1.0,
-      "combined_stake": 2.0,
+      "accumulators_pnl": -1,
+      "combined_stake": 2,
       "combined_return": 0.785,
       "combined_pnl": -1.215,
       "combined_roi_pct": -60.8
@@ -477,34 +477,35 @@
         "fecho_at": "2026-12-04T18:00:20+00:00",
         "fecho_aproximado": false,
         "clv": -0.0179,
-        "result": "PENDING",
-        "note": "Alaves vs Espanyol: jogo por acabar na altura do fecho, fica PENDING.",
-        "hit": null,
+        "result": "RED",
+        "note": "Alaves vs Espanyol 2-2: o Alaves não ganhou, RED em sombra.",
+        "hit": false,
         "return": 0,
-        "pnl": 0
+        "pnl": 0,
+        "final_score": "2-2"
       }
     ],
     "sombra_summary": {
       "total": 2,
       "green": 1,
-      "red": 0,
+      "red": 1,
       "push": 0,
-      "pending": 1,
-      "pnl_se_apostadas": 0.88,
+      "pending": 0,
+      "pnl_se_apostadas": -0.12,
       "curto_vence": {
         "total": 1,
-        "green": 0,
+        "green": 1,
         "red": 0,
-        "pending": 1,
-        "pnl_se_apostado": 0,
+        "pending": 0,
+        "pnl_se_apostado": 1.71,
         "iguais": 0
       },
       "corvo": {
         "total": 1,
-        "green": 0,
+        "green": 1,
         "red": 0,
-        "pending": 1,
-        "pnl_se_apostado": 0
+        "pending": 0,
+        "pnl_se_apostado": 0.93
       }
     },
     "sombra_accumulators": [
@@ -615,15 +616,16 @@
             "fecho_at": "2026-12-04T18:06:15+00:00",
             "fecho_aproximado": false,
             "clv": -0.0418,
-            "result": "PENDING",
-            "note": "Lincoln Red Imps FC vs Glacis United: jogo por acabar na altura do fecho, fica PENDING."
+            "result": "GREEN",
+            "note": "Lincoln Red Imps FC vs Glacis United 2-0: pick certo.",
+            "final_score": "2-0"
           }
         ],
-        "result": "PENDING",
-        "note": "Sai o ambas marcam do Waalwijk-Jong AZ @1.36, entra Lincoln Red Imps FC vence @1.33 (H2H 5/5 contra 4/5; forma 3/5 contra 4/5, um quinto abaixo: força parecida). O trio só de vitórias fica a 2.71, dentro da banda. Toulouse vs Paris Saint Germain 0-2 GREEN; Galatasaray vs Rizespor 3-2 GREEN; Lincoln Red Imps FC vs Glacis United por jogar PENDING",
+        "result": "GREEN",
+        "note": "Sai o ambas marcam do Waalwijk-Jong AZ @1.36, entra Lincoln Red Imps FC vence @1.33 (H2H 5/5 contra 4/5; forma 3/5 contra 4/5, um quinto abaixo: força parecida). O trio só de vitórias fica a 2.71, dentro da banda. Toulouse vs Paris Saint Germain 0-2 GREEN; Galatasaray vs Rizespor 3-2 GREEN; Lincoln Red Imps FC vs Glacis United 2-0 GREEN",
         "return": 0,
         "pnl": 0,
-        "pnl_se_apostado": null
+        "pnl_se_apostado": 1.71
       },
       {
         "label": "corvo",
@@ -668,8 +670,9 @@
             "fecho_at": "2026-12-04T18:00:20+00:00",
             "fecho_aproximado": false,
             "clv": -0.0299,
-            "result": "PENDING",
-            "note": "Sporting CP vs Maritimo: jogo por acabar na altura do fecho, fica PENDING."
+            "result": "GREEN",
+            "note": "Sporting CP vs Maritimo 3-2: pick certo.",
+            "final_score": "3-2"
           },
           {
             "sport": "football",
@@ -710,11 +713,11 @@
             "note": "Galatasaray vs Rizespor 3-2: pick certo."
           }
         ],
-        "result": "PENDING",
-        "note": "Em sombra desde 10/11, sem stake. Sobreposição declarada: o Galatasaray-Rizespor também está no curto (lá a vitória seca, aqui vitória e mais de 1.5 golos). Sporting CP vs Maritimo por jogar PENDING; Galatasaray vs Rizespor 3-2 GREEN",
+        "result": "GREEN",
+        "note": "Em sombra desde 10/11, sem stake. Sobreposição declarada: o Galatasaray-Rizespor também está no curto (lá a vitória seca, aqui vitória e mais de 1.5 golos). Sporting CP vs Maritimo 3-2 GREEN; Galatasaray vs Rizespor 3-2 GREEN",
         "return": 0,
         "pnl": 0,
-        "pnl_se_apostado": null
+        "pnl_se_apostado": 0.93
       }
     ]
   },
@@ -1139,9 +1142,9 @@
       "green": 2,
       "red": 0,
       "pending": 0,
-      "hit_rate": 100.0,
-      "stake_total": 1.0,
-      "stake_mensuravel": 1.0,
+      "hit_rate": 100,
+      "stake_total": 1,
+      "stake_mensuravel": 1,
       "return_mensuravel": 1.615,
       "pnl_mensuravel": 0.615,
       "roi_pct_mensuravel": 61.5,
@@ -1163,5 +1166,5 @@
     }
   },
   "balance": 34.71,
-  "notes": "Dia de duas tips: o Slavia ganhou em Pardubice (0-1) e a Roma perdeu em Bolonha (1-0). O acumulador standard foi abaixo com a Roma, e o curto também: o Waalwijk-Jong AZ acabou 4-0 e falhou o ambas marcam, apesar do PSG e do Galatasaray. Dois alertas do intervalo GREEN (Cottbus e Montpellier). A múltipla da jornada A (PSG certo, faltam Friburgo e Bournemouth) e a B (tudo no sábado) continuam vivas. Em sombra, o Viking ganhou em Molde; Alavés, corvo (Sporting-Maritimo) e curto-vence (Lincoln Red Imps) ficam por fechar. P&L do dia -0.600 stakes, banca 34.71 stakes."
+  "notes": "Dia de duas tips: o Slavia ganhou em Pardubice (0-1) e a Roma perdeu em Bolonha (1-0). O acumulador standard foi abaixo com a Roma, e o curto também: o Waalwijk-Jong AZ acabou 4-0 e falhou o ambas marcam, apesar do PSG e do Galatasaray. Dois alertas do intervalo GREEN (Cottbus e Montpellier). A múltipla da jornada A (PSG certo, faltam Friburgo e Bournemouth) e a B (tudo no sábado) continuam vivas. Em sombra, o Viking ganhou em Molde, o Alavés empatou 2-2 (RED), e o corvo (Sporting-Maritimo) e o curto-vence (Lincoln Red Imps) deram GREEN. P&L do dia -0.600 stakes, banca 34.71 stakes."
 }
