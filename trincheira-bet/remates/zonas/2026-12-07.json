@@ -1,0 +1,67 @@
+{
+  "gerado": "2026-12-07T07:02:35.402Z",
+  "aposta": false,
+  "nota": "Sombra, excepto o campo aposta (Eredivisie e Bundesliga, desde 09/10/2026): esse vira tip baliza pelo tips/WORKFLOW.md.",
+  "jogos": [
+    {
+      "fixture": 1550226,
+      "data": "2026-12-07T17:30:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Venezia - Sassuolo",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -1.241,
+      "def": 0.02,
+      "zona": null
+    },
+    {
+      "fixture": 1550219,
+      "data": "2026-12-07T19:45:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Fiorentina - Cagliari",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -1.01,
+      "def": 0.482,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.09,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.22,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1570481,
+      "data": "2026-12-07T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Sevilla - Malaga",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": -0.585,
+      "def": 0.027,
+      "zona": null
+    },
+    {
+      "fixture": 1575554,
+      "data": "2026-12-07T20:15:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "Alverca - Moreirense",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.262,
+      "def": -0.06,
+      "zona": null
+    }
+  ]
+}
