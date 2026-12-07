@@ -1,0 +1,1113 @@
+{
+  "date": "2026-12-07",
+  "units": "stakes",
+  "curated_tips": {
+    "tips": [
+      {
+        "market": "favorites",
+        "marketLabel": "Vitória",
+        "pick": "Rangers vence",
+        "fixtureId": 1556727,
+        "home": {
+          "name": "Hibernian",
+          "logo": "https://media.api-sports.io/football/teams/249.png"
+        },
+        "away": {
+          "name": "Rangers",
+          "logo": "https://media.api-sports.io/football/teams/257.png"
+        },
+        "match": "Hibernian vs Rangers",
+        "league": "Premiership (Escócia), 17.ª jornada",
+        "leagueId": 179,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/179.png",
+        "kickoff": "2026-12-07T20:00:00Z",
+        "odds": 1.56,
+        "bookmaker": "1xBet",
+        "score": 77,
+        "stake": 1,
+        "context_depth": "full",
+        "tese": "O Hibernian é a pior equipa da liga em casa: uma vitória em oito jogos em Easter Road, 7 golos marcados e 16 sofridos, e ainda não fechou a baliza uma única vez lá. O Rangers está a um ponto do Celtic, ganhou os últimos cinco da liga e é a única equipa que ainda não perdeu fora (5V-3E). As baixas do Rangers são antigas: o Shankland está fora desde Setembro e o Chermiti desde Agosto, e a série de vitórias foi feita sem os dois. O Hibernian perde o Bushiri na defesa e o Newell, castigado, no meio. O risco está no histórico recente: o Hibernian ganhou os dois últimos, ambos por 2-1 em Ibrox. Em Easter Road, porém, os dois últimos foram 0-0 e 0-1, e o SportsGambler conta dez jogos seguidos sem o Rangers perder lá. O preço é justo, não generoso: 1.56 na 1xBet contra 1.57 na Pinnacle.",
+        "factors": [
+          "Classificação API, Premiership 2026/27: Rangers 2.º, 39 pts em 16 jogos (31-13), fora 5V-3E-0D com 13-7 (n=8); Hibernian 10.º, 17 pts, em casa 1V-1E-6D com 7-16 (n=8); Celtic 1.º com 40",
+          "FootyStats, Premiership 2026/27: Hibernian em casa (n=8) 0% de balizas a zero, 0,88 golos marcados e 2,00 sofridos por jogo, xG 1,72 e xGA 1,37; Rangers fora (n=8) 1,63 marcados e 0,88 sofridos, xG 2,07 e xGA 1,18, balizas a zero 38%",
+          "Forma API, Rangers últimos 8 oficiais: 3-0 Dundee Utd, 2-1 Falkirk, 3-2 Aberdeen, 2-1 fora Motherwell, 2-0 fora St Mirren, 1-0 Aberdeen (Taça da Liga), 2-2 fora Hearts, 4-0 St Johnstone — 7V-1E",
+          "Forma API, Hibernian últimos 8 oficiais: 2-1 fora Kilmarnock, 0-3 fora Motherwell, 2-1 Dundee, 0-4 Dundee Utd, 4-0 fora Aberdeen, 2-1 fora Hearts (Taça da Liga), 1-1 fora St Mirren, 1-2 Celtic",
+          "H2H oficial (API, Premiership), do lado do Hibernian: 2-1 fora (08/2026), 2-1 fora (05/2026), 0-0 em casa (02/2026), 0-1 fora (12/2025), 0-1 em casa (10/2025) — Rangers 2V-1E-2D nos últimos 5; SportsGambler: Rangers invicto nos últimos 10 em Easter Road",
+          "Baixas (duas fontes concordantes, SportsGambler + Sports Mole; API /injuries vazia): Hibernian sem Bushiri, Passlack, Megwa, Mayor, Lowe e Newell (castigado), Boyle em dúvida no SG; Rangers sem Shankland, Chermiti, Yokota e Devlin, Gassama e McCrorie em dúvida. Shankland fora desde Setembro por 3-4 meses (Sky Sports) e Chermiti para a época (cruzado)",
+          "Treinadores: McInnes no Rangers (API /coachs, desde 07/2026); Reedijk no Hibernian desde 24/09/2026 (Edinburgh Evening News, Wikipedia)",
+          "Preço: 1xBet 1.56, Pinnacle 1.57, Bet365 1.55, Marathonbet 1.54. SportsGambler dá Rangers (estima 70%), Sports Mole prevê 1-3"
+        ],
+        "sources": [
+          "API-Football — /fixtures?team= (últimos 8), /fixtures/headtohead, /injuries?fixture=1556727 (vazia), /standings 179/2026, /coachs, /odds todas as casas",
+          "SportsGambler — hibernian-vs-rangers-prediction-lineups-odds-2026-12-07 (baixas, onzes, pick Rangers)",
+          "Sports Mole — hibernian-vs-rangers-prediction-team-news-lineups_610588 (baixas, previsão 1-3)",
+          "FootyStats — rangers-fc-vs-hibernian-fc-h2h-stats (splits casa/fora 2026/27)",
+          "Sky Sports / STV — lesão do Shankland (Setembro, 3-4 meses) e do Chermiti",
+          "Edinburgh Evening News / Wikipedia — Reedijk treinador do Hibernian desde 24/09/2026",
+          "Forebet — 403, não lido"
+        ],
+        "odd_nossa": 1.56,
+        "justo_gravado_em": "2026-12-07T07:16:11.181Z",
+        "odd_justa_ref": 1.601,
+        "prob_justa": 0.6245,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "1:away",
+        "ev_justo": -0.0258,
+        "justo_at": "2026-12-07T06:00:22+00:00",
+        "clv_api": -0.0305,
+        "fecho_idade_min": 120,
+        "odd_fecho_ref": 1.609,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-07T18:00:13+00:00",
+        "fecho_aproximado": false,
+        "clv": -0.0305,
+        "final_score": "1-2",
+        "result": "GREEN",
+        "hit": true,
+        "note": "Hibernian vs Rangers 1-2: pick certo.",
+        "return": 1.56,
+        "pnl": 0.56
+      },
+      {
+        "market": "over25",
+        "marketLabel": "Mais/menos 2.5 golos",
+        "pick": "Mais de 2.5 golos",
+        "fixtureId": 1570052,
+        "home": {
+          "name": "Cordoba",
+          "logo": "https://media.api-sports.io/football/teams/713.png"
+        },
+        "away": {
+          "name": "Las Palmas",
+          "logo": "https://media.api-sports.io/football/teams/534.png"
+        },
+        "match": "Cordoba vs Las Palmas",
+        "league": "Segunda División (Espanha), 17.ª jornada",
+        "leagueId": 141,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/141.png",
+        "kickoff": "2026-12-07T17:30:00Z",
+        "odds": 1.44,
+        "bookmaker": "Bet365",
+        "score": 68,
+        "stake": 0.5,
+        "context_depth": "full",
+        "modelo": "gap",
+        "gap": {
+          "pressao": 37.7,
+          "prob_modelo": 0.73,
+          "prob_mercado": 0.655,
+          "valor": 0.052
+        },
+        "tese": "O Córdoba é das equipas que mais golos dão na Segunda: os últimos cinco da liga acabaram 3-1, 3-0, 3-3, 3-0 e 2-2, e em casa os jogos dele levam mais de três golos de média. O Las Palmas fora vai pelo mesmo caminho, com 13 marcados e 14 sofridos em oito jogos. Nenhuma das equipas tem baixas, segundo a API e o SportsGambler, e os onzes prováveis trazem os avançados todos (Diego Bri e El Jebari de um lado, Jesé e Miyashiro do outro). O que trava é o Las Palmas do Albert Sánchez, que chegou no fim de Outubro e fechou a baliza em dois dos cinco jogos da liga desde então; o SportsGambler vai num 2-0 do Córdoba. Meia stake, como sempre neste mercado.",
+        "factors": [
+          "Forma API, Córdoba últimos 5 da Segunda: 3-1 fora Cádiz, 3-0 Oviedo, 3-3 fora Mallorca, 3-0 Ceuta, 2-2 fora Celta B — 5/5 com mais de 2.5",
+          "Classificação API, Segunda 2026/27: Córdoba 8.º (26 pts), 31-26 em 16 jogos, em casa 5V-0E-2D com 14-8 (n=7); Las Palmas 9.º (26 pts), 25-23, fora 4V-0E-4D com 13-14 (n=8)",
+          "FootyStats, Segunda 2026/27: Córdoba em casa (n=7) 3,14 golos por jogo, xG 1,88 e xGA 1,13, balizas a zero 43%; Las Palmas fora (n=8) 3,38 golos por jogo, xG 1,25 e xGA 1,64, balizas a zero 38%",
+          "Las Palmas com Albert Sánchez (RTVC, apresentado a 29/10): 3-2 fora Oviedo, 2-0 Eldense, 0-1 fora Granada, 2-0 fora Sporting, 4-1 Andorra (API) — mais de 2.5 em 2/5",
+          "H2H oficial (API, Segunda), do lado do Córdoba: 2-1 fora, 1-3, 0-1 fora, 4-1 — mais de 2.5 em 3/4",
+          "Baixas: nenhuma nas duas fontes (API /injuries vazia; SportsGambler sem lesionados nem castigados nos dois)",
+          "Preço: Bet365 1.44, Pinnacle 1.47, 1xBet 1.42, Marathonbet 1.37; modelo de golos 73% contra 65,5% do mercado; footballpredictions.com 61% mais de 2.5; SportsGambler vai no Córdoba vence, 2-0"
+        ],
+        "sources": [
+          "API-Football — /fixtures?team= (últimos 8), /fixtures/headtohead, /injuries?fixture=1570052 (vazia), /standings 141/2026, /coachs, /odds todas as casas",
+          "SportsGambler — cordoba-vs-las-palmas-prediction-lineups-odds-2026-12-07 (sem baixas, onzes, pick Córdoba 2-0)",
+          "FootyStats — ud-las-palmas-vs-cordoba-cf-h2h-stats (splits casa/fora 2026/27)",
+          "RTVC / El Gol Digital — Albert Sánchez treinador do Las Palmas desde 29/10/2026",
+          "footballpredictions.com — cordoba-vs-las-palmas-prediction-07-12-2026 (modelo 61% mais de 2.5)",
+          "golos/previsoes/2026-12-07.json — sinal mais, valor 5,2% na Bet365"
+        ],
+        "odd_nossa": 1.44,
+        "justo_gravado_em": "2026-12-07T07:16:11.183Z",
+        "odd_justa_ref": 1.511,
+        "prob_justa": 0.6618,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "5:over 2.5",
+        "ev_justo": -0.0471,
+        "justo_at": "2026-12-07T04:20:17+00:00",
+        "clv_api": -0.0445,
+        "fecho_idade_min": 68,
+        "odd_fecho_ref": 1.507,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-07T16:22:14+00:00",
+        "fecho_aproximado": false,
+        "clv": -0.0445,
+        "final_score": "4-1",
+        "result": "GREEN",
+        "hit": true,
+        "note": "Cordoba vs Las Palmas 4-1: pick certo.",
+        "return": 0.72,
+        "pnl": 0.22
+      }
+    ],
+    "accumulators": [
+      {
+        "label": "curto",
+        "combined_odds": 2.52,
+        "score": 65,
+        "stake": 0.5,
+        "bookmaker": "Bet365",
+        "notes": "Al-Hilal vence, Leiria com empate devolve e mais de 1.5 no Panetolikos-Atromitos, tudo na Bet365 (a 1xBet não tem empate devolve). Três ligas diferentes (Ásia, Portugal, Grécia), sem ambas marcam. Era o único trio da lista que chegava aos 2,50.",
+        "selections": [
+          {
+            "sport": "football",
+            "bookmaker": "Bet365",
+            "fixtureId": 1630003,
+            "match": "Al-Hilal Saudi FC vs Al Ain",
+            "league": "Liga dos Campeões da Ásia (Elite)",
+            "leagueId": 17,
+            "pick": "Al-Hilal Saudi FC vence",
+            "odds": 1.36,
+            "kickoff": "2026-12-07T18:15:00Z",
+            "score": 65,
+            "factors": [
+              "Forma API, últimos 5 oficiais: 3-0 Al Diriyah, 3-1 fora Al-Ettifaq, 2-2 fora Neftchi (ACL), 2-0 Shabab Al Ahli (ACL), 2-0 Al-Fateh — 4/5 vitórias",
+              "H2H oficial (API, ACL), do lado do Al-Hilal: 5-4 fora, 2-1, 2-4 fora, 2-0, 1-0 fora — 4/5 vitórias",
+              "Baixas: API vazia; sem notícia de equipa de Dezembro de 2026 na pesquisa (no curto não é exigida)",
+              "Preço: Bet365 1.36, Pinnacle 1.35, 1xBet 1.40, Marathonbet 1.36"
+            ],
+            "odd_nossa": 1.36,
+            "justo_gravado_em": "2026-12-07T07:16:11.189Z",
+            "odd_justa_ref": 1.381,
+            "prob_justa": 0.7242,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": -0.0151,
+            "justo_at": "2026-12-07T04:18:14+00:00",
+            "clv_api": 0.0768,
+            "fecho_idade_min": 15,
+            "odd_fecho_ref": 1.263,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-07T18:00:13+00:00",
+            "fecho_aproximado": false,
+            "clv": 0.0768,
+            "final_score": "1-0",
+            "result": "GREEN",
+            "hit": true
+          },
+          {
+            "sport": "football",
+            "bookmaker": "Bet365",
+            "fixtureId": 1576551,
+            "match": "União de Leiria vs Chaves",
+            "league": "Liga Portugal 2, 13.ª jornada",
+            "leagueId": 95,
+            "pick": "União de Leiria vence, empate devolve (DNB)",
+            "odds": 1.36,
+            "kickoff": "2026-12-07T18:00:00Z",
+            "score": 65,
+            "factors": [
+              "Forma API, últimos 5 oficiais: 1-1 Sporting B, 0-1 fora Farense, 4-2 Leça (Taça), 3-2 fora Torreense, 2-1 AVS — 3/5 vitórias, 4/5 sem perder",
+              "H2H oficial (API, Liga 2): 2-0 fora, 2-1, 2-0 fora, 1-1 — 3 vitórias e 1 empate em 4 encontros",
+              "Chaves fora 0V-1E-5D com 3-13 (classificação API, n=6)",
+              "Preço: Bet365 empate devolve 1.36; 1X2 Pinnacle 1.81, 1xBet 1.80"
+            ],
+            "odd_nossa": 1.36,
+            "justo_gravado_em": "2026-12-07T07:16:11.189Z",
+            "odd_justa_ref": 1.411,
+            "prob_justa": 0.7087,
+            "fonte_justa": "Pinnacle 1X2",
+            "mercado_ref": "1:DNB home",
+            "ev_justo": -0.0362,
+            "justo_at": "2026-12-07T03:34:14+00:00",
+            "clv_api": -0.0272,
+            "fecho_idade_min": 91,
+            "odd_fecho_ref": 1.398,
+            "fonte_fecho": "Pinnacle 1X2",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-07T16:29:14+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0272,
+            "final_score": "2-4",
+            "result": "RED",
+            "hit": false
+          },
+          {
+            "sport": "football",
+            "bookmaker": "Bet365",
+            "fixtureId": 1593378,
+            "match": "Panetolikos vs Atromitos",
+            "league": "Super League (Grécia), 14.ª jornada",
+            "leagueId": 197,
+            "pick": "Mais de 1.5 golos",
+            "odds": 1.36,
+            "kickoff": "2026-12-07T17:00:00Z",
+            "score": 65,
+            "factors": [
+              "H2H oficial (API, Super League): 2-1, 1-1, 0-1, 0-2, 0-1 — mais de 1.5 em 3/5 (amigáveis excluídos)",
+              "Forma API, Panetolikos últimos 5 da liga: 0-3, 1-0, 0-3, 0-1, 0-5 — 3/5; Atromitos últimos 5 oficiais: 5-0 (Taça), 0-4, 1-1, 0-0, 3-0 — 4/5",
+              "O modelo de golos também dá mais golos neste jogo (sinal mais, valor só na Pinnacle)",
+              "Preço: Bet365 1.36, Pinnacle 1.38, 1xBet 1.32"
+            ],
+            "odd_nossa": 1.36,
+            "justo_gravado_em": "2026-12-07T07:16:11.190Z",
+            "odd_justa_ref": 1.42,
+            "prob_justa": 0.7042,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "5:over 1.5",
+            "ev_justo": -0.0423,
+            "justo_at": "2026-12-07T00:33:16+00:00",
+            "clv_api": -0.0969,
+            "fecho_idade_min": 24,
+            "odd_fecho_ref": 1.506,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-07T16:36:20+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0969,
+            "final_score": "2-1",
+            "result": "GREEN",
+            "hit": true
+          }
+        ],
+        "result": "RED",
+        "return": 0,
+        "pnl": -0.5
+      }
+    ],
+    "summary": {
+      "total": 2,
+      "green": 2,
+      "red": 0,
+      "hit_rate": 100,
+      "total_stake": 1.5,
+      "total_return": 2.28,
+      "pnl": 0.78,
+      "roi_pct": 52,
+      "accumulators_total": 1,
+      "accumulators_green": 0,
+      "accumulators_red": 1,
+      "accumulators_stake": 0.5,
+      "accumulators_return": 0.0,
+      "accumulators_pnl": -0.5,
+      "combined_stake": 2.0,
+      "combined_return": 2.28,
+      "combined_pnl": 0.28,
+      "combined_roi_pct": 14
+    },
+    "sombra": [
+      {
+        "market": "over25",
+        "marketLabel": "Mais/menos 2.5 golos",
+        "pick": "Menos de 2.5 golos",
+        "fixtureId": 1550226,
+        "home": {
+          "name": "Venezia",
+          "logo": "https://media.api-sports.io/football/teams/517.png"
+        },
+        "away": {
+          "name": "Sassuolo",
+          "logo": "https://media.api-sports.io/football/teams/488.png"
+        },
+        "match": "Venezia vs Sassuolo",
+        "league": "Serie A (Itália), 14.ª jornada",
+        "leagueId": 135,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/135.png",
+        "kickoff": "2026-12-07T17:30:00Z",
+        "odds": 2,
+        "bookmaker": "Marathonbet",
+        "score": 60,
+        "stake": 0,
+        "stake_proposta": 0.5,
+        "shadow": true,
+        "context_depth": "full",
+        "modelo": "gap",
+        "gap": {
+          "pressao": 38.4,
+          "prob_modelo": 0.53,
+          "prob_mercado": 0.49,
+          "valor": 0.06
+        },
+        "motivo_sombra": "A investigação vai contra o lado do modelo. O Venezia marca pouco (8 golos em 13 jogos), mas o Sassuolo fora sofre 2,5 por jogo e os seus seis jogos fora deram 21 golos; os dois jogos oficiais entre eles foram 1-4 e 1-3, e o SportsGambler mete mais de 2.5 no bilhete do Venezia. Score 60, abaixo do piso de 65 dos modelos. Também está na banda de 1.90 a 2.10, onde só sai com valor na 1xBet.",
+        "tese": "O Venezia é o último e marca pouquíssimo, o que puxa para menos golos, mas o Sassuolo perdeu seis dos últimos sete da liga e sofre dois ou mais em quase todos fora. Não dá para fiar no menos.",
+        "factors": [
+          "Classificação API, Serie A 2026/27: Venezia 20.º, 8-25, em casa 5-11 (n=7); Sassuolo 17.º, fora 0V-1E-5D com 6-15 (n=6)",
+          "Forma API, Sassuolo últimos 5 oficiais: 1-2 fora Juventus (Taça), 0-0 Napoli, 0-2 Genoa, 0-3 fora Roma, 2-4 Fiorentina",
+          "H2H oficial (API, Serie A): 1-4 e 1-3 do lado do Venezia",
+          "Baixas (API + SportsGambler concordam): Venezia sem Sverko e Franjic (o SG acrescenta Korac, Compagnon e Correia); Sassuolo sem Adzic, Boloca, Koné, Leysen e Turati; Berardi volta",
+          "Preço: Marathonbet 2.00, Bet365 1.91, 1xBet 2.03, Pinnacle 1.99"
+        ],
+        "sources": [
+          "API-Football — forma, H2H, /injuries?fixture=1550226, /standings 135/2026, /odds",
+          "SportsGambler — venezia-vs-sassuolo-prediction-lineups-odds-2026-12-07 (pick Venezia, bilhete com mais de 2.5)",
+          "golos/previsoes/2026-12-07.json — sinal menos, valor 6,0% na Marathonbet"
+        ],
+        "odd_nossa": 2,
+        "justo_gravado_em": "2026-12-07T07:16:11.186Z",
+        "odd_justa_ref": 2.062,
+        "prob_justa": 0.4851,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "5:under 2.5",
+        "ev_justo": -0.0299,
+        "justo_at": "2026-12-07T06:00:22+00:00",
+        "clv_api": -0.0186,
+        "fecho_idade_min": 85,
+        "odd_fecho_ref": 2.038,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-07T16:05:24+00:00",
+        "fecho_aproximado": false,
+        "clv": -0.0186,
+        "final_score": "2-1",
+        "result": "RED",
+        "hit": false,
+        "note": "Venezia vs Sassuolo 2-1: pick falhado.",
+        "return": 0,
+        "pnl": 0
+      },
+      {
+        "market": "favorites",
+        "marketLabel": "Vitória",
+        "pick": "União de Leiria vence",
+        "fixtureId": 1576551,
+        "home": {
+          "name": "União de Leiria",
+          "logo": "https://media.api-sports.io/football/teams/4662.png"
+        },
+        "away": {
+          "name": "Chaves",
+          "logo": "https://media.api-sports.io/football/teams/223.png"
+        },
+        "match": "União de Leiria vs Chaves",
+        "league": "Liga Portugal 2, 13.ª jornada",
+        "leagueId": 95,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/95.png",
+        "kickoff": "2026-12-07T18:00:00Z",
+        "odds": 1.8,
+        "bookmaker": "1xBet",
+        "score": 70,
+        "stake": 0,
+        "stake_proposta": 0.5,
+        "shadow": true,
+        "context_depth": "partial",
+        "motivo_sombra": "Score 70, abaixo do piso de 75, e sem segunda fonte para as baixas: a API não lista ninguém e o SportsGambler não tem página do jogo. O Chaves fora é o pior da liga e o Leiria ganhou três dos quatro jogos entre os dois, mas em casa o Leiria só fez 7-6 em seis jogos e a 1xBet paga abaixo do justo da Pinnacle.",
+        "tese": "O Chaves é o pior visitante da Liga 2 e o Leiria leva vantagem clara no histórico, mas em casa não convence e o preço não tem folga.",
+        "factors": [
+          "Classificação API, Liga 2 2026/27: Leiria 9.º (18 pts), em casa 3V-1E-2D com 7-6 (n=6); Chaves 17.º (9 pts), fora 0V-1E-5D com 3-13 (n=6)",
+          "Forma API, Leiria últimos 5 oficiais: 1-1 Sporting B, 0-1 fora Farense, 4-2 Leça (Taça), 3-2 fora Torreense, 2-1 AVS",
+          "H2H oficial (API, Liga 2), do lado do Leiria: 2-0 fora, 2-1, 2-0 fora, 1-1 — 3V-1E",
+          "BetMines: Leiria 59%, empate 24%, Chaves 18%",
+          "Preço: 1xBet 1.80, Pinnacle 1.81 (justo perto de 1.90), Bet365 1.80"
+        ],
+        "sources": [
+          "API-Football — forma, H2H, /injuries?fixture=1576551 (vazia), /standings 95/2026, /odds",
+          "BetMines / Starting11 — previsão e H2H",
+          "SportsGambler — sem página do jogo"
+        ],
+        "odd_nossa": 1.8,
+        "justo_gravado_em": "2026-12-07T07:16:11.187Z",
+        "odd_justa_ref": 1.868,
+        "prob_justa": 0.5354,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "1:home",
+        "ev_justo": -0.0363,
+        "justo_at": "2026-12-07T03:34:14+00:00",
+        "clv_api": -0.0233,
+        "fecho_idade_min": 91,
+        "odd_fecho_ref": 1.843,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-07T16:29:14+00:00",
+        "fecho_aproximado": false,
+        "clv": -0.0233,
+        "final_score": "2-4",
+        "result": "RED",
+        "hit": false,
+        "note": "União de Leiria vs Chaves 2-4: pick falhado.",
+        "return": 0,
+        "pnl": 0
+      }
+    ],
+    "sombra_accumulators": [
+      {
+        "label": "curto-vence",
+        "combined_odds": 2.52,
+        "score": 65,
+        "stake": 0,
+        "shadow": true,
+        "igual_ao_real": true,
+        "bookmaker": "Bet365",
+        "notes": "Igual ao curto: a única perna trocável é o mais de 1.5 no Panetolikos-Atromitos, e não há outra vitória que tenha passado a lista curta (só o Al-Hilal, que já lá está). O empate devolve não se troca.",
+        "selections": [
+          {
+            "sport": "football",
+            "bookmaker": "Bet365",
+            "fixtureId": 1630003,
+            "match": "Al-Hilal Saudi FC vs Al Ain",
+            "league": "Liga dos Campeões da Ásia (Elite)",
+            "leagueId": 17,
+            "pick": "Al-Hilal Saudi FC vence",
+            "odds": 1.36,
+            "kickoff": "2026-12-07T18:15:00Z",
+            "score": 65,
+            "factors": [
+              "Forma API, últimos 5 oficiais: 3-0 Al Diriyah, 3-1 fora Al-Ettifaq, 2-2 fora Neftchi (ACL), 2-0 Shabab Al Ahli (ACL), 2-0 Al-Fateh — 4/5 vitórias",
+              "H2H oficial (API, ACL), do lado do Al-Hilal: 5-4 fora, 2-1, 2-4 fora, 2-0, 1-0 fora — 4/5 vitórias",
+              "Baixas: API vazia; sem notícia de equipa de Dezembro de 2026 na pesquisa (no curto não é exigida)",
+              "Preço: Bet365 1.36, Pinnacle 1.35, 1xBet 1.40, Marathonbet 1.36"
+            ],
+            "odd_nossa": 1.36,
+            "justo_gravado_em": "2026-12-07T07:16:11.190Z",
+            "odd_justa_ref": 1.381,
+            "prob_justa": 0.7242,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": -0.0151,
+            "justo_at": "2026-12-07T04:18:14+00:00",
+            "clv_api": 0.0768,
+            "fecho_idade_min": 15,
+            "odd_fecho_ref": 1.263,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-07T18:00:13+00:00",
+            "fecho_aproximado": false,
+            "clv": 0.0768,
+            "final_score": "1-0",
+            "result": "GREEN",
+            "hit": true
+          },
+          {
+            "sport": "football",
+            "bookmaker": "Bet365",
+            "fixtureId": 1576551,
+            "match": "União de Leiria vs Chaves",
+            "league": "Liga Portugal 2, 13.ª jornada",
+            "leagueId": 95,
+            "pick": "União de Leiria vence, empate devolve (DNB)",
+            "odds": 1.36,
+            "kickoff": "2026-12-07T18:00:00Z",
+            "score": 65,
+            "factors": [
+              "Forma API, últimos 5 oficiais: 1-1 Sporting B, 0-1 fora Farense, 4-2 Leça (Taça), 3-2 fora Torreense, 2-1 AVS — 3/5 vitórias, 4/5 sem perder",
+              "H2H oficial (API, Liga 2): 2-0 fora, 2-1, 2-0 fora, 1-1 — 3 vitórias e 1 empate em 4 encontros",
+              "Chaves fora 0V-1E-5D com 3-13 (classificação API, n=6)",
+              "Preço: Bet365 empate devolve 1.36; 1X2 Pinnacle 1.81, 1xBet 1.80"
+            ],
+            "odd_nossa": 1.36,
+            "justo_gravado_em": "2026-12-07T07:16:11.190Z",
+            "odd_justa_ref": 1.411,
+            "prob_justa": 0.7087,
+            "fonte_justa": "Pinnacle 1X2",
+            "mercado_ref": "1:DNB home",
+            "ev_justo": -0.0362,
+            "justo_at": "2026-12-07T03:34:14+00:00",
+            "clv_api": -0.0272,
+            "fecho_idade_min": 91,
+            "odd_fecho_ref": 1.398,
+            "fonte_fecho": "Pinnacle 1X2",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-07T16:29:14+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0272,
+            "final_score": "2-4",
+            "result": "RED",
+            "hit": false
+          },
+          {
+            "sport": "football",
+            "bookmaker": "Bet365",
+            "fixtureId": 1593378,
+            "match": "Panetolikos vs Atromitos",
+            "league": "Super League (Grécia), 14.ª jornada",
+            "leagueId": 197,
+            "pick": "Mais de 1.5 golos",
+            "odds": 1.36,
+            "kickoff": "2026-12-07T17:00:00Z",
+            "score": 65,
+            "factors": [
+              "H2H oficial (API, Super League): 2-1, 1-1, 0-1, 0-2, 0-1 — mais de 1.5 em 3/5 (amigáveis excluídos)",
+              "Forma API, Panetolikos últimos 5 da liga: 0-3, 1-0, 0-3, 0-1, 0-5 — 3/5; Atromitos últimos 5 oficiais: 5-0 (Taça), 0-4, 1-1, 0-0, 3-0 — 4/5",
+              "O modelo de golos também dá mais golos neste jogo (sinal mais, valor só na Pinnacle)",
+              "Preço: Bet365 1.36, Pinnacle 1.38, 1xBet 1.32"
+            ],
+            "odd_nossa": 1.36,
+            "justo_gravado_em": "2026-12-07T07:16:11.190Z",
+            "odd_justa_ref": 1.42,
+            "prob_justa": 0.7042,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "5:over 1.5",
+            "ev_justo": -0.0423,
+            "justo_at": "2026-12-07T00:33:16+00:00",
+            "clv_api": -0.0969,
+            "fecho_idade_min": 24,
+            "odd_fecho_ref": 1.506,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-07T16:36:20+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0969,
+            "final_score": "2-1",
+            "result": "GREEN",
+            "hit": true
+          }
+        ],
+        "result": "RED",
+        "return": 0,
+        "pnl": 0,
+        "pnl_se_apostado": -1
+      }
+    ],
+    "sombra_summary": {
+      "total": 2,
+      "green": 0,
+      "red": 2,
+      "push": 0,
+      "pending": 0,
+      "pnl_se_apostadas": -2.0,
+      "curto_vence": {
+        "total": 1,
+        "green": 0,
+        "red": 1,
+        "pending": 0,
+        "pnl_se_apostado": -1.0,
+        "iguais": 1
+      }
+    }
+  },
+  "btts": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "cards": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "over25": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "corners": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "live_alerts": {
+    "alerts": [
+      {
+        "fixtureId": 1570048,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 11.5 cantos no jogo",
+        "match": "Burgos vs Cadiz",
+        "league": "Segunda División (Espanha)",
+        "elapsed": 45,
+        "score": "1-2",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 2,
+        "odds": 2,
+        "oddMinima": 1.8,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            5,
+            2
+          ],
+          "amarelos": [
+            1,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "shortlist",
+        "justificacao": "Já há 7 cantos ao intervalo, 5 deles do Burgos, e o Burgos perde 1-2 em casa, por isso vai ter de ir para cima do Cádiz na 2ª parte. Bastam 5 cantos nos últimos 45 minutos, e em jogos parecidos isso acontece em seis de cada dez.",
+        "confianca": 56,
+        "probImplicita": 0.5,
+        "oddAoVivoMercado": {
+          "at": "2026-12-07T16:04:17+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Total Corners",
+              "linha": "11.5",
+              "lado": "over",
+              "odd": 2
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "11",
+              "lado": "over",
+              "odd": 2
+            },
+            {
+              "mercado": "Last Team to Score (3 way)",
+              "linha": "-",
+              "lado": "2",
+              "odd": 2
+            },
+            {
+              "mercado": "Total Cards",
+              "linha": "6.5",
+              "lado": "over",
+              "odd": 2
+            }
+          ]
+        },
+        "sentAt": 1796659582765,
+        "probModeloA": 0.5884,
+        "pushA": 0,
+        "valorA": 0.1768,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.4506,
+        "golos2pB": 1.3857,
+        "ligaForaDoTreinoA": true,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 4,
+        "finalAway": 3,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1796664702509,
+        "pnlSombra": -0.5
+      },
+      {
+        "fixtureId": 1593378,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Menos de 10.5 cantos no jogo",
+        "match": "Panetolikos vs Atromitos",
+        "league": "Super League (Grécia), 14.ª jornada",
+        "elapsed": 45,
+        "score": "2-1",
+        "homeGoalsAtAlert": 2,
+        "awayGoalsAtAlert": 1,
+        "odds": 2,
+        "oddMinima": 1.75,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            4,
+            2
+          ],
+          "amarelos": [
+            2,
+            2
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "boletim",
+        "justificacao": "Vão 6 cantos (4-2), por isso chegam até mais 4 na 2ª parte. Na liga grega, com um golo de diferença ao intervalo, só 4 em cada 10 jogos dão 5 ou mais cantos na 2ª parte, e a casa paga isto a 2.00.",
+        "confianca": 58,
+        "probImplicita": 0.5,
+        "oddAoVivoMercado": {
+          "at": "2026-12-07T17:49:52+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "4th Goal in Interval",
+              "linha": "70",
+              "lado": "yes",
+              "odd": 2
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "10.5",
+              "lado": "under",
+              "odd": 2
+            },
+            {
+              "mercado": "Asian Handicap",
+              "linha": "-0.25",
+              "lado": "away",
+              "odd": 2
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "11",
+              "lado": "under",
+              "odd": 2
+            },
+            {
+              "mercado": "Away Team Goals",
+              "linha": "1.5",
+              "lado": "under",
+              "odd": 2
+            },
+            {
+              "mercado": "Total Cards",
+              "linha": "9.5",
+              "lado": "over",
+              "odd": 2
+            }
+          ]
+        },
+        "sentAt": 1796665874851,
+        "probModeloA": 0.5643,
+        "pushA": 0,
+        "valorA": 0.1285,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.2786,
+        "golos2pB": 1.2802,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 1,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1796670928303,
+        "pnlSombra": 0.5
+      },
+      {
+        "fixtureId": 1556727,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 8 cantos no jogo",
+        "match": "Hibernian vs Rangers",
+        "league": "Premiership (Escócia), 17.ª jornada",
+        "elapsed": 45,
+        "score": "0-1",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 1,
+        "odds": 1.571,
+        "oddMinima": 1.55,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            0,
+            4
+          ],
+          "amarelos": [
+            2,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "boletim",
+        "justificacao": "Vão 4 cantos, todos do Rangers, e faltam 5 na 2ª parte. Na liga escocesa, com um golo de diferença ao intervalo, isso aconteceu em 7 de cada 10 jogos, e agora o Hibernian, a perder em casa, tem de ir para a frente.",
+        "confianca": 65,
+        "probImplicita": 0.637,
+        "oddAoVivoMercado": {
+          "at": "2026-12-07T20:50:25+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Corners",
+              "linha": "8",
+              "lado": "over",
+              "odd": 1.571
+            },
+            {
+              "mercado": "Next 10 Minutes Total",
+              "linha": "50",
+              "lado": "cards/under  0.5",
+              "odd": 1.571
+            },
+            {
+              "mercado": "Away 2nd Goal in Interval",
+              "linha": "70",
+              "lado": "no",
+              "odd": 1.571
+            }
+          ]
+        },
+        "sentAt": 1796676691665,
+        "probModeloA": 0.6607,
+        "pushA": 0.1444,
+        "valorA": 0.1823,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.6091,
+        "golos2pB": 1.6881,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "GREEN",
+        "finalHome": 1,
+        "finalAway": 2,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1796681740000,
+        "pnlSombra": 0.2855
+      },
+      {
+        "fixtureId": 1575554,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Menos de 7.5 cantos no jogo",
+        "match": "Alverca vs Moreirense",
+        "league": "Primeira Liga",
+        "elapsed": 45,
+        "score": "2-0",
+        "homeGoalsAtAlert": 2,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.875,
+        "oddMinima": 1.65,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            0,
+            3
+          ],
+          "amarelos": [
+            0,
+            2
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "Na 1ª parte houve só 3 cantos, todos do Moreirense. Na Primeira Liga, quando há 2 golos de diferença ao intervalo, a 2ª parte só dá 5 ou mais cantos em cerca de um terço dos jogos, por isso chegam 4 ou menos até ao fim.",
+        "confianca": 62,
+        "probImplicita": 0.533,
+        "oddAoVivoMercado": {
+          "at": "2026-12-07T21:04:59+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Corners",
+              "linha": "7.5",
+              "lado": "under",
+              "odd": 1.875
+            }
+          ]
+        },
+        "sentAt": 1796677631941,
+        "probModeloA": 0.4887,
+        "pushA": 0,
+        "valorA": -0.0837,
+        "aprovaA": false,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.442,
+        "golos2pB": 1.3714,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": 0.5066,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 4,
+        "finalAway": 2,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1796681740000,
+        "pnlSombra": 0.4375
+      },
+      {
+        "fixtureId": 1630001,
+        "jogo": "Al-Wasl FC vs Al-Ittihad FC",
+        "liga": "AFC Champions League Elite",
+        "pais": "World",
+        "ko": "2026-12-07T16:00:00+00:00",
+        "casa": "Al-Wasl FC",
+        "visitante": "Al-Ittihad FC",
+        "pVisitanteMarca": 0.9093,
+        "pCasaMarca": 0.8101,
+        "pRegra": 0.7366,
+        "lambdaFora": 2.4001,
+        "lambdaCasa": 1.6612,
+        "foraMarcou": 3,
+        "foraJogos": 3,
+        "casaSofreu": 2,
+        "casaJogos": 2,
+        "taxaLiga": {
+          "casa": 1.727,
+          "fora": 1.314,
+          "n": 91
+        },
+        "odd1xbet": 1.38,
+        "pJustaFormula": 0.6716,
+        "pConsenso": 0.6647,
+        "nCasas": 6,
+        "evFormula": -0.0732,
+        "evConsenso": -0.0828,
+        "oddJusta": 1.49,
+        "fonteJusta": "fórmula",
+        "oddMinima": 1.55,
+        "stake": 0,
+        "semValor": true,
+        "oddsUpdate": "2026-12-07T06:00:22+00:00",
+        "tipo": "manha",
+        "mercado": "ambas sim",
+        "stakeSombra": 0.5,
+        "shadow": true,
+        "sombraMotivo": "ambas-sem-valor",
+        "noticia": {
+          "baixa_grave": false,
+          "quem": [],
+          "resumo": "Não encontrei nenhuma notícia confirmada e de hoje ou de ontem à noite sobre baixas no ataque do Al-Ittihad para este jogo. As peças encontradas são antigas ou sem data clara, e o onze ainda não saiu.",
+          "link": null,
+          "onze_publicado": false,
+          "pesquisas": 3
+        },
+        "saltos": [],
+        "segundaCandidata": {
+          "fixtureId": 1552547,
+          "jogo": "Rodez vs Reims",
+          "ko": "2026-12-07T19:45:00+00:00",
+          "pVisitanteMarca": 0.8197,
+          "pCasaMarca": 0.7129
+        },
+        "porque": "regra do dono: Al-Ittihad FC marca fora 91%, Al-Wasl FC marca em casa 81%; sem valor (EV -7.3% na fórmula, -8.3% no consenso de 6 casas)",
+        "origem": "ambas",
+        "strategy": "🟢🟢 AMBAS",
+        "match": "Al-Wasl FC vs Al-Ittihad FC",
+        "league": "AFC Champions League Elite",
+        "market": "Ambas marcam: Sim",
+        "odds": 1.38,
+        "frase": "O Al-Ittihad FC marcou em 3 dos últimos 3 jogos fora, e o Al-Wasl FC sofreu em 2 dos últimos 2 em casa.",
+        "sentAt": 1796627983340,
+        "textoGrupo": "🟢🟢 <b>Ambas marcam — Al-Wasl FC vs Al-Ittihad FC</b> (16:00)\n\n📊 Al-Ittihad FC marca fora 91% · Al-Wasl FC marca em casa 81%\n💰 1xBet <b>@1.38</b> · justo @1.49 · sem valor hoje (stake 0)\n\nO Al-Ittihad FC marcou em 3 dos últimos 3 jogos fora, e o Al-Wasl FC sofreu em 2 dos últimos 2 em casa.",
+        "vaiNoBomDia": true,
+        "pertoEm": "2026-12-07T14:38:43.703Z",
+        "oddPertoDoJogo": 1.39,
+        "evPertoDoJogo": {
+          "formula": -0.0757,
+          "consenso": -0.0795
+        },
+        "stakePertoDoJogo": 0,
+        "noticiaPertoDoJogo": {
+          "baixa_grave": false,
+          "quem": [],
+          "resumo": "Não encontrei nenhuma baixa grave confirmada no ataque do Al-Ittihad para hoje. As notícias de ausências são de jogos anteriores, e o onze oficial não estava publicado.",
+          "link": null,
+          "onze_publicado": false,
+          "pesquisas": 2
+        },
+        "result": "GREEN",
+        "finalHome": 4,
+        "finalAway": 2,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1796681883324,
+        "pnlSombra": 0.19,
+        "odd_fecho_ref": 1.461,
+        "prob_fecho": 0.6843,
+        "fonte_fecho": "mediana 7 casas",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-07T12:20:19+00:00",
+        "fecho_idade_min": 220,
+        "clv": -0.0557,
+        "prob_fecho_formula": 0.6649,
+        "clv_formula": -0.0824
+      }
+    ],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "pending": 0,
+      "hit_rate": 0,
+      "stake_total": 0.0,
+      "stake_mensuravel": 0.0,
+      "return_mensuravel": 0.0,
+      "pnl_mensuravel": 0.0,
+      "roi_pct_mensuravel": 0,
+      "by_strategy": {}
+    },
+    "shadow_summary": {
+      "total": 5,
+      "green": 4,
+      "red": 1,
+      "pending": 0,
+      "pnl_se_apostadas": 0.91
+    }
+  },
+  "balance": 32.12,
+  "notes": "Dia positivo nas tips. O Rangers ganhou 2-1 em Easter Road (GREEN, +0,56) e o mais de 2.5 do Cordoba-Las Palmas acabou 4-1 (GREEN, +0,22). O curto caiu no Leiria, que perdeu 2-4 com o Chaves; o Al-Hilal e o Panetolikos passaram (RED, -0,5). Intervalo: nenhuma aposta, so sombra de cantos (3 GREEN, 1 RED). Ambas marcam da manha (Al-Wasl-Al-Ittihad) em sombra GREEN. Em sombra, o menos de 2.5 do Venezia-Sassuolo e o Leiria a vencer sairam RED, e o curto-vence RED. Sem multiplas da jornada a liquidar hoje. P&L do dia +0,28 stakes, banca de 31,84 para 32,12 stakes."
+}

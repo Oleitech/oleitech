@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-07",
+  "units": "stakes",
+  "alerts": [
+    {
+      "fixtureId": 1570048,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 11.5 cantos no jogo",
+      "match": "Burgos vs Cadiz",
+      "league": "Segunda División (Espanha)",
+      "elapsed": 45,
+      "score": "1-2",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 2,
+      "odds": 2,
+      "oddMinima": 1.8,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          5,
+          2
+        ],
+        "amarelos": [
+          1,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "shortlist",
+      "justificacao": "Já há 7 cantos ao intervalo, 5 deles do Burgos, e o Burgos perde 1-2 em casa, por isso vai ter de ir para cima do Cádiz na 2ª parte. Bastam 5 cantos nos últimos 45 minutos, e em jogos parecidos isso acontece em seis de cada dez.",
+      "confianca": 56,
+      "probImplicita": 0.5,
+      "oddAoVivoMercado": {
+        "at": "2026-12-07T16:04:17+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Total Corners",
+            "linha": "11.5",
+            "lado": "over",
+            "odd": 2
+          },
+          {
+            "mercado": "Match Corners",
+            "linha": "11",
+            "lado": "over",
+            "odd": 2
+          },
+          {
+            "mercado": "Last Team to Score (3 way)",
+            "linha": "-",
+            "lado": "2",
+            "odd": 2
+          },
+          {
+            "mercado": "Total Cards",
+            "linha": "6.5",
+            "lado": "over",
+            "odd": 2
+          }
+        ]
+      },
+      "sentAt": 1796659582765,
+      "probModeloA": 0.5884,
+      "pushA": 0,
+      "valorA": 0.1768,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.4506,
+      "golos2pB": 1.3857,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 4,
+      "finalAway": 3,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796664702509,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1593378,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 10.5 cantos no jogo",
+      "match": "Panetolikos vs Atromitos",
+      "league": "Super League (Grécia), 14.ª jornada",
+      "elapsed": 45,
+      "score": "2-1",
+      "homeGoalsAtAlert": 2,
+      "awayGoalsAtAlert": 1,
+      "odds": 2,
+      "oddMinima": 1.75,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          4,
+          2
+        ],
+        "amarelos": [
+          2,
+          2
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "boletim",
+      "justificacao": "Vão 6 cantos (4-2), por isso chegam até mais 4 na 2ª parte. Na liga grega, com um golo de diferença ao intervalo, só 4 em cada 10 jogos dão 5 ou mais cantos na 2ª parte, e a casa paga isto a 2.00.",
+      "confianca": 58,
+      "probImplicita": 0.5,
+      "oddAoVivoMercado": {
+        "at": "2026-12-07T17:49:52+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "4th Goal in Interval",
+            "linha": "70",
+            "lado": "yes",
+            "odd": 2
+          },
+          {
+            "mercado": "Total Corners",
+            "linha": "10.5",
+            "lado": "under",
+            "odd": 2
+          },
+          {
+            "mercado": "Asian Handicap",
+            "linha": "-0.25",
+            "lado": "away",
+            "odd": 2
+          },
+          {
+            "mercado": "Match Corners",
+            "linha": "11",
+            "lado": "under",
+            "odd": 2
+          },
+          {
+            "mercado": "Away Team Goals",
+            "linha": "1.5",
+            "lado": "under",
+            "odd": 2
+          },
+          {
+            "mercado": "Total Cards",
+            "linha": "9.5",
+            "lado": "over",
+            "odd": 2
+          }
+        ]
+      },
+      "sentAt": 1796665874851,
+      "probModeloA": 0.5643,
+      "pushA": 0,
+      "valorA": 0.1285,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.2786,
+      "golos2pB": 1.2802,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 2,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796670928303,
+      "pnlSombra": 0.5
+    },
+    {
+      "fixtureId": 1556727,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 8 cantos no jogo",
+      "match": "Hibernian vs Rangers",
+      "league": "Premiership (Escócia), 17.ª jornada",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.571,
+      "oddMinima": 1.55,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          0,
+          4
+        ],
+        "amarelos": [
+          2,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "boletim",
+      "justificacao": "Vão 4 cantos, todos do Rangers, e faltam 5 na 2ª parte. Na liga escocesa, com um golo de diferença ao intervalo, isso aconteceu em 7 de cada 10 jogos, e agora o Hibernian, a perder em casa, tem de ir para a frente.",
+      "confianca": 65,
+      "probImplicita": 0.637,
+      "oddAoVivoMercado": {
+        "at": "2026-12-07T20:50:25+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "8",
+            "lado": "over",
+            "odd": 1.571
+          },
+          {
+            "mercado": "Next 10 Minutes Total",
+            "linha": "50",
+            "lado": "cards/under  0.5",
+            "odd": 1.571
+          },
+          {
+            "mercado": "Away 2nd Goal in Interval",
+            "linha": "70",
+            "lado": "no",
+            "odd": 1.571
+          }
+        ]
+      },
+      "sentAt": 1796676691665,
+      "probModeloA": 0.6607,
+      "pushA": 0.1444,
+      "valorA": 0.1823,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.6091,
+      "golos2pB": 1.6881,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "GREEN",
+      "finalHome": 1,
+      "finalAway": 2,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796681740000,
+      "pnlSombra": 0.2855
+    },
+    {
+      "fixtureId": 1575554,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 7.5 cantos no jogo",
+      "match": "Alverca vs Moreirense",
+      "league": "Primeira Liga",
+      "elapsed": 45,
+      "score": "2-0",
+      "homeGoalsAtAlert": 2,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.875,
+      "oddMinima": 1.65,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          0,
+          3
+        ],
+        "amarelos": [
+          0,
+          2
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Na 1ª parte houve só 3 cantos, todos do Moreirense. Na Primeira Liga, quando há 2 golos de diferença ao intervalo, a 2ª parte só dá 5 ou mais cantos em cerca de um terço dos jogos, por isso chegam 4 ou menos até ao fim.",
+      "confianca": 62,
+      "probImplicita": 0.533,
+      "oddAoVivoMercado": {
+        "at": "2026-12-07T21:04:59+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Asian Corners",
+            "linha": "7.5",
+            "lado": "under",
+            "odd": 1.875
+          }
+        ]
+      },
+      "sentAt": 1796677631941,
+      "probModeloA": 0.4887,
+      "pushA": 0,
+      "valorA": -0.0837,
+      "aprovaA": false,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.442,
+      "golos2pB": 1.3714,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": 0.5066,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 4,
+      "finalAway": 2,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1796681740000,
+      "pnlSombra": 0.4375
+    }
+  ]
+}
