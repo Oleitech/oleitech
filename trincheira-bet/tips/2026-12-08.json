@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:15:04.583Z",
+  "units": "stakes",
+  "notes": "Terça de Liga dos Campeões, com a sexta jornada da fase de liga, e uma volta cheia do Championship. Sai uma tip só, a uma stake: o West Brom em casa com o Cardiff.\n\nO Cardiff ainda não ganhou fora esta época, nove jogos e sete derrotas, e o West Brom é segundo e não perde há oito. Falta-lhe o Price, o melhor marcador, mas ganhou os dois jogos sem ele. O risco é o histórico: os últimos cinco entre os dois deram três empates. O preço é justo, não é presente.\n\nNa Champions não há tip: os favoritos ou estão sem titulares, como o Bayern sem Kane e Musiala, o Barcelona sem Yamal e Pedri e o Nápoles com meia equipa de fora, ou pagam acima de 1.90 sem valor. O Wrexham com o Charlton ficou de fora por pouco, e o menos de 2.5 do modelo no Benevento-Padova caiu porque os números recentes dos dois dizem golos.\n\nSai um curto a meia stake a 2.81, três vitórias de três ligas: Larne, South Shields e Al Jabalain. A perna a vigiar é a do South Shields. Não há segundo curto: a única perna que o fechava era a Roma, e a Roma joga sem Pellegrini e Wesley contra um Sporting em forma.\n\nA múltipla da semana europeia não sai: das vinte e quatro candidatas nenhuma aguentou a pesquisa. Os jogos de quinta ainda não têm notícias de equipa e os de quarta têm baixas a mais. Não se força.\n\nExposição do dia: uma stake e meia.",
+  "tips": [
+    {
+      "market": "favorites",
+      "marketLabel": "Vitória",
+      "pick": "West Brom vence",
+      "fixtureId": 1563316,
+      "home": {
+        "name": "West Brom",
+        "logo": "https://media.api-sports.io/football/teams/60.png"
+      },
+      "away": {
+        "name": "Cardiff",
+        "logo": "https://media.api-sports.io/football/teams/43.png"
+      },
+      "match": "West Brom vs Cardiff",
+      "league": "Championship (Inglaterra), 20.ª jornada",
+      "leagueId": 40,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/40.png",
+      "kickoff": "2026-12-08T19:45:00Z",
+      "odds": 1.62,
+      "bookmaker": "1xBet",
+      "score": 78,
+      "stake": 1,
+      "context_depth": "full",
+      "tese": "O Cardiff ainda não ganhou fora esta época: nove jogos, dois empates e sete derrotas, 7 golos marcados e 19 sofridos, e nunca acabou um jogo fora sem sofrer. O West Brom é segundo, empatado em pontos com o Wolves, não perde há oito jogos da liga e em casa sofre menos de um golo por jogo. A baixa que pesa é o Isaac Price, o melhor marcador, fora com uma lesão no joelho desde o 2-2 com o Swansea, mas a equipa ganhou os dois jogos seguintes sem ele (1-0 ao Bristol City e 2-0 em Portsmouth). O risco está no histórico: os últimos cinco entre os dois deram três empates, dois deles 0-0 na Hawthorns, mas são de 2022 a 2025, com plantéis diferentes, e o Cardiff nunca ganhou. O preço não é presente: 1.62 na 1xBet contra 1.64 na Pinnacle.",
+      "factors": [
+        "Classificação API, Championship 2026/27 (19 jogos): West Brom 2.º com 38 pts, em casa 5V-3E-1D, 14-7 (n=9); Cardiff 18.º com 21 pts, fora 0V-2E-7D, 7-19 (n=9)",
+        "FootyStats, Championship 2026/27: West Brom em casa (n=9) 1,56 marcados e 0,78 sofridos por jogo, xG 1,71 e xGA 0,99, balizas a zero 33%, falhou marcar 11%; Cardiff fora (n=9) 0,78 marcados e 2,11 sofridos, xGA 1,95, balizas a zero 0%, falhou marcar 44%",
+        "Forma API, West Brom últimos 8 oficiais (Championship): 2-0 fora Portsmouth, 1-0 Bristol City, 3-1 fora Bolton, 2-2 fora Swansea, 3-0 Millwall, 1-1 Southampton, 3-1 fora West Ham, 1-1 fora Preston — 5V-3E",
+        "Forma API, Cardiff últimos 8 oficiais (Championship): 3-2 Lincoln, 0-3 fora Swansea, 0-4 Preston, 1-2 fora Norwich, 5-4 Burnley, 3-3 West Ham, 0-3 fora Wolves, 1-0 Birmingham — fora: 0-3, 1-2, 0-3",
+        "H2H oficial (API, Championship), do lado do West Brom: 0-0 fora (04/2025), 0-0 em casa (10/2024), 2-0 em casa (02/2024), 1-0 fora (11/2023), 1-1 fora (03/2023) — 2V-3E-0D; SportsGambler: West Brom invicto nos últimos 8 com o Cardiff",
+        "Baixas West Brom (duas fontes concordantes: API /injuries e Portsmouth News na antevisão de 05/12): Isaac Price (joelho), Diakité e Galves fora; o SportsGambler não lista ninguém (desactualizado). Cardiff: Isaak Davies fora (API e SportsGambler); a API acrescenta Chambers, Ng e Robertson (castigo) sem segunda fonte",
+        "Probabilidade: Pinnacle 1.64 (cerca de 59% sem margem); modelo da API (Poisson) 81% para o West Brom, conselho dupla hipótese 1X; SportsGambler escolhe West Brom vence",
+        "Treinadores: sem mudança recente encontrada no West Brom nem no Cardiff (pesquisa de 08/12; os despedimentos da época foram Preston, Lincoln e West Ham)",
+        "Preço: 1xBet 1.62, Pinnacle 1.64, Bet365 1.62, Marathonbet 1.60"
+      ],
+      "sources": [
+        "API-Football — /fixtures?team= (últimos 8 de cada), /fixtures/headtohead 60-43, /injuries?fixture=1563316, /standings 40/2026, /predictions, /odds todas as casas",
+        "SportsGambler — west-brom-vs-cardiff-prediction-lineups-odds-2026-12-08 (onzes, baixas, pick West Brom vence, Cardiff sem ganhar nos últimos 10 fora)",
+        "Portsmouth News — antevisão Portsmouth-West Brom (Price fora com lesão no joelho desde o Swansea; Diakité e Galves também fora)",
+        "FootyStats — west-bromwich-albion-fc-vs-cardiff-city-fc-h2h-stats (splits casa/fora 2026/27, jogo de 08/12/2026)",
+        "Forebet e Dimers — sem página para este jogo"
+      ],
+      "odd_nossa": 1.62,
+      "justo_gravado_em": "2026-12-08T07:15:04.642Z",
+      "odd_justa_ref": 1.676,
+      "prob_justa": 0.5968,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:home",
+      "ev_justo": -0.0332,
+      "justo_at": "2026-12-08T04:14:15+00:00"
+    }
+  ],
+  "sombra": [
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Menos de 2.5 golos",
+      "fixtureId": 1601645,
+      "home": {
+        "name": "Benevento",
+        "logo": "https://media.api-sports.io/football/teams/506.png"
+      },
+      "away": {
+        "name": "Padova",
+        "logo": "https://media.api-sports.io/football/teams/870.png"
+      },
+      "match": "Benevento vs Padova",
+      "league": "Serie B (Itália), 16.ª jornada",
+      "leagueId": 136,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/136.png",
+      "kickoff": "2026-12-08T11:30:00Z",
+      "odds": 2.05,
+      "bookmaker": "Marathonbet",
+      "score": 55,
+      "stake": 0,
+      "stake_proposta": 0.5,
+      "context_depth": "partial",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 40.6,
+        "prob_modelo": 0.513,
+        "prob_mercado": 0.469,
+        "valor": 0.051
+      },
+      "motivo_sombra": "A investigação vai contra o lado do modelo. Quatro dos últimos cinco jogos oficiais do Benevento tiveram três golos ou mais (1-2, 0-3, 5-0, 1-3) e três dos últimos cinco do Padova também (0-3, 1-2, 2-2). Score 55, abaixo do piso de 65 dos modelos. E está na banda de 1.90 a 2.10, onde só sairia com valor na 1xBet.",
+      "tese": "O modelo vê pouco jogo de ataque, mas os números recentes dizem outra coisa: o Benevento anda em jogos abertos, a ganhar 5-0 e a perder 0-3 e 1-3, e o Padova empata muito mas com golos.",
+      "factors": [
+        "Modelo de golos: pressão 40,6, prob. do menos 51,3% contra 46,9% do mercado, valor 5,1% na Marathonbet a 2.05 (Bet365 2.00, valor 2,5%)",
+        "Forma API, Benevento últimos 5 oficiais (Serie B): 1-2 fora Juve Stabia, 0-3 fora Palermo, 5-0 Empoli, 1-3 fora Sampdoria, 1-1 Avellino — 4/5 com 3+ golos",
+        "Forma API, Padova últimos 5 oficiais (Serie B): 1-1 Vicenza, 0-3 fora Modena, 1-2 Sampdoria, 1-1 fora Arezzo, 2-2 Empoli — 3/5 com 3+ golos",
+        "H2H oficial (API, Serie B): só dois, de 2018/19 (1-0 e 3-3)",
+        "Baixas: API /injuries vazia; sem segunda fonte procurada (a tese já caía pelos números)"
+      ],
+      "sources": [
+        "golos/previsoes/2026-12-08.json",
+        "API-Football — /fixtures?team= (últimos 8), /fixtures/headtohead 506-870, /injuries?fixture=1601645, /odds todas as casas"
+      ],
+      "odd_nossa": 2.05,
+      "justo_gravado_em": "2026-12-08T07:15:04.645Z",
+      "odd_justa_ref": 2.089,
+      "prob_justa": 0.4787,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:under 2.5",
+      "ev_justo": -0.0188,
+      "justo_at": "2026-12-08T04:33:15+00:00"
+    },
+    {
+      "market": "favorites",
+      "marketLabel": "Vitória",
+      "pick": "Wrexham vence",
+      "fixtureId": 1563318,
+      "home": {
+        "name": "Wrexham",
+        "logo": "https://media.api-sports.io/football/teams/1837.png"
+      },
+      "away": {
+        "name": "Charlton",
+        "logo": "https://media.api-sports.io/football/teams/1335.png"
+      },
+      "match": "Wrexham vs Charlton",
+      "league": "Championship (Inglaterra), 20.ª jornada",
+      "leagueId": 40,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/40.png",
+      "kickoff": "2026-12-08T19:45:00Z",
+      "odds": 1.7,
+      "bookmaker": "1xBet",
+      "score": 72,
+      "stake": 0,
+      "stake_proposta": 0.5,
+      "context_depth": "partial",
+      "motivo_sombra": "Score 72, abaixo do piso de 75. O Charlton fora é dos piores da liga (1V-2E-6D, 0,78 golos marcados e 2,11 sofridos por jogo), mas o Wrexham em casa ganha menos de metade (4V-3E-2D) e o xG dele em casa (1,29) fica abaixo do xGA (1,45). A API dá seis baixas no Wrexham e o SportsGambler só confirma o Sheaf, por isso o contexto fica partial. A 1xBet paga 1.70 contra 1.76 na Pinnacle.",
+      "tese": "O Charlton fora quase não pontua, mas o Wrexham em casa empata muito e cria pouco para um favorito.",
+      "factors": [
+        "Classificação API, Championship 2026/27: Wrexham 14.º, em casa 4V-3E-2D, 14-9 (n=9); Charlton 16.º, fora 1V-2E-6D, 7-19 (n=9)",
+        "FootyStats 2026/27: Wrexham em casa (n=9) xG 1,29 e xGA 1,45, ambas marcam 78%; Charlton fora (n=9) xG 0,95 e xGA 2,12, falhou marcar 44%",
+        "Forma API, Wrexham últimos 5 oficiais: 1-1 fora Norwich, 1-0 Portsmouth, 1-1 fora Bristol City, 1-0 fora Lincoln, 1-1 Wolves — 2V-3E",
+        "H2H oficial (API): 1-0 fora (02/2026, Championship), 1-0 em casa (11/2025, Championship), 3-0 (04/2025, League One), 2-2 fora (10/2024, League One) — 3V-1E",
+        "Baixas: Sheaf fora (API e SportsGambler); a API acrescenta Cacace, O’Hare, Revan, Smith e Windass sem segunda fonte; Charlton: o SG dá Mitchell e a API Apter, Chalobah, Mannion, Mbick e Sichenje — não concordam",
+        "SportsGambler escolhe Wrexham vence (1.72); modelo da API dupla hipótese 1X. Preço: 1xBet 1.70, Pinnacle 1.76, Bet365 1.73"
+      ],
+      "sources": [
+        "API-Football — /fixtures?team=, /fixtures/headtohead 1837-1335, /injuries?fixture=1563318, /standings 40/2026, /predictions, /odds",
+        "SportsGambler — wrexham-vs-charlton-prediction-lineups-odds-2026-12-08",
+        "FootyStats — charlton-athletic-fc-vs-wrexham-fc-h2h-stats"
+      ],
+      "odd_nossa": 1.7,
+      "justo_gravado_em": "2026-12-08T07:15:04.647Z",
+      "odd_justa_ref": 1.802,
+      "prob_justa": 0.5551,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:home",
+      "ev_justo": -0.0564,
+      "justo_at": "2026-12-08T04:14:15+00:00"
+    }
+  ],
+  "accumulators": [
+    {
+      "label": "curto",
+      "score": 65,
+      "stake": 0.5,
+      "bookmaker": "1xBet",
+      "combined_odds": 2.81,
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1562078,
+          "match": "Larne vs Dungannon Swifts",
+          "home": "Larne",
+          "away": "Dungannon Swifts",
+          "league": "Premiership (Irlanda do Norte)",
+          "leagueId": 408,
+          "kickoff": "2026-12-08T19:45:00Z",
+          "pick": "Larne vence",
+          "odds": 1.45,
+          "tese": "O Larne ganhou quatro dos últimos cinco jogos com o Dungannon, três deles em casa (3-0 em Novembro, 8-0 em Abril), e chega com três vitórias nos últimos cinco.",
+          "factors": [
+            "H2H oficial (API, Premiership), do lado do Larne: 3-0 em casa (11/2026), 8-0 em casa (04/2026), 2-1 em casa (03/2026), 2-1 fora (11/2025), 0-2 fora (10/2025) — 4/5 vitórias",
+            "Forma Larne (API), últimos 5 oficiais: 0-2 fora Linfield, 1-1 fora Glentoran, 3-2 fora Glentoran (Taça da Liga), 4-0 Ballymena, 3-0 Dungannon — 3/5 vitórias",
+            "Forma Dungannon (API), últimos 5 oficiais: 1-1 Glentoran, 1-0 fora Coleraine, 1-5 Coleraine (Taça da Liga), 3-1 Crusaders, 0-3 fora Larne",
+            "Baixas: API /injuries vazia; perna de curto, a Fase B não exige segunda fonte",
+            "Preço vitória Larne: 1xBet 1.45, Marathonbet 1.44, Bet365 1.50, Pinnacle 1.53"
+          ],
+          "odd_nossa": 1.45,
+          "justo_gravado_em": "2026-12-08T07:15:04.649Z",
+          "odd_justa_ref": 1.573,
+          "prob_justa": 0.6357,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0783,
+          "justo_at": "2026-12-08T04:13:14+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1587953,
+          "match": "South Shields vs Scarborough Athletic",
+          "home": "South Shields",
+          "away": "Scarborough Athletic",
+          "league": "National League North (Inglaterra)",
+          "leagueId": 50,
+          "kickoff": "2026-12-08T19:45:00Z",
+          "pick": "South Shields vence",
+          "odds": 1.5,
+          "tese": "O South Shields não perde há seis jogos oficiais, com cinco vitórias, e não perde com o Scarborough há cinco encontros; o Scarborough ganhou um dos últimos cinco.",
+          "factors": [
+            "H2H oficial (API, National League North), do lado do South Shields: 1-0 fora (08/2026), 2-2 fora (02/2026), 4-0 em casa (10/2025), 1-1 em casa (02/2025), 2-1 fora (08/2024) — 3/5 vitórias, 5/5 sem perder",
+            "Forma South Shields (API), últimos 5 oficiais: 3-1 King’s Lynn, 1-1 fora Telford, 2-1 Worksop, 4-2 fora Bedford, 1-0 fora Worksop (FA Trophy) — 4/5 vitórias",
+            "Forma Scarborough (API), últimos 5 oficiais: 1-1 fora Harborough, 1-4 Hereford, 2-0 Spalding, 1-2 fora Oxford City, 0-0 fora Spennymoor (FA Trophy) — 1/5 vitórias",
+            "Baixas: API /injuries sem registos; perna de curto, a Fase B não exige segunda fonte",
+            "Preço confirmado por jogo, a lista por data dava 1.37 desactualizado: 1xBet 1.50, Marathonbet 1.49, Bet365 1.50, Pinnacle 1.53"
+          ],
+          "odd_nossa": 1.5,
+          "justo_gravado_em": "2026-12-08T07:15:04.650Z",
+          "odd_justa_ref": 1.583,
+          "prob_justa": 0.6317,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0525,
+          "justo_at": "2026-12-08T00:00:24+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1604081,
+          "match": "Al Jabalain vs Al Jandal",
+          "home": "Al Jabalain",
+          "away": "Al Jandal",
+          "league": "Division 1 (Arábia Saudita)",
+          "leagueId": 308,
+          "kickoff": "2026-12-08T12:20:00Z",
+          "pick": "Al Jabalain vence",
+          "odds": 1.29,
+          "tese": "O Al Jabalain ganhou os seis últimos jogos da liga, quatro deles sem sofrer, e o Al Jandal não ganha há seis; nos últimos cinco entre os dois o Al Jabalain ganhou três.",
+          "factors": [
+            "H2H oficial (API, Division 1), do lado do Al Jabalain: 4-2 em casa (02/2026), 1-1 fora (10/2025), 2-1 fora (05/2025), 1-0 em casa (01/2025), 0-1 fora (04/2024) — 3/5 vitórias",
+            "Forma Al Jabalain (API), últimos 6 oficiais, Division 1: 2-1 fora Al Taee, 2-1 Al Zulfi, 1-0 fora Al Okhdood, 3-0 Al Bukayriyah, 1-0 Al-Raed, 1-0 fora Jeddah — 6/6 vitórias",
+            "Forma Al Jandal (API), últimos 6 oficiais, Division 1: 0-0 Jeddah, 1-2 fora Al Anwar, 0-0 Hajer, 0-3 fora Al Zulfi, 0-2 Damac, 1-1 Al Okhdood — 0/6 vitórias",
+            "Baixas: API /injuries sem registos; perna de curto, a Fase B não exige segunda fonte",
+            "Preço: 1xBet 1.29, Marathonbet 1.28, Pinnacle 1.33, Bet365 1.36"
+          ],
+          "odd_nossa": 1.29,
+          "justo_gravado_em": "2026-12-08T07:15:04.651Z",
+          "odd_justa_ref": 1.366,
+          "prob_justa": 0.7321,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0555,
+          "justo_at": "2026-12-08T04:36:14+00:00"
+        }
+      ],
+      "notes": "Três vitórias de três ligas diferentes: Irlanda do Norte, sexto escalão inglês e segunda divisão saudita. Nenhuma perna de ambas marcam. A do South Shields é a mais exposta: é a odd mais alta e o Scarborough já lhe empatou duas vezes nos últimos cinco."
+    },
+    {
+      "label": "curto-vence",
+      "score": 65,
+      "stake": 0,
+      "shadow": true,
+      "igual_ao_real": true,
+      "bookmaker": "1xBet",
+      "combined_odds": 2.81,
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1562078,
+          "match": "Larne vs Dungannon Swifts",
+          "home": "Larne",
+          "away": "Dungannon Swifts",
+          "league": "Premiership (Irlanda do Norte)",
+          "leagueId": 408,
+          "kickoff": "2026-12-08T19:45:00Z",
+          "pick": "Larne vence",
+          "odds": 1.45,
+          "tese": "O Larne ganhou quatro dos últimos cinco jogos com o Dungannon, três deles em casa (3-0 em Novembro, 8-0 em Abril), e chega com três vitórias nos últimos cinco.",
+          "factors": [
+            "H2H oficial (API, Premiership), do lado do Larne: 3-0 em casa (11/2026), 8-0 em casa (04/2026), 2-1 em casa (03/2026), 2-1 fora (11/2025), 0-2 fora (10/2025) — 4/5 vitórias",
+            "Forma Larne (API), últimos 5 oficiais: 0-2 fora Linfield, 1-1 fora Glentoran, 3-2 fora Glentoran (Taça da Liga), 4-0 Ballymena, 3-0 Dungannon — 3/5 vitórias",
+            "Forma Dungannon (API), últimos 5 oficiais: 1-1 Glentoran, 1-0 fora Coleraine, 1-5 Coleraine (Taça da Liga), 3-1 Crusaders, 0-3 fora Larne",
+            "Baixas: API /injuries vazia; perna de curto, a Fase B não exige segunda fonte",
+            "Preço vitória Larne: 1xBet 1.45, Marathonbet 1.44, Bet365 1.50, Pinnacle 1.53"
+          ],
+          "odd_nossa": 1.45,
+          "justo_gravado_em": "2026-12-08T07:15:04.651Z",
+          "odd_justa_ref": 1.573,
+          "prob_justa": 0.6357,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0783,
+          "justo_at": "2026-12-08T04:13:14+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1587953,
+          "match": "South Shields vs Scarborough Athletic",
+          "home": "South Shields",
+          "away": "Scarborough Athletic",
+          "league": "National League North (Inglaterra)",
+          "leagueId": 50,
+          "kickoff": "2026-12-08T19:45:00Z",
+          "pick": "South Shields vence",
+          "odds": 1.5,
+          "tese": "O South Shields não perde há seis jogos oficiais, com cinco vitórias, e não perde com o Scarborough há cinco encontros; o Scarborough ganhou um dos últimos cinco.",
+          "factors": [
+            "H2H oficial (API, National League North), do lado do South Shields: 1-0 fora (08/2026), 2-2 fora (02/2026), 4-0 em casa (10/2025), 1-1 em casa (02/2025), 2-1 fora (08/2024) — 3/5 vitórias, 5/5 sem perder",
+            "Forma South Shields (API), últimos 5 oficiais: 3-1 King’s Lynn, 1-1 fora Telford, 2-1 Worksop, 4-2 fora Bedford, 1-0 fora Worksop (FA Trophy) — 4/5 vitórias",
+            "Forma Scarborough (API), últimos 5 oficiais: 1-1 fora Harborough, 1-4 Hereford, 2-0 Spalding, 1-2 fora Oxford City, 0-0 fora Spennymoor (FA Trophy) — 1/5 vitórias",
+            "Baixas: API /injuries sem registos; perna de curto, a Fase B não exige segunda fonte",
+            "Preço confirmado por jogo, a lista por data dava 1.37 desactualizado: 1xBet 1.50, Marathonbet 1.49, Bet365 1.50, Pinnacle 1.53"
+          ],
+          "odd_nossa": 1.5,
+          "justo_gravado_em": "2026-12-08T07:15:04.651Z",
+          "odd_justa_ref": 1.583,
+          "prob_justa": 0.6317,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0525,
+          "justo_at": "2026-12-08T00:00:24+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1604081,
+          "match": "Al Jabalain vs Al Jandal",
+          "home": "Al Jabalain",
+          "away": "Al Jandal",
+          "league": "Division 1 (Arábia Saudita)",
+          "leagueId": 308,
+          "kickoff": "2026-12-08T12:20:00Z",
+          "pick": "Al Jabalain vence",
+          "odds": 1.29,
+          "tese": "O Al Jabalain ganhou os seis últimos jogos da liga, quatro deles sem sofrer, e o Al Jandal não ganha há seis; nos últimos cinco entre os dois o Al Jabalain ganhou três.",
+          "factors": [
+            "H2H oficial (API, Division 1), do lado do Al Jabalain: 4-2 em casa (02/2026), 1-1 fora (10/2025), 2-1 fora (05/2025), 1-0 em casa (01/2025), 0-1 fora (04/2024) — 3/5 vitórias",
+            "Forma Al Jabalain (API), últimos 6 oficiais, Division 1: 2-1 fora Al Taee, 2-1 Al Zulfi, 1-0 fora Al Okhdood, 3-0 Al Bukayriyah, 1-0 Al-Raed, 1-0 fora Jeddah — 6/6 vitórias",
+            "Forma Al Jandal (API), últimos 6 oficiais, Division 1: 0-0 Jeddah, 1-2 fora Al Anwar, 0-0 Hajer, 0-3 fora Al Zulfi, 0-2 Damac, 1-1 Al Okhdood — 0/6 vitórias",
+            "Baixas: API /injuries sem registos; perna de curto, a Fase B não exige segunda fonte",
+            "Preço: 1xBet 1.29, Marathonbet 1.28, Pinnacle 1.33, Bet365 1.36"
+          ],
+          "odd_nossa": 1.29,
+          "justo_gravado_em": "2026-12-08T07:15:04.651Z",
+          "odd_justa_ref": 1.366,
+          "prob_justa": 0.7321,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0555,
+          "justo_at": "2026-12-08T04:36:14+00:00"
+        }
+      ],
+      "notes": "Igual ao curto: as três pernas já são vitórias secas, não há nada para trocar."
+    }
+  ],
+  "multipla_jornada": {
+    "jornada_id": "uefa-2026-12-08",
+    "motivo": "só 0 pernas elegíveis (favorito a vencer, 1xBet 1.4–1.95, EV ≥ -5% contra a Pinnacle, pesquisa aprovada)",
+    "decidido_em": "2026-12-08T07:15:09.406Z"
+  }
+}

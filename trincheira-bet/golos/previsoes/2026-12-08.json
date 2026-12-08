@@ -1,0 +1,365 @@
+{
+  "gerado": "2026-12-08T07:01:49.231Z",
+  "aposta": false,
+  "modelo": {
+    "lambda": 0.2,
+    "phi": 0.5,
+    "limiar": 0.05,
+    "csv_ate": "2026-09-03"
+  },
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "sem_par": [],
+  "jogos": [
+    {
+      "fixture": 1601645,
+      "data": "2026-12-08T11:30:00+00:00",
+      "liga": "I2",
+      "jogo": "Benevento - Padova",
+      "pressao": 40.6,
+      "prob_mais": 0.487,
+      "prob_mercado": 0.531,
+      "casas": 8,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Marathonbet",
+        "odd": 2.05,
+        "valor": 0.051
+      },
+      "marathonbet": {
+        "odd": 2.05,
+        "valor": 0.051
+      },
+      "bet365": {
+        "odd": 2,
+        "valor": 0.025
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1601646,
+      "data": "2026-12-08T14:00:00+00:00",
+      "liga": "I2",
+      "jogo": "Carrarese - Pisa",
+      "pressao": 37.7,
+      "prob_mais": 0.469,
+      "prob_mercado": 0.489,
+      "casas": 8,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Marathonbet",
+        "odd": 1.87,
+        "valor": -0.007
+      },
+      "marathonbet": {
+        "odd": 1.87,
+        "valor": -0.007
+      },
+      "bet365": {
+        "odd": 1.85,
+        "valor": -0.017
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1601649,
+      "data": "2026-12-08T14:00:00+00:00",
+      "liga": "I2",
+      "jogo": "Vicenza Virtus - Mantova",
+      "pressao": 37.1,
+      "prob_mais": 0.504,
+      "prob_mercado": 0.52,
+      "casas": 8,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Betano",
+        "odd": 2.05,
+        "valor": 0.018
+      },
+      "marathonbet": {
+        "odd": 2.03,
+        "valor": 0.008
+      },
+      "bet365": {
+        "odd": 1.95,
+        "valor": -0.032
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1601644,
+      "data": "2026-12-08T16:15:00+00:00",
+      "liga": "I2",
+      "jogo": "Ascoli - Juve Stabia",
+      "pressao": 36,
+      "prob_mais": 0.53,
+      "prob_mercado": 0.54,
+      "casas": 8,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Marathonbet",
+        "odd": 2.09,
+        "valor": -0.019
+      },
+      "marathonbet": {
+        "odd": 2.09,
+        "valor": -0.019
+      },
+      "bet365": {
+        "odd": 2.05,
+        "valor": -0.037
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1601651,
+      "data": "2026-12-08T18:30:00+00:00",
+      "liga": "I2",
+      "jogo": "Sampdoria - Modena",
+      "pressao": 35,
+      "prob_mais": 0.483,
+      "prob_mercado": 0.483,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 2.08,
+        "valor": 0.005
+      },
+      "marathonbet": {
+        "odd": 1.87,
+        "valor": -0.097
+      },
+      "bet365": {
+        "odd": 1.95,
+        "valor": -0.058
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1563312,
+      "data": "2026-12-08T19:45:00+00:00",
+      "liga": "E1",
+      "jogo": "Blackburn - Norwich",
+      "pressao": 35.2,
+      "prob_mais": 0.553,
+      "prob_mercado": 0.55,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.75,
+        "valor": -0.033
+      },
+      "marathonbet": {
+        "odd": 1.69,
+        "valor": -0.066
+      },
+      "bet365": {
+        "odd": 1.73,
+        "valor": -0.044
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1563313,
+      "data": "2026-12-08T19:45:00+00:00",
+      "liga": "E1",
+      "jogo": "Millwall - Sheffield Utd",
+      "pressao": 38.1,
+      "prob_mais": 0.501,
+      "prob_mercado": 0.501,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.96,
+        "valor": -0.018
+      },
+      "marathonbet": {
+        "odd": 1.84,
+        "valor": -0.078
+      },
+      "bet365": {
+        "odd": 1.91,
+        "valor": -0.043
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1563314,
+      "data": "2026-12-08T19:45:00+00:00",
+      "liga": "E1",
+      "jogo": "QPR - Wolves",
+      "pressao": 35.8,
+      "prob_mais": 0.505,
+      "prob_mercado": 0.506,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.93,
+        "valor": -0.025
+      },
+      "marathonbet": {
+        "odd": 1.82,
+        "valor": -0.081
+      },
+      "bet365": {
+        "odd": 1.91,
+        "valor": -0.035
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1563315,
+      "data": "2026-12-08T19:45:00+00:00",
+      "liga": "E1",
+      "jogo": "Swansea - Bolton",
+      "pressao": 35.4,
+      "prob_mais": 0.591,
+      "prob_mercado": 0.584,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Betano",
+        "odd": 1.67,
+        "valor": -0.014
+      },
+      "marathonbet": {
+        "odd": 1.6,
+        "valor": -0.055
+      },
+      "bet365": {
+        "odd": 1.62,
+        "valor": -0.043
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1563316,
+      "data": "2026-12-08T19:45:00+00:00",
+      "liga": "E1",
+      "jogo": "West Brom - Cardiff",
+      "pressao": 39.6,
+      "prob_mais": 0.645,
+      "prob_mercado": 0.632,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Betano",
+        "odd": 1.55,
+        "valor": 0.001
+      },
+      "marathonbet": {
+        "odd": 1.43,
+        "valor": -0.077
+      },
+      "bet365": {
+        "odd": 1.53,
+        "valor": -0.012
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1563318,
+      "data": "2026-12-08T19:45:00+00:00",
+      "liga": "E1",
+      "jogo": "Wrexham - Charlton",
+      "pressao": 35.1,
+      "prob_mais": 0.472,
+      "prob_mercado": 0.477,
+      "casas": 8,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.85,
+        "valor": -0.024
+      },
+      "marathonbet": {
+        "odd": 1.8,
+        "valor": -0.05
+      },
+      "bet365": {
+        "odd": 1.8,
+        "valor": -0.05
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1563311,
+      "data": "2026-12-08T20:00:00+00:00",
+      "liga": "E1",
+      "jogo": "Birmingham - Watford",
+      "pressao": 37.4,
+      "prob_mais": 0.577,
+      "prob_mercado": 0.57,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Betano",
+        "odd": 1.7,
+        "valor": -0.019
+      },
+      "marathonbet": {
+        "odd": 1.64,
+        "valor": -0.054
+      },
+      "bet365": {
+        "odd": 1.67,
+        "valor": -0.037
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1563317,
+      "data": "2026-12-08T20:00:00+00:00",
+      "liga": "E1",
+      "jogo": "West Ham - Middlesbrough",
+      "pressao": 41.4,
+      "prob_mais": 0.601,
+      "prob_mercado": 0.589,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.64,
+        "valor": -0.015
+      },
+      "marathonbet": {
+        "odd": 1.53,
+        "valor": -0.081
+      },
+      "bet365": {
+        "odd": 1.62,
+        "valor": -0.027
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    }
+  ]
+}
