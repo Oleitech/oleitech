@@ -57,12 +57,18 @@
       "justo_at": "2026-12-07T06:00:22+00:00",
       "clv_api": -0.0305,
       "fecho_idade_min": 120,
-      "odd_fecho_ref": 1.609,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.645,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-07T18:00:13+00:00",
       "fecho_aproximado": false,
-      "clv": -0.0305
+      "clv": -0.0516,
+      "odd_fecho_api": 1.609,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0516,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "SC0: Hibernian - Rangers",
+      "fecho_real_em": "2026-12-08T22:18:41.997Z"
     },
     {
       "market": "over25",
@@ -122,12 +128,18 @@
       "justo_at": "2026-12-07T04:20:17+00:00",
       "clv_api": -0.0445,
       "fecho_idade_min": 68,
-      "odd_fecho_ref": 1.507,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.515,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-07T16:22:14+00:00",
       "fecho_aproximado": false,
-      "clv": -0.0445
+      "clv": -0.0493,
+      "odd_fecho_api": 1.507,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0493,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "SP2: Cordoba - Las Palmas",
+      "fecho_real_em": "2026-12-08T22:18:41.999Z"
     }
   ],
   "sombra": [
@@ -187,12 +199,18 @@
       "justo_at": "2026-12-07T06:00:22+00:00",
       "clv_api": -0.0186,
       "fecho_idade_min": 85,
-      "odd_fecho_ref": 2.038,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 2.031,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-07T16:05:24+00:00",
       "fecho_aproximado": false,
-      "clv": -0.0186
+      "clv": -0.0152,
+      "odd_fecho_api": 2.038,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0152,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "I1: Venezia - Sassuolo",
+      "fecho_real_em": "2026-12-08T22:18:42.000Z"
     },
     {
       "market": "favorites",
@@ -360,7 +378,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-07T16:36:20+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0969
+          "clv": -0.0969,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ]
     },
@@ -474,7 +493,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-07T16:36:20+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0969
+          "clv": -0.0969,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ]
     }

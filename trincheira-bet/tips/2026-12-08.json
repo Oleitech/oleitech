@@ -53,7 +53,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "1:home",
       "ev_justo": -0.0332,
-      "justo_at": "2026-12-08T04:14:15+00:00"
+      "justo_at": "2026-12-08T04:14:15+00:00",
+      "clv_api": 0.0221,
+      "fecho_idade_min": 105,
+      "odd_fecho_ref": 1.585,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-08T18:00:18+00:00",
+      "fecho_aproximado": false,
+      "clv": 0.0221
     }
   ],
   "sombra": [
@@ -108,7 +116,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "5:under 2.5",
       "ev_justo": -0.0188,
-      "justo_at": "2026-12-08T04:33:15+00:00"
+      "justo_at": "2026-12-08T04:33:15+00:00",
+      "clv_api": -0.0275,
+      "fecho_idade_min": 329,
+      "odd_fecho_ref": 2.108,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-08T06:01:02+00:00",
+      "fecho_aproximado": true,
+      "clv": -0.0275
     },
     {
       "market": "favorites",
@@ -156,7 +172,15 @@
       "fonte_justa": "Pinnacle",
       "mercado_ref": "1:home",
       "ev_justo": -0.0564,
-      "justo_at": "2026-12-08T04:14:15+00:00"
+      "justo_at": "2026-12-08T04:14:15+00:00",
+      "clv_api": -0.0991,
+      "fecho_idade_min": 105,
+      "odd_fecho_ref": 1.887,
+      "fonte_fecho": "Pinnacle",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-08T18:00:17+00:00",
+      "fecho_aproximado": false,
+      "clv": -0.0991
     }
   ],
   "accumulators": [
@@ -195,7 +219,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": -0.0783,
-          "justo_at": "2026-12-08T04:13:14+00:00"
+          "justo_at": "2026-12-08T04:13:14+00:00",
+          "clv_api": -0.0554,
+          "fecho_idade_min": 105,
+          "odd_fecho_ref": 1.535,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-08T18:00:18+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0554
         },
         {
           "sport": "football",
@@ -225,7 +257,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": -0.0525,
-          "justo_at": "2026-12-08T00:00:24+00:00"
+          "justo_at": "2026-12-08T00:00:24+00:00",
+          "clv_api": 0.0395,
+          "fecho_idade_min": 105,
+          "odd_fecho_ref": 1.443,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-08T18:00:18+00:00",
+          "fecho_aproximado": false,
+          "clv": 0.0395
         },
         {
           "sport": "football",
@@ -255,7 +295,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": -0.0555,
-          "justo_at": "2026-12-08T04:36:14+00:00"
+          "justo_at": "2026-12-08T04:36:14+00:00",
+          "clv_api": -0.0799,
+          "fecho_idade_min": 19,
+          "odd_fecho_ref": 1.402,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-08T12:00:41+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0799
         }
       ],
       "notes": "Três vitórias de três ligas diferentes: Irlanda do Norte, sexto escalão inglês e segunda divisão saudita. Nenhuma perna de ambas marcam. A do South Shields é a mais exposta: é a odd mais alta e o Scarborough já lhe empatou duas vezes nos últimos cinco."
@@ -297,7 +345,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": -0.0783,
-          "justo_at": "2026-12-08T04:13:14+00:00"
+          "justo_at": "2026-12-08T04:13:14+00:00",
+          "clv_api": -0.0554,
+          "fecho_idade_min": 105,
+          "odd_fecho_ref": 1.535,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-08T18:00:18+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0554
         },
         {
           "sport": "football",
@@ -327,7 +383,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": -0.0525,
-          "justo_at": "2026-12-08T00:00:24+00:00"
+          "justo_at": "2026-12-08T00:00:24+00:00",
+          "clv_api": 0.0395,
+          "fecho_idade_min": 105,
+          "odd_fecho_ref": 1.443,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-08T18:00:18+00:00",
+          "fecho_aproximado": false,
+          "clv": 0.0395
         },
         {
           "sport": "football",
@@ -357,7 +421,15 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": -0.0555,
-          "justo_at": "2026-12-08T04:36:14+00:00"
+          "justo_at": "2026-12-08T04:36:14+00:00",
+          "clv_api": -0.0799,
+          "fecho_idade_min": 19,
+          "odd_fecho_ref": 1.402,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-08T12:00:41+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0799
         }
       ],
       "notes": "Igual ao curto: as três pernas já são vitórias secas, não há nada para trocar."
