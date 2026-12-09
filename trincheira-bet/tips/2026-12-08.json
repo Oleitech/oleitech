@@ -56,12 +56,18 @@
       "justo_at": "2026-12-08T04:14:15+00:00",
       "clv_api": 0.0221,
       "fecho_idade_min": 105,
-      "odd_fecho_ref": 1.585,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.586,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-08T18:00:18+00:00",
       "fecho_aproximado": false,
-      "clv": 0.0221
+      "clv": 0.0217,
+      "odd_fecho_api": 1.585,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": 0.0217,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "E1: West Brom - Cardiff",
+      "fecho_real_em": "2026-12-09T23:57:12.840Z"
     }
   ],
   "sombra": [
@@ -119,12 +125,18 @@
       "justo_at": "2026-12-08T04:33:15+00:00",
       "clv_api": -0.0275,
       "fecho_idade_min": 329,
-      "odd_fecho_ref": 2.108,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 2.096,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-08T06:01:02+00:00",
-      "fecho_aproximado": true,
-      "clv": -0.0275
+      "fecho_aproximado": false,
+      "clv": -0.0218,
+      "odd_fecho_api": 2.108,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0218,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "I2: Benevento - Padova",
+      "fecho_real_em": "2026-12-09T23:57:12.843Z"
     },
     {
       "market": "favorites",
@@ -175,12 +187,18 @@
       "justo_at": "2026-12-08T04:14:15+00:00",
       "clv_api": -0.0991,
       "fecho_idade_min": 105,
-      "odd_fecho_ref": 1.887,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.745,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-08T18:00:17+00:00",
       "fecho_aproximado": false,
-      "clv": -0.0991
+      "clv": -0.0255,
+      "odd_fecho_api": 1.887,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0255,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "E1: Wrexham - Charlton",
+      "fecho_real_em": "2026-12-09T23:57:12.844Z"
     }
   ],
   "accumulators": [
