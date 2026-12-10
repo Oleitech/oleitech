@@ -14,12 +14,22 @@
       "def": 0.579,
       "zona": "defesa",
       "linhas": {
-        "cantos_6_5": null,
-        "cantos_7_5": null
+        "cantos_6_5": {
+          "ganhou": true,
+          "retorno": null
+        },
+        "cantos_7_5": {
+          "ganhou": false,
+          "retorno": null
+        }
       },
       "historico": {
         "cantos_6_5": 0.788,
         "cantos_7_5": 0.691
+      },
+      "real": {
+        "baliza": 11,
+        "cantos": 7
       }
     }
   ]

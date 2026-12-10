@@ -1,0 +1,41 @@
+{
+  "gerado": "2026-12-10T07:01:40.546Z",
+  "aposta": false,
+  "modelo": {
+    "lambda": 0.2,
+    "phi": 0.5,
+    "limiar": 0.05,
+    "csv_ate": "2026-09-03"
+  },
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "sem_par": [],
+  "jogos": [
+    {
+      "fixture": 1564455,
+      "data": "2026-12-10T20:00:00+00:00",
+      "liga": "E2",
+      "jogo": "Leicester - Sheffield Wednesday",
+      "pressao": 37.7,
+      "prob_mais": 0.663,
+      "prob_mercado": 0.619,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.55,
+        "valor": 0.027
+      },
+      "marathonbet": {
+        "odd": 1.47,
+        "valor": -0.026
+      },
+      "bet365": {
+        "odd": 1.5,
+        "valor": -0.006
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    }
+  ]
+}
