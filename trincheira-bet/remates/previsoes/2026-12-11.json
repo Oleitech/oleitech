@@ -1,0 +1,111 @@
+{
+  "gerado": "2026-12-11T07:01:55.542Z",
+  "aposta": false,
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "jogos": [
+    {
+      "fixture": 1575253,
+      "data": "2026-12-11T19:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "Hamburger SV - FC Schalke 04",
+      "amostra": {
+        "casa": 6,
+        "fora": 8,
+        "descartados": 6
+      },
+      "amostra_fraca": false,
+      "mercados": {
+        "remates": {
+          "previsao_bruta": 28.3,
+          "previsao": 27.8,
+          "media_da_liga": 26.5,
+          "linha_mediana_da_casa": 28.5,
+          "discordancia": -0.7,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 27.5,
+            "lado": "Over",
+            "odd": 1.83,
+            "minha_prob": 0.489,
+            "prob_da_casa": 0.5,
+            "edge": -10.5,
+            "margem": 9.3
+          },
+          "real": null,
+          "quem_acertou": null
+        },
+        "baliza": {
+          "previsao_bruta": 8.9,
+          "previsao": 9.1,
+          "media_da_liga": 9.5,
+          "linha_mediana_da_casa": 9.5,
+          "discordancia": -0.4,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 8.5,
+            "lado": "Over",
+            "odd": 1.67,
+            "minha_prob": 0.518,
+            "prob_da_casa": 0.557,
+            "edge": -13.5,
+            "margem": 7.5
+          },
+          "real": null,
+          "quem_acertou": null
+        }
+      }
+    },
+    {
+      "fixture": 1570486,
+      "data": "2026-12-11T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Elche - Sevilla",
+      "amostra": {
+        "casa": 6,
+        "fora": 8,
+        "descartados": 5
+      },
+      "amostra_fraca": false,
+      "mercados": {
+        "remates": {
+          "previsao_bruta": 27.5,
+          "previsao": 26.9,
+          "media_da_liga": 25,
+          "linha_mediana_da_casa": 25.5,
+          "discordancia": 1.4,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 24.5,
+            "lado": "Over",
+            "odd": 1.83,
+            "minha_prob": 0.627,
+            "prob_da_casa": 0.5,
+            "edge": 14.8,
+            "margem": 9.3
+          },
+          "real": null,
+          "quem_acertou": null
+        },
+        "baliza": {
+          "previsao_bruta": 10,
+          "previsao": 9.5,
+          "media_da_liga": 8.7,
+          "linha_mediana_da_casa": 8.5,
+          "discordancia": 1,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 8.5,
+            "lado": "Over",
+            "odd": 1.8,
+            "minha_prob": 0.567,
+            "prob_da_casa": 0.515,
+            "edge": 2.1,
+            "margem": 7.9
+          },
+          "real": null,
+          "quem_acertou": null
+        }
+      }
+    }
+  ]
+}
