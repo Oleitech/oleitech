@@ -1,0 +1,576 @@
+{
+  "date": "2026-12-11",
+  "units": "stakes",
+  "alerts": [
+    {
+      "fixtureId": 1576266,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 1.5 golos no jogo",
+      "match": "1. FC Magdeburg vs 1. FC Nürnberg",
+      "league": "2. Bundesliga (Alemanha), 15.ª jornada",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.1,
+      "oddMinima": 1.8,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          0,
+          3
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "boletim",
+      "justificacao": "A primeira parte foi fechada: só dois remates à baliza, um para cada lado, e os golos esperados das duas equipas somam 0.46. Ainda está 0-0, por isso basta que haja no máximo um golo até ao fim.",
+      "confianca": 56,
+      "probImplicita": 0.476,
+      "oddAoVivoMercado": {
+        "at": "2026-12-11T18:16:57+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Asian Handicap",
+            "linha": "0.25",
+            "lado": "away",
+            "odd": 2.1
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "under",
+            "odd": 2.1
+          }
+        ]
+      },
+      "sentAt": 1797013134167,
+      "probModeloA": 0.6005,
+      "pushA": 0,
+      "valorA": 0.261,
+      "aprovaA": true,
+      "probModeloB": 0.4662,
+      "pushB": 0,
+      "valorB": -0.0209,
+      "aprovaB": false,
+      "golos2pA": 1.3751,
+      "golos2pB": 1.7886,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 1,
+      "finalAway": 1,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1797018350050
+    },
+    {
+      "fixtureId": 1576260,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 3.5 golos no jogo",
+      "match": "Arminia Bielefeld vs 1. FC Kaiserslautern",
+      "league": "2. Bundesliga",
+      "elapsed": 45,
+      "score": "1-1",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 1,
+      "odds": 2.25,
+      "oddMinima": 2.2,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          2
+        ],
+        "amarelos": [
+          2,
+          3
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "shortlist",
+      "justificacao": "Está 1-1 e as duas equipas já somam quase 1.5 golos esperados e 13 remates, num jogo quente com 5 amarelos. Basta haver dois golos na 2ª parte, o que acontece quase metade das vezes em jogos assim, e a casa paga 2.25.",
+      "confianca": 46,
+      "probImplicita": 0.444,
+      "oddAoVivoMercado": {
+        "at": "2026-12-11T18:19:50+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "8",
+            "lado": "over",
+            "odd": 2.25
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "3.5",
+            "lado": "over",
+            "odd": 2.25
+          },
+          {
+            "mercado": "Which team will score the 5th corner? (2 Way)",
+            "linha": "-",
+            "lado": "2",
+            "odd": 2.25
+          },
+          {
+            "mercado": "Last Corner",
+            "linha": "-",
+            "lado": "2",
+            "odd": 2.25
+          }
+        ]
+      },
+      "sentAt": 1797013307090,
+      "probModeloA": 0.4292,
+      "pushA": 0,
+      "valorA": -0.0344,
+      "aprovaA": false,
+      "probModeloB": 0.4014,
+      "pushB": 0,
+      "valorB": -0.0969,
+      "aprovaB": false,
+      "golos2pA": 1.4613,
+      "golos2pB": 1.3804,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 2,
+      "finalAway": 2,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797018350050,
+      "pnlSombra": 0.625
+    },
+    {
+      "fixtureId": 1552550,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 1.5 golos no jogo",
+      "match": "Guingamp vs Dijon",
+      "league": "Ligue 2",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.775,
+      "oddMinima": 1.75,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          0,
+          0
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "tarde",
+      "justificacao": "A primeira parte quase não teve nada: 0.46 de xG somado (o FotMob dá 0.43) e só 2 remates à baliza, os dois do Dijon. O Guingamp nem acertou na baliza. Ganhamos se houver um golo ou nenhum.",
+      "confianca": 58,
+      "probImplicita": 0.563,
+      "oddAoVivoMercado": {
+        "at": "2026-12-11T19:47:24+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Over/Under Line",
+            "linha": "1.5",
+            "lado": "under",
+            "odd": 1.775
+          },
+          {
+            "mercado": "Asian Corners",
+            "linha": "4.5",
+            "lado": "under",
+            "odd": 1.775
+          }
+        ]
+      },
+      "sentAt": 1797018539885,
+      "probModeloA": 0.621,
+      "pushA": 0,
+      "valorA": 0.1022,
+      "aprovaA": true,
+      "probModeloB": 0.5367,
+      "pushB": 0,
+      "valorB": -0.0474,
+      "aprovaB": false,
+      "golos2pA": 1.3165,
+      "golos2pB": 1.5639,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 0,
+      "finalAway": 1,
+      "pnl": 0.38749999999999996,
+      "return": 0.8875,
+      "resolvedAt": 1797023742218
+    },
+    {
+      "fixtureId": 1551923,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Ambas marcam — Sim",
+      "match": "Jong Utrecht vs Waalwijk",
+      "league": "Eerste Divisie",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.615,
+      "oddMinima": 1.55,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          0
+        ],
+        "amarelos": [
+          1,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": true,
+      "shadow": false,
+      "origem": "shortlist",
+      "justificacao": "O Jong Utrecht está a perder 0-1 mas fez 13 remates contra 4, 7 à baliza contra 2, e o guarda-redes do Waalwijk já fez 6 defesas. Falta-lhe só um golo para a aposta ser certa, e ainda tem 45 minutos para o marcar.",
+      "confianca": 65,
+      "probImplicita": 0.619,
+      "oddAoVivoMercado": {
+        "at": "2026-12-11T19:49:50+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Home Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.615
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "2.5",
+            "lado": "over",
+            "odd": 1.615
+          },
+          {
+            "mercado": "Which team will score the 4th corner? (2 Way)",
+            "linha": "-",
+            "lado": "1",
+            "odd": 1.615
+          },
+          {
+            "mercado": "Both Teams to Score",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.615
+          }
+        ]
+      },
+      "sentAt": 1797018718448,
+      "probModeloA": 0.6685,
+      "pushA": 0,
+      "valorA": 0.0796,
+      "aprovaA": true,
+      "probModeloB": 0.5491,
+      "pushB": 0,
+      "valorB": -0.1133,
+      "aprovaB": false,
+      "golos2pA": 1.7062,
+      "golos2pB": 1.9386,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "GREEN",
+      "finalHome": 1,
+      "finalAway": 2,
+      "pnl": 0.3075,
+      "return": 0.8075,
+      "resolvedAt": 1797023742218
+    },
+    {
+      "fixtureId": 1575253,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 4.5 golos no jogo",
+      "match": "Hamburger SV vs FC Schalke 04",
+      "league": "Bundesliga",
+      "elapsed": 45,
+      "score": "0-3",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 3,
+      "odds": 1.909,
+      "oddMinima": 1.8,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          1
+        ],
+        "amarelos": [
+          2,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "O Schalke ganha 0-3 em Hamburgo e o HSV vai ter de se atirar para a frente, o que deixa espaço nas costas. Na Bundesliga, nos jogos que chegaram ao intervalo assim, a 2ª parte deu dois ou mais golos em 6 de cada 10.",
+      "confianca": 56,
+      "probImplicita": 0.524,
+      "oddAoVivoMercado": {
+        "at": "2026-12-11T20:19:28+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Goals",
+            "linha": "4.5",
+            "lado": "over",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "4.5",
+            "lado": "under",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Away Team Goals",
+            "linha": "3.5",
+            "lado": "under",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Goals Odd/Even",
+            "linha": "-",
+            "lado": "even",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Total Cards",
+            "linha": "4.5",
+            "lado": "over",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Away Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "no",
+            "odd": 1.909
+          }
+        ]
+      },
+      "sentAt": 1797020467015,
+      "probModeloA": 0.4783,
+      "pushA": 0,
+      "valorA": -0.0869,
+      "aprovaA": false,
+      "probModeloB": 0.5082,
+      "pushB": 0,
+      "valorB": -0.0299,
+      "aprovaB": false,
+      "golos2pA": 1.6101,
+      "golos2pB": 1.7046,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 1,
+      "finalAway": 3,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797025560890,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1570486,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 4.5 cartões no jogo",
+      "match": "Elche vs Sevilla",
+      "league": "La Liga",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.909,
+      "oddMinima": 1.8,
+      "precoAoVivo": true,
+      "tipo": "cartoes",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          1
+        ],
+        "amarelos": [
+          0,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "Só se viu um amarelo, o do Suazo, em 16 faltas: o árbitro está a deixar jogar. Para passar dos 4.5 têm de sair mais 4 cartões na 2ª parte, e nos 0-0 da La Liga a 2ª parte dá em média 3 amarelos.",
+      "confianca": 57,
+      "probImplicita": 0.524,
+      "oddAoVivoMercado": {
+        "at": "2026-12-11T20:48:29+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "1st Goal in Interval",
+            "linha": "70",
+            "lado": "no",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Home Team Score a Goal (2nd Half)",
+            "linha": "-",
+            "lado": "yes",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Total Cards",
+            "linha": "4.5",
+            "lado": "under",
+            "odd": 1.909
+          },
+          {
+            "mercado": "Goals Odd/Even",
+            "linha": "-",
+            "lado": "odd",
+            "odd": 1.909
+          }
+        ]
+      },
+      "sentAt": 1797022238119,
+      "probModeloA": 0.6066,
+      "pushA": 0,
+      "valorA": 0.158,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.4528,
+      "golos2pB": 1.4017,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 0,
+      "finalAway": 0,
+      "pnl": 0.4545,
+      "return": 0.9545,
+      "resolvedAt": 1797027377165
+    }
+  ]
+}
