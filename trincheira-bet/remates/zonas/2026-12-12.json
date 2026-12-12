@@ -1,0 +1,426 @@
+{
+  "gerado": "2026-12-12T07:03:48.144Z",
+  "aposta": false,
+  "nota": "Sombra, excepto o campo aposta (Eredivisie e Bundesliga, desde 09/10/2026): esse vira tip baliza pelo tips/WORKFLOW.md.",
+  "jogos": [
+    {
+      "fixture": 1570488,
+      "data": "2026-12-12T13:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Levante - Alaves",
+      "jogos_tabela": 15,
+      "amostra_fraca": false,
+      "atq": -0.299,
+      "def": 0.132,
+      "zona": null
+    },
+    {
+      "fixture": 1550228,
+      "data": "2026-12-12T14:00:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Cagliari - Venezia",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": -1.606,
+      "def": 1.356,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.12,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.28,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1575250,
+      "data": "2026-12-12T14:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "Borussia Dortmund - FC Augsburg",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 0.569,
+      "def": 0.362,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      },
+      "aposta": null
+    },
+    {
+      "fixture": 1575251,
+      "data": "2026-12-12T14:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "VfB Stuttgart - Union Berlin",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -1.015,
+      "def": 0.112,
+      "zona": null
+    },
+    {
+      "fixture": 1575254,
+      "data": "2026-12-12T14:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "1. FC Köln - RB Leipzig",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 0.819,
+      "def": -0.388,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      },
+      "aposta": null
+    },
+    {
+      "fixture": 1575256,
+      "data": "2026-12-12T14:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "SC Paderborn 07 - SV Elversberg",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.265,
+      "def": 0.112,
+      "zona": null
+    },
+    {
+      "fixture": 1557511,
+      "data": "2026-12-12T15:00:00+00:00",
+      "liga": "Premier",
+      "jogo": "Fulham - Brentford",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": 0.179,
+      "def": 0.357,
+      "zona": null
+    },
+    {
+      "fixture": 1557513,
+      "data": "2026-12-12T15:00:00+00:00",
+      "liga": "Premier",
+      "jogo": "Ipswich - Newcastle",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": -0.179,
+      "def": -0.5,
+      "zona": null
+    },
+    {
+      "fixture": 1557514,
+      "data": "2026-12-12T15:00:00+00:00",
+      "liga": "Premier",
+      "jogo": "Liverpool - Leeds",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": 0.107,
+      "def": 0.714,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.05,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.15,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1570492,
+      "data": "2026-12-12T15:15:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Villarreal - Rayo Vallecano",
+      "jogos_tabela": 15,
+      "amostra_fraca": false,
+      "atq": -0.233,
+      "def": 0.065,
+      "zona": null
+    },
+    {
+      "fixture": 1552258,
+      "data": "2026-12-12T15:30:00+00:00",
+      "liga": "Eredivisie",
+      "jogo": "Utrecht - Fortuna Sittard",
+      "jogos_tabela": 15,
+      "amostra_fraca": false,
+      "atq": -0.487,
+      "def": -0.159,
+      "zona": null
+    },
+    {
+      "fixture": 1575566,
+      "data": "2026-12-12T15:30:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "Estoril - Santa Clara",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.662,
+      "def": 0.677,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.12,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.28,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1552852,
+      "data": "2026-12-12T16:15:00+00:00",
+      "liga": "Ligue 1",
+      "jogo": "Paris Saint Germain - Paris FC",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": 0.897,
+      "def": 0.283,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1550233,
+      "data": "2026-12-12T17:00:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Lecce - Sassuolo",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": -0.892,
+      "def": -0.287,
+      "zona": null
+    },
+    {
+      "fixture": 1557515,
+      "data": "2026-12-12T17:30:00+00:00",
+      "liga": "Premier",
+      "jogo": "Manchester City - Chelsea",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": 1.107,
+      "def": -1.286,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1570489,
+      "data": "2026-12-12T17:30:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Malaga - Barcelona",
+      "jogos_tabela": 15,
+      "amostra_fraca": false,
+      "atq": 1.709,
+      "def": -2.068,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1575249,
+      "data": "2026-12-12T17:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "Borussia Mönchengladbach - Eintracht Frankfurt",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.431,
+      "def": -0.721,
+      "zona": null
+    },
+    {
+      "fixture": 1552255,
+      "data": "2026-12-12T17:45:00+00:00",
+      "liga": "Eredivisie",
+      "jogo": "Heerenveen - GO Ahead Eagles",
+      "jogos_tabela": 15,
+      "amostra_fraca": false,
+      "atq": 0.113,
+      "def": 0.107,
+      "zona": null
+    },
+    {
+      "fixture": 1575569,
+      "data": "2026-12-12T18:00:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "Maritimo - Rio Ave",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": -0.855,
+      "def": -0.611,
+      "zona": null
+    },
+    {
+      "fixture": 1550229,
+      "data": "2026-12-12T19:45:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Como - Bologna",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": -0.178,
+      "def": 1.356,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.11,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.25,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1552846,
+      "data": "2026-12-12T19:45:00+00:00",
+      "liga": "Ligue 1",
+      "jogo": "Angers - Strasbourg",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -0.411,
+      "def": -0.948,
+      "zona": null
+    },
+    {
+      "fixture": 1552848,
+      "data": "2026-12-12T19:45:00+00:00",
+      "liga": "Ligue 1",
+      "jogo": "Stade Brestois 29 - Estac Troyes",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -0.257,
+      "def": 0.129,
+      "zona": null
+    },
+    {
+      "fixture": 1552849,
+      "data": "2026-12-12T19:45:00+00:00",
+      "liga": "Ligue 1",
+      "jogo": "Le Havre - Le Mans",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": -0.718,
+      "def": -0.179,
+      "zona": null
+    },
+    {
+      "fixture": 1552851,
+      "data": "2026-12-12T19:45:00+00:00",
+      "liga": "Ligue 1",
+      "jogo": "Nice - Lens",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": 0.435,
+      "def": -0.256,
+      "zona": null
+    },
+    {
+      "fixture": 1552260,
+      "data": "2026-12-12T20:00:00+00:00",
+      "liga": "Eredivisie",
+      "jogo": "PEC Zwolle - Excelsior",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": -1.192,
+      "def": 0.998,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.06,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.16,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1570484,
+      "data": "2026-12-12T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Real Betis - Racing Santander",
+      "jogos_tabela": 15,
+      "amostra_fraca": false,
+      "atq": 0.367,
+      "def": -1.135,
+      "zona": null
+    },
+    {
+      "fixture": 1575568,
+      "data": "2026-12-12T20:30:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "GIL Vicente - Sporting CP",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": 0.453,
+      "def": 0.325,
+      "zona": null
+    }
+  ]
+}

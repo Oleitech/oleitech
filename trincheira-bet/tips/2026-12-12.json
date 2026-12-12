@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:20:17Z",
+  "units": "stakes",
+  "notes": "Sábado cheio, mas os grandes jogos não dão nada de jeito: o City ganhou um dos últimos cinco da liga, o Dortmund tem meia equipa no estaleiro contra um Augsburg com quatro vitórias seguidas, e o Leipzig fora de casa perde mais do que ganha.\n\nSaem duas simples a uma stake. O Heerenveen ganhou os últimos sete da liga e recebe um Go Ahead Eagles que fora ganhou um jogo em oito e sofre quase três por jogo. O Brest recebe o Troyes, 16.º, que fora marca meio golo por jogo; a 1xBet paga 1.85 quando a Pinnacle está a 1.75.\n\nSai também um mais de 2.5 golos a meia stake no Leganés-Ceuta, porque os jogos do Ceuta fora dão três golos e meio de média. O menos de 2.5 no Inverness-Queen's Park ficou de fora: nenhum jogo do Inverness em casa passou os dois golos esta época, mas a 1.90 para cima só se publica com valor, e a 1xBet paga menos do que a Pinnacle.\n\nA mais arriscada é a do Brest: em casa não é fortaleza, com duas derrotas em seis. E atenção que o Brest também é perna da múltipla A de ontem, por isso uma derrota do Brest pesa nas duas apostas.\n\nSai um curto a meia stake a 2.62, com vitórias do Al-Nassr, dos Wolves e do FCSB. O FCSB é a perna mais fraca do bilhete.\n\nExposição do dia: três stakes.",
+  "tips": [
+    {
+      "market": "favorites",
+      "marketLabel": "Vitória",
+      "pick": "Heerenveen vence",
+      "fixtureId": 1552255,
+      "home": {
+        "name": "Heerenveen",
+        "logo": "https://media.api-sports.io/football/teams/210.png"
+      },
+      "away": {
+        "name": "GO Ahead Eagles",
+        "logo": "https://media.api-sports.io/football/teams/410.png"
+      },
+      "match": "Heerenveen vs GO Ahead Eagles",
+      "league": "Eredivisie (Países Baixos), 16.ª jornada",
+      "leagueId": 88,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/88.png",
+      "kickoff": "2026-12-12T17:45:00Z",
+      "odds": 1.66,
+      "bookmaker": "1xBet",
+      "score": 78,
+      "stake": 1,
+      "context_depth": "full",
+      "tese": "O Heerenveen ganhou os últimos sete jogos da liga, oito seguidos contando a Taça, e é 4.º. Em casa leva cinco vitórias em oito e só sofre 1,13 golos por jogo. O Go Ahead Eagles fora é outra equipa: uma vitória em oito, quatro derrotas e quase três golos sofridos por jogo, com 2,05 golos esperados contra. O Heerenveen só tem o Willemsen de fora, e o Go Ahead perde o Saathof (ligamentos) e o Meulensteen. O que trava a confiança é o histórico: nos últimos cinco entre os dois o Heerenveen ganhou dois, e o Go Ahead já lá ganhou 0-2 em 2024. O preço é justo, sem valor a mais: a aposta é na forma, não na odd.",
+      "factors": [
+        "Classificação API, Eredivisie 2026/27: Heerenveen 4.º, 30 pts em 15 jogos, 31-19, em casa 5V-1E-2D; Go Ahead Eagles 8.º, 20 pts, 27-34, fora 1V-3E-4D (n=8)",
+        "FootyStats, Eredivisie 2026/27 (n=8 por lado): Heerenveen em casa 63% de vitórias, 50% sem sofrer, xG 1,69, xGA 1,53, 1,88 marcados e 1,13 sofridos; Go Ahead fora 13% de vitórias, 13% sem sofrer, xGA 2,05, 2,88 golos sofridos por jogo",
+        "Forma API, últimos 5 oficiais do Heerenveen: 2-1 Cambuur, 3-0 De Treffers (Taça), 2-1 fora Fortuna Sittard, 3-1 fora Groningen, 5-3 Feyenoord — 5/5; SportsGambler: 8V-1E-1D nos últimos 10 da liga",
+        "Forma API, Go Ahead Eagles: 3-2 Twente, 3-0 TOP Oss (Taça), 0-4 fora PSV, 0-1 Fortuna Sittard, 1-0 fora Excelsior; SportsGambler: 1V-4E-5D nos últimos 10 fora",
+        "H2H oficial (API, Eredivisie), do lado do Heerenveen: 3-1 fora (02/2026), 2-2 (08/2025), 0-1 fora (05/2025), 1-0 (11/2024), 0-2 (02/2024) — 2V-1E-2D; FootyStats: 8V-5E-4D em 17 encontros",
+        "Baixas (duas fontes concordantes, API /injuries + SportsGambler): Heerenveen sem Willemsen (doença); Go Ahead sem Saathof (ligamentos, regressa em Janeiro), Meulensteen (joelho) e Margaret; a API dá ainda D. James como dúvida",
+        "Treinador: Veldeman no Heerenveen desde 03/2025 (API /coachs), sem mudança esta época",
+        "Preço: 1xBet 1.66, Pinnacle 1.64, Bet365 1.60; SportsGambler dá Heerenveen a vencer (65–70% pela conta deles) e a API aconselha vitória do Heerenveen"
+      ],
+      "sources": [
+        "API-Football: /fixtures?team=&last=8, /fixtures/headtohead, /injuries?fixture=1552255, /predictions, /standings 88/2026, /coachs, /odds todas as casas",
+        "SportsGambler: heerenveen-vs-go-ahead-eagles-prediction-lineups-odds-2026-12-12 (baixas, onzes, forma, pick Heerenveen)",
+        "FootyStats: go-ahead-eagles-vs-sc-heerenveen-h2h-stats (splits casa/fora 2026/27)",
+        "footballpredictions.com (volta cega de 12/12): jogo fora do excerto lido"
+      ],
+      "odd_nossa": 1.66,
+      "justo_gravado_em": "2026-12-12T07:20:19.099Z",
+      "odd_justa_ref": 1.675,
+      "prob_justa": 0.597,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:home",
+      "ev_justo": -0.0089,
+      "justo_at": "2026-12-12T06:01:13+00:00"
+    },
+    {
+      "market": "favorites",
+      "marketLabel": "Vitória",
+      "pick": "Stade Brestois 29 vence",
+      "fixtureId": 1552848,
+      "home": {
+        "name": "Stade Brestois 29",
+        "logo": "https://media.api-sports.io/football/teams/106.png"
+      },
+      "away": {
+        "name": "Estac Troyes",
+        "logo": "https://media.api-sports.io/football/teams/110.png"
+      },
+      "match": "Stade Brestois 29 vs Estac Troyes",
+      "league": "Ligue 1 (França), 14.ª jornada",
+      "leagueId": 61,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/61.png",
+      "kickoff": "2026-12-12T19:45:00Z",
+      "odds": 1.85,
+      "bookmaker": "1xBet",
+      "score": 76,
+      "stake": 1,
+      "context_depth": "full",
+      "tese": "O Troyes é 16.º e fora de casa quase não marca: meio golo por jogo, em branco em quatro das seis saídas e uma só vitória. Chega sem Boura, Gozzi e Ripart, e a API junta mais cinco lesionados. O Brest ganhou quatro seguidos antes de perder 4-3 em Rennes, é 7.º e em casa cria 1,77 golos esperados por jogo. O risco é o Brest em casa, que não é fortaleza: três vitórias, um empate e duas derrotas, e nos últimos dez em casa (contando a época passada) só ganhou três. A 1xBet paga 1.85 quando a Pinnacle está a 1.75, e é esse valor que justifica entrar.",
+      "factors": [
+        "Classificação API, Ligue 1 2026/27: Brest 7.º, 21 pts em 13 jogos, 23-16, em casa 3V-1E-2D; Troyes 16.º, 11 pts, 12-24, fora 1V-1E-4D (n=6)",
+        "FootyStats, Ligue 1 2026/27 (n=6 por lado): Brest em casa xG 1,77, xGA 1,31, 1,83 marcados e 1,00 sofridos, 17% em branco; Troyes fora xG 1,12, 0,50 golos marcados, 67% em branco, 1,67 sofridos",
+        "Forma API, últimos 5 oficiais do Brest: 3-4 fora Rennes, 1-0 Paris FC, 1-0 fora Strasbourg, 2-0 Lyon, 2-0 fora Lorient — 4/5",
+        "Forma API, Troyes: 1-2 Lyon, 1-4 fora Nice, 3-1 Le Havre, 0-1 fora PSG, 2-0 Le Mans; SportsGambler: 2V-1E-7D nos últimos 10 da liga, 0,5 golos por jogo nos últimos 6 fora",
+        "H2H oficial (API), do lado do Brest: 2-1 fora (Taça 02/2025), 2-2 fora (03/2023), 2-1 (11/2022), 5-1 (02/2022), 1-1 fora (12/2021) — 3V-2E, invicto nos últimos 5",
+        "Baixas (duas fontes concordantes, API /injuries + SportsGambler): Brest sem Diambou; Troyes sem Boura, Gozzi e Ripart. A API junta Donkor, Kone, Le Douaron, Phliponeau e Titi no Troyes (uma fonte só). A SportsGambler lista Locko no Brest mas põe-no no onze provável e a API não o tem: sem concordância, tratado como disponível",
+        "Risco: SportsGambler dá ao Brest 3V-3E-4D nos últimos 10 em casa (inclui 2025/26); a API aconselha Brest ou empate",
+        "Preço: 1xBet 1.85, Pinnacle 1.75, Bet365 1.73; SportsGambler dá Brest a vencer (60–65% pela conta deles)"
+      ],
+      "sources": [
+        "API-Football: /fixtures?team=&last=8, /fixtures/headtohead, /injuries?fixture=1552848, /predictions, /standings 61/2026, /coachs, /odds todas as casas",
+        "SportsGambler: brest-vs-troyes-prediction-lineups-odds-2026-12-12 (baixas, onzes, forma, pick Brest)",
+        "FootyStats: esperance-sportive-troyes-aube-champagne-vs-stade-brestois-29-h2h-stats (splits casa/fora 2026/27)",
+        "Foot Mercato: ficha do jogo (14.ª jornada); nenhuma notícia de última hora encontrada"
+      ],
+      "odd_nossa": 1.85,
+      "justo_gravado_em": "2026-12-12T07:20:19.101Z",
+      "odd_justa_ref": 1.785,
+      "prob_justa": 0.5603,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:home",
+      "ev_justo": 0.0366,
+      "justo_at": "2026-12-12T06:01:13+00:00"
+    },
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Mais de 2.5 golos",
+      "fixtureId": 1570065,
+      "home": {
+        "name": "Leganes",
+        "logo": "https://media.api-sports.io/football/teams/537.png"
+      },
+      "away": {
+        "name": "AD Ceuta FC",
+        "logo": "https://media.api-sports.io/football/teams/10139.png"
+      },
+      "match": "Leganes vs AD Ceuta FC",
+      "league": "Segunda División (Espanha), 18.ª jornada",
+      "leagueId": 141,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/141.png",
+      "kickoff": "2026-12-12T13:00:00Z",
+      "odds": 1.8,
+      "bookmaker": "Bet365",
+      "score": 67,
+      "stake": 0.5,
+      "context_depth": "partial",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 37.5,
+        "prob_modelo": 0.586,
+        "prob_mercado": 0.528,
+        "valor": 0.055
+      },
+      "tese": "O Ceuta é o último e fora de casa os jogos dele têm golos: seis em oito passaram os dois golos, com três e meio de média, porque sofre quase três por jogo. O Leganés também sofre, dois golos por jogo nos últimos dez da liga, e na Taça perdeu 4-5. O que pode estragar é o Leganés em casa, onde só três dos oito jogos passaram os dois golos e ficou em branco três vezes. Os dois jogos entre eles deram 5-2 e 2-1.",
+      "factors": [
+        "Resultados API, Segunda 2026/27, Ceuta fora (n=8): golos por jogo 6, 3, 4, 2, 4, 3, 2, 4 — mais de 2.5 em 6 de 8, média 3,50",
+        "Resultados API, Segunda 2026/27, Leganés em casa (n=8): 1, 5, 2, 1, 2, 4, 4, 0 — mais de 2.5 em 3 de 8, média 2,38; em branco em 3 (predictions API)",
+        "Predictions API, Segunda 2026/27: Ceuta fora 5 marcados e 23 sofridos em 8; Leganés 17-27 na época",
+        "SportsGambler, últimos 10 da liga: mais de 2.5 em 6 de 10 para cada equipa; Ceuta 0V-2E-8D e 2,10 sofridos por jogo; Leganés 2,00 sofridos por jogo",
+        "H2H oficial (API, Segunda): 5-2 (03/2026) e 2-1 em Ceuta (11/2025)",
+        "Baixas: API vazia e SportsGambler sem baixas nas duas equipas (concordam); sem página H2H do FootyStats (a pesquisa só devolveu páginas de clube), por isso context partial",
+        "Preço: Bet365 1.80 (valor 5,5% pela fórmula), 1xBet 1.79, Marathonbet 1.74, Pinnacle 1.84; o bet builder da SportsGambler inclui mais de 2.5"
+      ],
+      "sources": [
+        "golos/previsoes/2026-12-12.json: sinal mais, Bet365 1.80",
+        "API-Football: /fixtures?team=&league=141&season=2026, /fixtures/headtohead, /injuries?fixture=1570065, /predictions, /odds",
+        "SportsGambler: leganes-vs-ceuta-prediction-lineups-odds-2026-12-12",
+        "FootyStats (pesquisa restrita): só páginas de clube, sem página H2H deste jogo"
+      ],
+      "odd_nossa": 1.8,
+      "justo_gravado_em": "2026-12-12T07:20:19.104Z",
+      "odd_justa_ref": 1.889,
+      "prob_justa": 0.5294,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:over 2.5",
+      "ev_justo": -0.0471,
+      "justo_at": "2026-12-12T04:49:18+00:00"
+    }
+  ],
+  "sombra": [
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Menos de 2.5 golos",
+      "fixtureId": 1556914,
+      "home": {
+        "name": "Inverness CT",
+        "logo": "https://media.api-sports.io/football/teams/903.png"
+      },
+      "away": {
+        "name": "Queen's Park",
+        "logo": "https://media.api-sports.io/football/teams/6778.png"
+      },
+      "match": "Inverness CT vs Queen's Park",
+      "league": "Championship (Escócia), 18.ª jornada",
+      "leagueId": 180,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/180.png",
+      "kickoff": "2026-12-12T15:00:00Z",
+      "odds": 2.08,
+      "bookmaker": "Marathonbet",
+      "score": 70,
+      "stake": 0,
+      "context_depth": "partial",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 25.4,
+        "prob_modelo": 0.517,
+        "prob_mercado": 0.445,
+        "valor": 0.076
+      },
+      "tese": "Em casa, os jogos do Inverness não passaram os dois golos nenhuma vez esta época: oito jogos, seis com dois golos e dois nulos, e cinco sem sofrer. O Queen's Park é penúltimo e fora quase não marca: três golos em oito saídas, em branco em seis, e só dois desses oito jogos passaram os dois golos. O risco é o Inverness marcar cedo a uma equipa que perde quase sempre e acabar num 3-0. Não houve notícias de equipa para confirmar baixas.",
+      "factors": [
+        "Resultados API, Championship escocês 2026/27, Inverness em casa (n=8): golos por jogo 0, 2, 2, 2, 2, 2, 2, 0 — menos de 2.5 em 8 de 8; 5 jogos sem sofrer (predictions API)",
+        "Resultados API, Queen's Park fora (n=8): 2, 0, 2, 3, 2, 2, 5, 2 — menos de 2.5 em 6 de 8; predictions API: 3 golos marcados fora e em branco em 6",
+        "Predictions/forma API: Queen's Park 2V-1E-14D na liga; últimos 5 oficiais 1-3 Arbroath, 4-1 Spartans (Taça), 3-3 fora Clydebank (Challenge Cup), 1-4 Livingston, 0-2 fora Stenhousemuir",
+        "H2H oficial (API, Championship), do lado do Inverness: 1-2 fora (10/2026), 1-0 fora (04/2024), 0-1 (02/2024), 4-1 fora (12/2023), 1-2 (08/2023) — 4 de 5 abaixo de 2.5",
+        "Baixas: API sem lesionados e nenhuma antevisão com notícias de equipa (a KickOff só dá probabilidades, Inverness 57%); sem segunda fonte, context partial",
+        "Preço: Marathonbet 2.08 (valor 7,6% pela fórmula), 1xBet 2.08, Bet365 2.15, Pinnacle 2.11; está na banda 1.90–2.10, decide o EV na 1xBet"
+      ],
+      "sources": [
+        "golos/previsoes/2026-12-12.json: sinal menos, Marathonbet 2.08 (Bet365 2.15 fica acima do tecto)",
+        "API-Football: /fixtures?team=&league=180&season=2026, /fixtures/headtohead, /injuries?fixture=1556914, /predictions, /odds",
+        "KickOff: scottish-championship-predictions-stats-odds/inverness-vs-queen-s-park (probabilidades, sem notícias de equipa)",
+        "SportsGambler: sem página deste jogo na listagem de 12/12"
+      ],
+      "odd_nossa": 2.08,
+      "justo_gravado_em": "2026-12-12T07:20:19.105Z",
+      "odd_justa_ref": 2.23,
+      "prob_justa": 0.4484,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:under 2.5",
+      "ev_justo": -0.0673,
+      "justo_at": "2026-12-12T04:26:17+00:00",
+      "banda_190_210": true,
+      "odd_1xbet": 2.08,
+      "ev_publicacao": -0.0673,
+      "stake_proposta": 0.5,
+      "shadow": true,
+      "motivo_sombra": "Odd 2.08, na banda 1.90–2.10 sem valor: EV -6.7% na 1xBet a 2.08 contra o justo 2.23 (Pinnacle), abaixo de +2% (decisão do dono 09/11)."
+    }
+  ],
+  "accumulators": [
+    {
+      "label": "curto",
+      "combined_odds": 2.62,
+      "score": 65,
+      "stake": 0.5,
+      "bookmaker": "1xBet",
+      "notes": "Três vitórias, três ligas diferentes (Arábia Saudita, Inglaterra, Roménia), tudo na 1xBet. Sem ambas marcam: havia duas pernas de ambas marcam elegíveis (Köln-Leipzig e Gladbach-Frankfurt), mas com força parecida vai a vitória.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1603104,
+          "match": "Al-Nassr vs Al Shabab",
+          "league": "Pro League (Arábia Saudita), 15.ª jornada",
+          "leagueId": 307,
+          "pick": "Al-Nassr vence",
+          "odds": 1.37,
+          "kickoff": "2026-12-12T17:30:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 3-1 fora Al-Gharafa (Champions asiática), 1-0 Al-Qadisiyah, 1-0 fora Al-Hazm, 2-1 Al Sadd (Champions asiática), 1-3 fora Al-Ahli — 4/5 vitórias",
+            "Predictions API, Pro League 2026/27: Al-Nassr em casa 7V em 7, 17-5",
+            "H2H oficial (API), do lado do Al-Nassr: 4-2 fora (05/2026), 3-2 (01/2026), 2-2 (03/2025), 2-1 fora (10/2024), 3-2 fora (02/2024) — 4/5",
+            "Baixas: API sem lesionados; o Al Shabab vem de quatro vitórias seguidas",
+            "Preço: 1xBet 1.37, Bet365 1.40, Pinnacle 1.43"
+          ],
+          "odd_nossa": 1.37,
+          "justo_gravado_em": "2026-12-12T07:20:19.107Z",
+          "odd_justa_ref": 1.466,
+          "prob_justa": 0.6819,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0658,
+          "justo_at": "2026-12-12T00:00:57+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1563334,
+          "match": "Wolves vs Millwall",
+          "league": "Championship (Inglaterra), 21.ª jornada",
+          "leagueId": 40,
+          "pick": "Wolves vence",
+          "odds": 1.46,
+          "kickoff": "2026-12-12T15:00:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 1-0 fora QPR, 4-1 Southampton, 0-0 fora Lincoln, 3-0 Derby, 2-1 Charlton — 4/5 vitórias",
+            "Predictions API, Championship 2026/27: Wolves em casa 7V-2E-1D, 22-9; Millwall fora 3V-1E-6D, 11-21",
+            "H2H oficial (API, Championship), do lado dos Wolves: 2-2 fora (12/2017), 1-0 (09/2017), 4-2 (05/2015), 3-3 fora (10/2014), 2-0 fora (03/2013) — 3/5",
+            "Baixas: API e SportsGambler concordam em Raúl Jiménez (joelho); a SportsGambler junta Konan; Millwall sem Osei-Tutu",
+            "Preço: 1xBet 1.46, Bet365 1.48, Pinnacle 1.49; SportsGambler dá Wolves -1 asiático"
+          ],
+          "odd_nossa": 1.46,
+          "justo_gravado_em": "2026-12-12T07:20:19.109Z",
+          "odd_justa_ref": 1.517,
+          "prob_justa": 0.6592,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0375,
+          "justo_at": "2026-12-12T03:07:26+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1565331,
+          "match": "FCSB vs Sepsi OSK Sfantu Gheorghe",
+          "league": "Liga I (Roménia), 19.ª jornada",
+          "leagueId": 283,
+          "pick": "FCSB vence",
+          "odds": 1.31,
+          "kickoff": "2026-12-12T18:00:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais (sem o amigável com o Chindia): 2-0 fora Farul, 4-0 Csikszereda (Taça), 2-0 Csikszereda, 0-0 fora Arges, 0-1 Corvinul — 3/5 vitórias",
+            "Predictions API, Liga I 2026/27: FCSB em casa 5V-2E-2D, 17-11; Sepsi fora 2V-4E-3D, 5 golos marcados em 9",
+            "H2H oficial (API, Liga I), do lado do FCSB: 0-0 fora (08/2026), 3-0 (02/2025), 1-0 fora (09/2024), 2-2 fora (04/2024), 2-1 (03/2024) — 3/5",
+            "Baixas: API vazia e SportsGambler sem baixas",
+            "Aviso: a SportsGambler aposta no Sepsi +1.25 asiático; preço 1xBet 1.31 contra Pinnacle 1.37 (Bet365 1.30)"
+          ],
+          "odd_nossa": 1.31,
+          "justo_gravado_em": "2026-12-12T07:20:19.109Z",
+          "odd_justa_ref": 1.402,
+          "prob_justa": 0.7135,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0653,
+          "justo_at": "2026-12-12T03:12:15+00:00"
+        }
+      ]
+    },
+    {
+      "label": "curto-vence",
+      "combined_odds": 2.62,
+      "score": 65,
+      "stake": 0,
+      "shadow": true,
+      "igual_ao_real": true,
+      "bookmaker": "1xBet",
+      "notes": "Igual ao curto: já são três vitórias, não há nada para trocar.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1603104,
+          "match": "Al-Nassr vs Al Shabab",
+          "league": "Pro League (Arábia Saudita), 15.ª jornada",
+          "leagueId": 307,
+          "pick": "Al-Nassr vence",
+          "odds": 1.37,
+          "kickoff": "2026-12-12T17:30:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 3-1 fora Al-Gharafa (Champions asiática), 1-0 Al-Qadisiyah, 1-0 fora Al-Hazm, 2-1 Al Sadd (Champions asiática), 1-3 fora Al-Ahli — 4/5 vitórias",
+            "Predictions API, Pro League 2026/27: Al-Nassr em casa 7V em 7, 17-5",
+            "H2H oficial (API), do lado do Al-Nassr: 4-2 fora (05/2026), 3-2 (01/2026), 2-2 (03/2025), 2-1 fora (10/2024), 3-2 fora (02/2024) — 4/5",
+            "Baixas: API sem lesionados; o Al Shabab vem de quatro vitórias seguidas",
+            "Preço: 1xBet 1.37, Bet365 1.40, Pinnacle 1.43"
+          ],
+          "odd_nossa": 1.37,
+          "justo_gravado_em": "2026-12-12T07:20:19.110Z",
+          "odd_justa_ref": 1.466,
+          "prob_justa": 0.6819,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0658,
+          "justo_at": "2026-12-12T00:00:57+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1563334,
+          "match": "Wolves vs Millwall",
+          "league": "Championship (Inglaterra), 21.ª jornada",
+          "leagueId": 40,
+          "pick": "Wolves vence",
+          "odds": 1.46,
+          "kickoff": "2026-12-12T15:00:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 1-0 fora QPR, 4-1 Southampton, 0-0 fora Lincoln, 3-0 Derby, 2-1 Charlton — 4/5 vitórias",
+            "Predictions API, Championship 2026/27: Wolves em casa 7V-2E-1D, 22-9; Millwall fora 3V-1E-6D, 11-21",
+            "H2H oficial (API, Championship), do lado dos Wolves: 2-2 fora (12/2017), 1-0 (09/2017), 4-2 (05/2015), 3-3 fora (10/2014), 2-0 fora (03/2013) — 3/5",
+            "Baixas: API e SportsGambler concordam em Raúl Jiménez (joelho); a SportsGambler junta Konan; Millwall sem Osei-Tutu",
+            "Preço: 1xBet 1.46, Bet365 1.48, Pinnacle 1.49; SportsGambler dá Wolves -1 asiático"
+          ],
+          "odd_nossa": 1.46,
+          "justo_gravado_em": "2026-12-12T07:20:19.110Z",
+          "odd_justa_ref": 1.517,
+          "prob_justa": 0.6592,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0375,
+          "justo_at": "2026-12-12T03:07:26+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1565331,
+          "match": "FCSB vs Sepsi OSK Sfantu Gheorghe",
+          "league": "Liga I (Roménia), 19.ª jornada",
+          "leagueId": 283,
+          "pick": "FCSB vence",
+          "odds": 1.31,
+          "kickoff": "2026-12-12T18:00:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais (sem o amigável com o Chindia): 2-0 fora Farul, 4-0 Csikszereda (Taça), 2-0 Csikszereda, 0-0 fora Arges, 0-1 Corvinul — 3/5 vitórias",
+            "Predictions API, Liga I 2026/27: FCSB em casa 5V-2E-2D, 17-11; Sepsi fora 2V-4E-3D, 5 golos marcados em 9",
+            "H2H oficial (API, Liga I), do lado do FCSB: 0-0 fora (08/2026), 3-0 (02/2025), 1-0 fora (09/2024), 2-2 fora (04/2024), 2-1 (03/2024) — 3/5",
+            "Baixas: API vazia e SportsGambler sem baixas",
+            "Aviso: a SportsGambler aposta no Sepsi +1.25 asiático; preço 1xBet 1.31 contra Pinnacle 1.37 (Bet365 1.30)"
+          ],
+          "odd_nossa": 1.31,
+          "justo_gravado_em": "2026-12-12T07:20:19.110Z",
+          "odd_justa_ref": 1.402,
+          "prob_justa": 0.7135,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0653,
+          "justo_at": "2026-12-12T03:12:15+00:00"
+        }
+      ]
+    }
+  ]
+}
