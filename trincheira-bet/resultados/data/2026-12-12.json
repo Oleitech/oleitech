@@ -1,0 +1,2668 @@
+{
+  "date": "2026-12-12",
+  "units": "stakes",
+  "curated_tips": {
+    "tips": [
+      {
+        "market": "favorites",
+        "marketLabel": "Vitória",
+        "pick": "Heerenveen vence",
+        "fixtureId": 1552255,
+        "home": {
+          "name": "Heerenveen",
+          "logo": "https://media.api-sports.io/football/teams/210.png"
+        },
+        "away": {
+          "name": "GO Ahead Eagles",
+          "logo": "https://media.api-sports.io/football/teams/410.png"
+        },
+        "match": "Heerenveen vs GO Ahead Eagles",
+        "league": "Eredivisie (Países Baixos), 16.ª jornada",
+        "leagueId": 88,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/88.png",
+        "kickoff": "2026-12-12T17:45:00Z",
+        "odds": 1.66,
+        "bookmaker": "1xBet",
+        "score": 78,
+        "stake": 1,
+        "context_depth": "full",
+        "tese": "O Heerenveen ganhou os últimos sete jogos da liga, oito seguidos contando a Taça, e é 4.º. Em casa leva cinco vitórias em oito e só sofre 1,13 golos por jogo. O Go Ahead Eagles fora é outra equipa: uma vitória em oito, quatro derrotas e quase três golos sofridos por jogo, com 2,05 golos esperados contra. O Heerenveen só tem o Willemsen de fora, e o Go Ahead perde o Saathof (ligamentos) e o Meulensteen. O que trava a confiança é o histórico: nos últimos cinco entre os dois o Heerenveen ganhou dois, e o Go Ahead já lá ganhou 0-2 em 2024. O preço é justo, sem valor a mais: a aposta é na forma, não na odd.",
+        "factors": [
+          "Classificação API, Eredivisie 2026/27: Heerenveen 4.º, 30 pts em 15 jogos, 31-19, em casa 5V-1E-2D; Go Ahead Eagles 8.º, 20 pts, 27-34, fora 1V-3E-4D (n=8)",
+          "FootyStats, Eredivisie 2026/27 (n=8 por lado): Heerenveen em casa 63% de vitórias, 50% sem sofrer, xG 1,69, xGA 1,53, 1,88 marcados e 1,13 sofridos; Go Ahead fora 13% de vitórias, 13% sem sofrer, xGA 2,05, 2,88 golos sofridos por jogo",
+          "Forma API, últimos 5 oficiais do Heerenveen: 2-1 Cambuur, 3-0 De Treffers (Taça), 2-1 fora Fortuna Sittard, 3-1 fora Groningen, 5-3 Feyenoord — 5/5; SportsGambler: 8V-1E-1D nos últimos 10 da liga",
+          "Forma API, Go Ahead Eagles: 3-2 Twente, 3-0 TOP Oss (Taça), 0-4 fora PSV, 0-1 Fortuna Sittard, 1-0 fora Excelsior; SportsGambler: 1V-4E-5D nos últimos 10 fora",
+          "H2H oficial (API, Eredivisie), do lado do Heerenveen: 3-1 fora (02/2026), 2-2 (08/2025), 0-1 fora (05/2025), 1-0 (11/2024), 0-2 (02/2024) — 2V-1E-2D; FootyStats: 8V-5E-4D em 17 encontros",
+          "Baixas (duas fontes concordantes, API /injuries + SportsGambler): Heerenveen sem Willemsen (doença); Go Ahead sem Saathof (ligamentos, regressa em Janeiro), Meulensteen (joelho) e Margaret; a API dá ainda D. James como dúvida",
+          "Treinador: Veldeman no Heerenveen desde 03/2025 (API /coachs), sem mudança esta época",
+          "Preço: 1xBet 1.66, Pinnacle 1.64, Bet365 1.60; SportsGambler dá Heerenveen a vencer (65–70% pela conta deles) e a API aconselha vitória do Heerenveen"
+        ],
+        "sources": [
+          "API-Football: /fixtures?team=&last=8, /fixtures/headtohead, /injuries?fixture=1552255, /predictions, /standings 88/2026, /coachs, /odds todas as casas",
+          "SportsGambler: heerenveen-vs-go-ahead-eagles-prediction-lineups-odds-2026-12-12 (baixas, onzes, forma, pick Heerenveen)",
+          "FootyStats: go-ahead-eagles-vs-sc-heerenveen-h2h-stats (splits casa/fora 2026/27)",
+          "footballpredictions.com (volta cega de 12/12): jogo fora do excerto lido"
+        ],
+        "odd_nossa": 1.66,
+        "justo_gravado_em": "2026-12-12T07:20:19.099Z",
+        "odd_justa_ref": 1.675,
+        "prob_justa": 0.597,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "1:home",
+        "ev_justo": -0.0089,
+        "justo_at": "2026-12-12T06:01:13+00:00",
+        "clv_api": -0.0107,
+        "fecho_idade_min": 88,
+        "odd_fecho_ref": 1.678,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-12T16:17:23+00:00",
+        "fecho_aproximado": false,
+        "clv": -0.0107,
+        "result": "GREEN",
+        "hit": true,
+        "final_score": "3-0",
+        "note": "Heerenveen 3-0 Go Ahead Eagles: vitória da casa.",
+        "return": 1.66,
+        "pnl": 0.66
+      },
+      {
+        "market": "favorites",
+        "marketLabel": "Vitória",
+        "pick": "Stade Brestois 29 vence",
+        "fixtureId": 1552848,
+        "home": {
+          "name": "Stade Brestois 29",
+          "logo": "https://media.api-sports.io/football/teams/106.png"
+        },
+        "away": {
+          "name": "Estac Troyes",
+          "logo": "https://media.api-sports.io/football/teams/110.png"
+        },
+        "match": "Stade Brestois 29 vs Estac Troyes",
+        "league": "Ligue 1 (França), 14.ª jornada",
+        "leagueId": 61,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/61.png",
+        "kickoff": "2026-12-12T19:45:00Z",
+        "odds": 1.85,
+        "bookmaker": "1xBet",
+        "score": 76,
+        "stake": 1,
+        "context_depth": "full",
+        "tese": "O Troyes é 16.º e fora de casa quase não marca: meio golo por jogo, em branco em quatro das seis saídas e uma só vitória. Chega sem Boura, Gozzi e Ripart, e a API junta mais cinco lesionados. O Brest ganhou quatro seguidos antes de perder 4-3 em Rennes, é 7.º e em casa cria 1,77 golos esperados por jogo. O risco é o Brest em casa, que não é fortaleza: três vitórias, um empate e duas derrotas, e nos últimos dez em casa (contando a época passada) só ganhou três. A 1xBet paga 1.85 quando a Pinnacle está a 1.75, e é esse valor que justifica entrar.",
+        "factors": [
+          "Classificação API, Ligue 1 2026/27: Brest 7.º, 21 pts em 13 jogos, 23-16, em casa 3V-1E-2D; Troyes 16.º, 11 pts, 12-24, fora 1V-1E-4D (n=6)",
+          "FootyStats, Ligue 1 2026/27 (n=6 por lado): Brest em casa xG 1,77, xGA 1,31, 1,83 marcados e 1,00 sofridos, 17% em branco; Troyes fora xG 1,12, 0,50 golos marcados, 67% em branco, 1,67 sofridos",
+          "Forma API, últimos 5 oficiais do Brest: 3-4 fora Rennes, 1-0 Paris FC, 1-0 fora Strasbourg, 2-0 Lyon, 2-0 fora Lorient — 4/5",
+          "Forma API, Troyes: 1-2 Lyon, 1-4 fora Nice, 3-1 Le Havre, 0-1 fora PSG, 2-0 Le Mans; SportsGambler: 2V-1E-7D nos últimos 10 da liga, 0,5 golos por jogo nos últimos 6 fora",
+          "H2H oficial (API), do lado do Brest: 2-1 fora (Taça 02/2025), 2-2 fora (03/2023), 2-1 (11/2022), 5-1 (02/2022), 1-1 fora (12/2021) — 3V-2E, invicto nos últimos 5",
+          "Baixas (duas fontes concordantes, API /injuries + SportsGambler): Brest sem Diambou; Troyes sem Boura, Gozzi e Ripart. A API junta Donkor, Kone, Le Douaron, Phliponeau e Titi no Troyes (uma fonte só). A SportsGambler lista Locko no Brest mas põe-no no onze provável e a API não o tem: sem concordância, tratado como disponível",
+          "Risco: SportsGambler dá ao Brest 3V-3E-4D nos últimos 10 em casa (inclui 2025/26); a API aconselha Brest ou empate",
+          "Preço: 1xBet 1.85, Pinnacle 1.75, Bet365 1.73; SportsGambler dá Brest a vencer (60–65% pela conta deles)"
+        ],
+        "sources": [
+          "API-Football: /fixtures?team=&last=8, /fixtures/headtohead, /injuries?fixture=1552848, /predictions, /standings 61/2026, /coachs, /odds todas as casas",
+          "SportsGambler: brest-vs-troyes-prediction-lineups-odds-2026-12-12 (baixas, onzes, forma, pick Brest)",
+          "FootyStats: esperance-sportive-troyes-aube-champagne-vs-stade-brestois-29-h2h-stats (splits casa/fora 2026/27)",
+          "Foot Mercato: ficha do jogo (14.ª jornada); nenhuma notícia de última hora encontrada"
+        ],
+        "odd_nossa": 1.85,
+        "justo_gravado_em": "2026-12-12T07:20:19.101Z",
+        "odd_justa_ref": 1.785,
+        "prob_justa": 0.5603,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "1:home",
+        "ev_justo": 0.0366,
+        "justo_at": "2026-12-12T06:01:13+00:00",
+        "clv_api": -0.0048,
+        "fecho_idade_min": 105,
+        "odd_fecho_ref": 1.859,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-12T18:00:24+00:00",
+        "fecho_aproximado": false,
+        "clv": -0.0048,
+        "result": "RED",
+        "hit": false,
+        "final_score": "0-1",
+        "note": "Brest 0-1 Troyes: derrota em casa.",
+        "return": 0,
+        "pnl": -1
+      },
+      {
+        "market": "over25",
+        "marketLabel": "Mais/menos 2.5 golos",
+        "pick": "Mais de 2.5 golos",
+        "fixtureId": 1570065,
+        "home": {
+          "name": "Leganes",
+          "logo": "https://media.api-sports.io/football/teams/537.png"
+        },
+        "away": {
+          "name": "AD Ceuta FC",
+          "logo": "https://media.api-sports.io/football/teams/10139.png"
+        },
+        "match": "Leganes vs AD Ceuta FC",
+        "league": "Segunda División (Espanha), 18.ª jornada",
+        "leagueId": 141,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/141.png",
+        "kickoff": "2026-12-12T13:00:00Z",
+        "odds": 1.8,
+        "bookmaker": "Bet365",
+        "score": 67,
+        "stake": 0.5,
+        "context_depth": "partial",
+        "modelo": "gap",
+        "gap": {
+          "pressao": 37.5,
+          "prob_modelo": 0.586,
+          "prob_mercado": 0.528,
+          "valor": 0.055
+        },
+        "tese": "O Ceuta é o último e fora de casa os jogos dele têm golos: seis em oito passaram os dois golos, com três e meio de média, porque sofre quase três por jogo. O Leganés também sofre, dois golos por jogo nos últimos dez da liga, e na Taça perdeu 4-5. O que pode estragar é o Leganés em casa, onde só três dos oito jogos passaram os dois golos e ficou em branco três vezes. Os dois jogos entre eles deram 5-2 e 2-1.",
+        "factors": [
+          "Resultados API, Segunda 2026/27, Ceuta fora (n=8): golos por jogo 6, 3, 4, 2, 4, 3, 2, 4 — mais de 2.5 em 6 de 8, média 3,50",
+          "Resultados API, Segunda 2026/27, Leganés em casa (n=8): 1, 5, 2, 1, 2, 4, 4, 0 — mais de 2.5 em 3 de 8, média 2,38; em branco em 3 (predictions API)",
+          "Predictions API, Segunda 2026/27: Ceuta fora 5 marcados e 23 sofridos em 8; Leganés 17-27 na época",
+          "SportsGambler, últimos 10 da liga: mais de 2.5 em 6 de 10 para cada equipa; Ceuta 0V-2E-8D e 2,10 sofridos por jogo; Leganés 2,00 sofridos por jogo",
+          "H2H oficial (API, Segunda): 5-2 (03/2026) e 2-1 em Ceuta (11/2025)",
+          "Baixas: API vazia e SportsGambler sem baixas nas duas equipas (concordam); sem página H2H do FootyStats (a pesquisa só devolveu páginas de clube), por isso context partial",
+          "Preço: Bet365 1.80 (valor 5,5% pela fórmula), 1xBet 1.79, Marathonbet 1.74, Pinnacle 1.84; o bet builder da SportsGambler inclui mais de 2.5"
+        ],
+        "sources": [
+          "golos/previsoes/2026-12-12.json: sinal mais, Bet365 1.80",
+          "API-Football: /fixtures?team=&league=141&season=2026, /fixtures/headtohead, /injuries?fixture=1570065, /predictions, /odds",
+          "SportsGambler: leganes-vs-ceuta-prediction-lineups-odds-2026-12-12",
+          "FootyStats (pesquisa restrita): só páginas de clube, sem página H2H deste jogo"
+        ],
+        "odd_nossa": 1.8,
+        "justo_gravado_em": "2026-12-12T07:20:19.104Z",
+        "odd_justa_ref": 1.889,
+        "prob_justa": 0.5294,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "5:over 2.5",
+        "ev_justo": -0.0471,
+        "justo_at": "2026-12-12T04:49:18+00:00",
+        "clv_api": -0.1266,
+        "fecho_idade_min": 13,
+        "odd_fecho_ref": 2.061,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-12T12:47:19+00:00",
+        "fecho_aproximado": false,
+        "clv": -0.1266,
+        "result": "GREEN",
+        "hit": true,
+        "final_score": "3-3",
+        "note": "Leganés 3-3 Ceuta: seis golos, mais de 2.5.",
+        "return": 0.9,
+        "pnl": 0.4
+      }
+    ],
+    "accumulators": [
+      {
+        "label": "curto",
+        "combined_odds": 2.62,
+        "score": 65,
+        "stake": 0.5,
+        "bookmaker": "1xBet",
+        "notes": "Três vitórias, três ligas diferentes (Arábia Saudita, Inglaterra, Roménia), tudo na 1xBet. Sem ambas marcam: havia duas pernas de ambas marcam elegíveis (Köln-Leipzig e Gladbach-Frankfurt), mas com força parecida vai a vitória.",
+        "selections": [
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "fixtureId": 1603104,
+            "match": "Al-Nassr vs Al Shabab",
+            "league": "Pro League (Arábia Saudita), 15.ª jornada",
+            "leagueId": 307,
+            "pick": "Al-Nassr vence",
+            "odds": 1.37,
+            "kickoff": "2026-12-12T17:30:00Z",
+            "score": 65,
+            "factors": [
+              "Forma API, últimos 5 oficiais: 3-1 fora Al-Gharafa (Champions asiática), 1-0 Al-Qadisiyah, 1-0 fora Al-Hazm, 2-1 Al Sadd (Champions asiática), 1-3 fora Al-Ahli — 4/5 vitórias",
+              "Predictions API, Pro League 2026/27: Al-Nassr em casa 7V em 7, 17-5",
+              "H2H oficial (API), do lado do Al-Nassr: 4-2 fora (05/2026), 3-2 (01/2026), 2-2 (03/2025), 2-1 fora (10/2024), 3-2 fora (02/2024) — 4/5",
+              "Baixas: API sem lesionados; o Al Shabab vem de quatro vitórias seguidas",
+              "Preço: 1xBet 1.37, Bet365 1.40, Pinnacle 1.43"
+            ],
+            "odd_nossa": 1.37,
+            "justo_gravado_em": "2026-12-12T07:20:19.107Z",
+            "odd_justa_ref": 1.466,
+            "prob_justa": 0.6819,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": -0.0658,
+            "justo_at": "2026-12-12T00:00:57+00:00",
+            "clv_api": -0.1501,
+            "fecho_idade_min": 231,
+            "odd_fecho_ref": 1.612,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-12T13:39:15+00:00",
+            "fecho_aproximado": true,
+            "clv": -0.1501,
+            "result": "GREEN",
+            "final_score": "2-1"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "fixtureId": 1563334,
+            "match": "Wolves vs Millwall",
+            "league": "Championship (Inglaterra), 21.ª jornada",
+            "leagueId": 40,
+            "pick": "Wolves vence",
+            "odds": 1.46,
+            "kickoff": "2026-12-12T15:00:00Z",
+            "score": 65,
+            "factors": [
+              "Forma API, últimos 5 oficiais: 1-0 fora QPR, 4-1 Southampton, 0-0 fora Lincoln, 3-0 Derby, 2-1 Charlton — 4/5 vitórias",
+              "Predictions API, Championship 2026/27: Wolves em casa 7V-2E-1D, 22-9; Millwall fora 3V-1E-6D, 11-21",
+              "H2H oficial (API, Championship), do lado dos Wolves: 2-2 fora (12/2017), 1-0 (09/2017), 4-2 (05/2015), 3-3 fora (10/2014), 2-0 fora (03/2013) — 3/5",
+              "Baixas: API e SportsGambler concordam em Raúl Jiménez (joelho); a SportsGambler junta Konan; Millwall sem Osei-Tutu",
+              "Preço: 1xBet 1.46, Bet365 1.48, Pinnacle 1.49; SportsGambler dá Wolves -1 asiático"
+            ],
+            "odd_nossa": 1.46,
+            "justo_gravado_em": "2026-12-12T07:20:19.109Z",
+            "odd_justa_ref": 1.517,
+            "prob_justa": 0.6592,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": -0.0375,
+            "justo_at": "2026-12-12T03:07:26+00:00",
+            "clv_api": -0.0162,
+            "fecho_idade_min": 142,
+            "odd_fecho_ref": 1.484,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-12T12:38:15+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0162,
+            "result": "RED",
+            "final_score": "1-1"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "fixtureId": 1565331,
+            "match": "FCSB vs Sepsi OSK Sfantu Gheorghe",
+            "league": "Liga I (Roménia), 19.ª jornada",
+            "leagueId": 283,
+            "pick": "FCSB vence",
+            "odds": 1.31,
+            "kickoff": "2026-12-12T18:00:00Z",
+            "score": 65,
+            "factors": [
+              "Forma API, últimos 5 oficiais (sem o amigável com o Chindia): 2-0 fora Farul, 4-0 Csikszereda (Taça), 2-0 Csikszereda, 0-0 fora Arges, 0-1 Corvinul — 3/5 vitórias",
+              "Predictions API, Liga I 2026/27: FCSB em casa 5V-2E-2D, 17-11; Sepsi fora 2V-4E-3D, 5 golos marcados em 9",
+              "H2H oficial (API, Liga I), do lado do FCSB: 0-0 fora (08/2026), 3-0 (02/2025), 1-0 fora (09/2024), 2-2 fora (04/2024), 2-1 (03/2024) — 3/5",
+              "Baixas: API vazia e SportsGambler sem baixas",
+              "Aviso: a SportsGambler aposta no Sepsi +1.25 asiático; preço 1xBet 1.31 contra Pinnacle 1.37 (Bet365 1.30)"
+            ],
+            "odd_nossa": 1.31,
+            "justo_gravado_em": "2026-12-12T07:20:19.109Z",
+            "odd_justa_ref": 1.402,
+            "prob_justa": 0.7135,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": -0.0653,
+            "justo_at": "2026-12-12T03:12:15+00:00",
+            "clv_api": -0.0696,
+            "fecho_idade_min": 79,
+            "odd_fecho_ref": 1.408,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-12T16:41:16+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0696,
+            "result": "GREEN",
+            "final_score": "3-0"
+          }
+        ],
+        "result": "RED",
+        "return": 0,
+        "pnl": -0.5,
+        "note": "Al-Nassr 2-1 e FCSB 3-0 certas, mas os Wolves empataram 1-1 com o Millwall: RED."
+      },
+      {
+        "label": "multipla-jornada",
+        "jornada_id": "clubes-2026-12-11",
+        "variante": "A",
+        "nome": "🎯 Múltipla da jornada A",
+        "multipla_id": "clubes-2026-12-11-A",
+        "jornada": {
+          "tipo": "clubes",
+          "de": "2026-12-11",
+          "ate": "2026-12-14"
+        },
+        "bookmaker": "1xBet",
+        "combined_odds": 6.17,
+        "stake": 0.5,
+        "score": 66,
+        "ev_justo_combinado": 0.0385,
+        "prob_justa_combinada": 0.1683,
+        "datas": [
+          "2026-12-12"
+        ],
+        "note": "3 favoritos de sáb 12/12 a sáb 12/12, todos a vencer. Só se mete na 1xBet.",
+        "selections": [
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "fixtureId": 1575254,
+            "match": "1. FC Köln vs RB Leipzig",
+            "league": "Bundesliga",
+            "leagueId": 78,
+            "pick": "RB Leipzig vence",
+            "odds": 1.95,
+            "kickoff": "2026-12-12T14:30:00+00:00",
+            "score": 66,
+            "tese": "O Leipzig ganhou quatro dos últimos cinco ao Köln, mas perdeu em casa com o Mainz e o SportsGambler aposta no Köln; Seiwald, Esteve, Ouédraogo e Guiu nas duas fontes, Klostermann castigado só no SportsGambler.",
+            "odd_nossa": 1.95,
+            "justo_gravado_em": "2026-12-11T07:24:43.276Z",
+            "odd_justa_ref": 1.939,
+            "prob_justa": 0.5156,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:away",
+            "ev_justo": 0.0055,
+            "justo_at": "2026-12-11T04:28:17+00:00",
+            "result": "RED",
+            "final_score": "4-1",
+            "jogado_em": "2026-12-12T14:30:00+00:00",
+            "clv_api": 0.0473,
+            "fecho_idade_min": 97,
+            "odd_fecho_ref": 1.862,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-12T12:53:21+00:00",
+            "fecho_aproximado": false,
+            "clv": 0.0473
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "fixtureId": 1570492,
+            "match": "Villarreal vs Rayo Vallecano",
+            "league": "La Liga",
+            "leagueId": 140,
+            "pick": "Villarreal vence",
+            "odds": 1.71,
+            "kickoff": "2026-12-12T15:15:00+00:00",
+            "score": 75,
+            "tese": "O Villarreal ganhou quatro dos últimos cinco na liga e o Rayo vem de levar 5-0 do Athletic, sem o guarda-redes Batalla; baixas iguais na API e no SportsGambler (Veiga, Saliba, Diatta; Batalla, Luiz Felipe, Unai López).",
+            "odd_nossa": 1.71,
+            "justo_gravado_em": "2026-12-11T07:24:43.278Z",
+            "odd_justa_ref": 1.69,
+            "prob_justa": 0.5918,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": 0.012,
+            "justo_at": "2026-12-11T03:15:18+00:00",
+            "result": "GREEN",
+            "final_score": "2-0",
+            "jogado_em": "2026-12-12T15:15:00+00:00",
+            "clv_api": -0.0167,
+            "fecho_idade_min": 147,
+            "odd_fecho_ref": 1.739,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-12T12:48:18+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0167
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "fixtureId": 1552848,
+            "match": "Stade Brestois 29 vs Estac Troyes",
+            "league": "Ligue 1",
+            "leagueId": 61,
+            "pick": "Stade Brestois 29 vence",
+            "odds": 1.85,
+            "kickoff": "2026-12-12T19:45:00+00:00",
+            "score": 72,
+            "tese": "O Brest ganhou quatro dos últimos seis e o Troyes é 16.º com várias baixas; Diambou, Ripart, Boura e Gozzi nas duas fontes.",
+            "odd_nossa": 1.85,
+            "justo_gravado_em": "2026-12-11T07:24:43.281Z",
+            "odd_justa_ref": 1.813,
+            "prob_justa": 0.5517,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": 0.0206,
+            "justo_at": "2026-12-11T04:07:17+00:00",
+            "result": "RED",
+            "final_score": "0-1",
+            "jogado_em": "2026-12-12T19:45:00+00:00",
+            "clv_api": -0.0048,
+            "fecho_idade_min": 105,
+            "odd_fecho_ref": 1.859,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-12T18:00:24+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0048
+          }
+        ],
+        "result": "RED",
+        "return": 0,
+        "pnl": -0.5,
+        "dia_pnl": "2026-12-12",
+        "liquidada_em": "2026-12-12T22:52:56.350Z"
+      }
+    ],
+    "sombra": [
+      {
+        "market": "over25",
+        "marketLabel": "Mais/menos 2.5 golos",
+        "pick": "Menos de 2.5 golos",
+        "fixtureId": 1556914,
+        "home": {
+          "name": "Inverness CT",
+          "logo": "https://media.api-sports.io/football/teams/903.png"
+        },
+        "away": {
+          "name": "Queen's Park",
+          "logo": "https://media.api-sports.io/football/teams/6778.png"
+        },
+        "match": "Inverness CT vs Queen's Park",
+        "league": "Championship (Escócia), 18.ª jornada",
+        "leagueId": 180,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/180.png",
+        "kickoff": "2026-12-12T15:00:00Z",
+        "odds": 2.08,
+        "bookmaker": "Marathonbet",
+        "score": 70,
+        "stake": 0,
+        "context_depth": "partial",
+        "modelo": "gap",
+        "gap": {
+          "pressao": 25.4,
+          "prob_modelo": 0.517,
+          "prob_mercado": 0.445,
+          "valor": 0.076
+        },
+        "tese": "Em casa, os jogos do Inverness não passaram os dois golos nenhuma vez esta época: oito jogos, seis com dois golos e dois nulos, e cinco sem sofrer. O Queen's Park é penúltimo e fora quase não marca: três golos em oito saídas, em branco em seis, e só dois desses oito jogos passaram os dois golos. O risco é o Inverness marcar cedo a uma equipa que perde quase sempre e acabar num 3-0. Não houve notícias de equipa para confirmar baixas.",
+        "factors": [
+          "Resultados API, Championship escocês 2026/27, Inverness em casa (n=8): golos por jogo 0, 2, 2, 2, 2, 2, 2, 0 — menos de 2.5 em 8 de 8; 5 jogos sem sofrer (predictions API)",
+          "Resultados API, Queen's Park fora (n=8): 2, 0, 2, 3, 2, 2, 5, 2 — menos de 2.5 em 6 de 8; predictions API: 3 golos marcados fora e em branco em 6",
+          "Predictions/forma API: Queen's Park 2V-1E-14D na liga; últimos 5 oficiais 1-3 Arbroath, 4-1 Spartans (Taça), 3-3 fora Clydebank (Challenge Cup), 1-4 Livingston, 0-2 fora Stenhousemuir",
+          "H2H oficial (API, Championship), do lado do Inverness: 1-2 fora (10/2026), 1-0 fora (04/2024), 0-1 (02/2024), 4-1 fora (12/2023), 1-2 (08/2023) — 4 de 5 abaixo de 2.5",
+          "Baixas: API sem lesionados e nenhuma antevisão com notícias de equipa (a KickOff só dá probabilidades, Inverness 57%); sem segunda fonte, context partial",
+          "Preço: Marathonbet 2.08 (valor 7,6% pela fórmula), 1xBet 2.08, Bet365 2.15, Pinnacle 2.11; está na banda 1.90–2.10, decide o EV na 1xBet"
+        ],
+        "sources": [
+          "golos/previsoes/2026-12-12.json: sinal menos, Marathonbet 2.08 (Bet365 2.15 fica acima do tecto)",
+          "API-Football: /fixtures?team=&league=180&season=2026, /fixtures/headtohead, /injuries?fixture=1556914, /predictions, /odds",
+          "KickOff: scottish-championship-predictions-stats-odds/inverness-vs-queen-s-park (probabilidades, sem notícias de equipa)",
+          "SportsGambler: sem página deste jogo na listagem de 12/12"
+        ],
+        "odd_nossa": 2.08,
+        "justo_gravado_em": "2026-12-12T07:20:19.105Z",
+        "odd_justa_ref": 2.23,
+        "prob_justa": 0.4484,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "5:under 2.5",
+        "ev_justo": -0.0673,
+        "justo_at": "2026-12-12T04:26:17+00:00",
+        "banda_190_210": true,
+        "odd_1xbet": 2.08,
+        "ev_publicacao": -0.0673,
+        "stake_proposta": 0.5,
+        "shadow": true,
+        "motivo_sombra": "Odd 2.08, na banda 1.90–2.10 sem valor: EV -6.7% na 1xBet a 2.08 contra o justo 2.23 (Pinnacle), abaixo de +2% (decisão do dono 09/11).",
+        "clv_api": -0.0837,
+        "fecho_idade_min": 156,
+        "odd_fecho_ref": 2.27,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-12T12:24:14+00:00",
+        "fecho_aproximado": false,
+        "clv": -0.0837,
+        "result": "RED",
+        "hit": false,
+        "final_score": "3-0",
+        "note": "Inverness 3-0 Queen's Park: três golos, o menos de 2.5 falhou. Em sombra, sem stake.",
+        "return": 0,
+        "pnl": 0
+      }
+    ],
+    "sombra_accumulators": [
+      {
+        "label": "curto-vence",
+        "combined_odds": 2.62,
+        "score": 65,
+        "stake": 0,
+        "shadow": true,
+        "igual_ao_real": true,
+        "bookmaker": "1xBet",
+        "notes": "Igual ao curto: já são três vitórias, não há nada para trocar.",
+        "selections": [
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "fixtureId": 1603104,
+            "match": "Al-Nassr vs Al Shabab",
+            "league": "Pro League (Arábia Saudita), 15.ª jornada",
+            "leagueId": 307,
+            "pick": "Al-Nassr vence",
+            "odds": 1.37,
+            "kickoff": "2026-12-12T17:30:00Z",
+            "score": 65,
+            "factors": [
+              "Forma API, últimos 5 oficiais: 3-1 fora Al-Gharafa (Champions asiática), 1-0 Al-Qadisiyah, 1-0 fora Al-Hazm, 2-1 Al Sadd (Champions asiática), 1-3 fora Al-Ahli — 4/5 vitórias",
+              "Predictions API, Pro League 2026/27: Al-Nassr em casa 7V em 7, 17-5",
+              "H2H oficial (API), do lado do Al-Nassr: 4-2 fora (05/2026), 3-2 (01/2026), 2-2 (03/2025), 2-1 fora (10/2024), 3-2 fora (02/2024) — 4/5",
+              "Baixas: API sem lesionados; o Al Shabab vem de quatro vitórias seguidas",
+              "Preço: 1xBet 1.37, Bet365 1.40, Pinnacle 1.43"
+            ],
+            "odd_nossa": 1.37,
+            "justo_gravado_em": "2026-12-12T07:20:19.110Z",
+            "odd_justa_ref": 1.466,
+            "prob_justa": 0.6819,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": -0.0658,
+            "justo_at": "2026-12-12T00:00:57+00:00",
+            "clv_api": -0.1501,
+            "fecho_idade_min": 231,
+            "odd_fecho_ref": 1.612,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-12T13:39:15+00:00",
+            "fecho_aproximado": true,
+            "clv": -0.1501,
+            "result": "GREEN",
+            "final_score": "2-1"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "fixtureId": 1563334,
+            "match": "Wolves vs Millwall",
+            "league": "Championship (Inglaterra), 21.ª jornada",
+            "leagueId": 40,
+            "pick": "Wolves vence",
+            "odds": 1.46,
+            "kickoff": "2026-12-12T15:00:00Z",
+            "score": 65,
+            "factors": [
+              "Forma API, últimos 5 oficiais: 1-0 fora QPR, 4-1 Southampton, 0-0 fora Lincoln, 3-0 Derby, 2-1 Charlton — 4/5 vitórias",
+              "Predictions API, Championship 2026/27: Wolves em casa 7V-2E-1D, 22-9; Millwall fora 3V-1E-6D, 11-21",
+              "H2H oficial (API, Championship), do lado dos Wolves: 2-2 fora (12/2017), 1-0 (09/2017), 4-2 (05/2015), 3-3 fora (10/2014), 2-0 fora (03/2013) — 3/5",
+              "Baixas: API e SportsGambler concordam em Raúl Jiménez (joelho); a SportsGambler junta Konan; Millwall sem Osei-Tutu",
+              "Preço: 1xBet 1.46, Bet365 1.48, Pinnacle 1.49; SportsGambler dá Wolves -1 asiático"
+            ],
+            "odd_nossa": 1.46,
+            "justo_gravado_em": "2026-12-12T07:20:19.110Z",
+            "odd_justa_ref": 1.517,
+            "prob_justa": 0.6592,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": -0.0375,
+            "justo_at": "2026-12-12T03:07:26+00:00",
+            "clv_api": -0.0162,
+            "fecho_idade_min": 142,
+            "odd_fecho_ref": 1.484,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-12T12:38:15+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0162,
+            "result": "RED",
+            "final_score": "1-1"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "fixtureId": 1565331,
+            "match": "FCSB vs Sepsi OSK Sfantu Gheorghe",
+            "league": "Liga I (Roménia), 19.ª jornada",
+            "leagueId": 283,
+            "pick": "FCSB vence",
+            "odds": 1.31,
+            "kickoff": "2026-12-12T18:00:00Z",
+            "score": 65,
+            "factors": [
+              "Forma API, últimos 5 oficiais (sem o amigável com o Chindia): 2-0 fora Farul, 4-0 Csikszereda (Taça), 2-0 Csikszereda, 0-0 fora Arges, 0-1 Corvinul — 3/5 vitórias",
+              "Predictions API, Liga I 2026/27: FCSB em casa 5V-2E-2D, 17-11; Sepsi fora 2V-4E-3D, 5 golos marcados em 9",
+              "H2H oficial (API, Liga I), do lado do FCSB: 0-0 fora (08/2026), 3-0 (02/2025), 1-0 fora (09/2024), 2-2 fora (04/2024), 2-1 (03/2024) — 3/5",
+              "Baixas: API vazia e SportsGambler sem baixas",
+              "Aviso: a SportsGambler aposta no Sepsi +1.25 asiático; preço 1xBet 1.31 contra Pinnacle 1.37 (Bet365 1.30)"
+            ],
+            "odd_nossa": 1.31,
+            "justo_gravado_em": "2026-12-12T07:20:19.110Z",
+            "odd_justa_ref": 1.402,
+            "prob_justa": 0.7135,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "1:home",
+            "ev_justo": -0.0653,
+            "justo_at": "2026-12-12T03:12:15+00:00",
+            "clv_api": -0.0696,
+            "fecho_idade_min": 79,
+            "odd_fecho_ref": 1.408,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-12T16:41:16+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0696,
+            "result": "GREEN",
+            "final_score": "3-0"
+          }
+        ],
+        "result": "RED",
+        "return": 0,
+        "pnl": 0,
+        "pnl_se_apostado": -1,
+        "note": "Igual ao curto: os Wolves empataram 1-1 com o Millwall."
+      }
+    ],
+    "sombra_summary": {
+      "total": 1,
+      "green": 0,
+      "red": 1,
+      "push": 0,
+      "pending": 0,
+      "pnl_se_apostadas": -1,
+      "curto_vence": {
+        "total": 1,
+        "green": 0,
+        "red": 1,
+        "pending": 0,
+        "pnl_se_apostado": -1,
+        "iguais": 1
+      }
+    },
+    "summary": {
+      "total": 3,
+      "green": 2,
+      "red": 1,
+      "hit_rate": 66.6667,
+      "total_stake": 2.5,
+      "total_return": 2.56,
+      "pnl": 0.06,
+      "roi_pct": 2.4,
+      "accumulators_total": 2,
+      "accumulators_green": 0,
+      "accumulators_red": 2,
+      "accumulators_stake": 1,
+      "accumulators_return": 0,
+      "accumulators_pnl": -1,
+      "combined_stake": 3.5,
+      "combined_return": 2.56,
+      "combined_pnl": -0.94,
+      "combined_roi_pct": -26.8571
+    }
+  },
+  "btts": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "cards": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "over25": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "corners": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "live_alerts": {
+    "alerts": [
+      {
+        "fixtureId": 1563332,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 2.5 golos no jogo",
+        "match": "Stoke City vs West Brom",
+        "league": "Championship",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 2.3,
+        "oddMinima": 2.15,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            2,
+            6
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "golos-mais-de-2026-11-09",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "O West Brom está a perder 1-0 mas já fez 7 remates e 6 cantos. O jogo vai em 1.70 de xG somado, e no Championship, com 1-0 e este volume ao intervalo, perto de metade dos jogos dá mais 2 golos na 2ª parte.",
+        "confianca": 47,
+        "probImplicita": 0.435,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T13:18:57+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Over/Under Line",
+              "linha": "2.5",
+              "lado": "over",
+              "odd": 2.3
+            },
+            {
+              "mercado": "Match Goals",
+              "linha": "2.5",
+              "lado": "over",
+              "odd": 2.3
+            },
+            {
+              "mercado": "Corners European Handicap",
+              "linha": "5",
+              "lado": "home",
+              "odd": 2.3
+            }
+          ]
+        },
+        "sentAt": 1797081673710,
+        "probModeloA": 0.4226,
+        "pushA": 0,
+        "valorA": -0.028,
+        "aprovaA": false,
+        "probModeloB": 0.3725,
+        "pushB": 0,
+        "valorB": -0.1432,
+        "aprovaB": false,
+        "golos2pA": 1.4421,
+        "golos2pB": 1.2982,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 1,
+        "finalAway": 0,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797086774901,
+        "pnlSombra": -0.5
+      },
+      {
+        "fixtureId": 1603106,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 6.5 cantos no jogo",
+        "match": "NEOM vs Al Taawon",
+        "league": "Pro League",
+        "elapsed": 45,
+        "score": "0-0",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.8,
+        "oddMinima": 1.7,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            0,
+            2
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "Vão 2 cantos ao intervalo, todos do Al Taawon, e chegam 5 na 2ª parte para ganhar. Na liga saudita, com 0-0 e quase nada à baliza, saíram 5 ou mais cantos na 2ª parte em cerca de 6 de cada 10 jogos. A 1.80, a odd paga isso, e o NEOM, com 68% de bola e ainda sem cantos, tem de começar a carregar.",
+        "confianca": 59,
+        "probImplicita": 0.556,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T13:26:20+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Corners",
+              "linha": "6",
+              "lado": "over",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "6.5",
+              "lado": "over",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Over/Under Line",
+              "linha": "1.25",
+              "lado": "over",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Asian Corners",
+              "linha": "6.5",
+              "lado": "over",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Which team will score the 1st goal?",
+              "linha": "-",
+              "lado": "1",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Goals Odd/Even",
+              "linha": "-",
+              "lado": "even",
+              "odd": 1.8
+            }
+          ]
+        },
+        "sentAt": 1797082076516,
+        "probModeloA": 0.575,
+        "pushA": 0,
+        "valorA": 0.0349,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.578,
+        "golos2pB": 1.4764,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 0,
+        "finalAway": 0,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797086774902,
+        "pnlSombra": 0.4
+      },
+      {
+        "fixtureId": 1570488,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 3.5 golos no jogo",
+        "match": "Levante vs Alaves",
+        "league": "La Liga",
+        "elapsed": 45,
+        "score": "2-0",
+        "homeGoalsAtAlert": 2,
+        "awayGoalsAtAlert": 0,
+        "odds": 2.2,
+        "oddMinima": 2.05,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            2,
+            0
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "golos-mais-de-2026-11-09",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "O Levante ganha 2-0 com 1.59 de xG contra 0.15 do Alavés, e o Alavés agora tem de abrir o jogo. Na La Liga, nos jogos com dois golos de diferença ao intervalo, a 2ª parte deu 2 ou mais golos em mais de metade das vezes, e a casa paga isto como se fosse menos provável.",
+        "confianca": 49,
+        "probImplicita": 0.455,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T13:48:59+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Result / Both Teams To Score",
+              "linha": "-",
+              "lado": "home/yes",
+              "odd": 2.2
+            },
+            {
+              "mercado": "Over/Under Line",
+              "linha": "3.5",
+              "lado": "over",
+              "odd": 2.2
+            },
+            {
+              "mercado": "Match Goals",
+              "linha": "3.5",
+              "lado": "over",
+              "odd": 2.2
+            },
+            {
+              "mercado": "Which team will score the 4th corner? (2 Way)",
+              "linha": "-",
+              "lado": "1",
+              "odd": 2.2
+            },
+            {
+              "mercado": "Player Shots on Targets",
+              "linha": "-",
+              "lado": "petar ratkov/over 2.5",
+              "odd": 2.2
+            },
+            {
+              "mercado": "Next 10 Minutes Total",
+              "linha": "50",
+              "lado": "corners 3-way/under  0.5",
+              "odd": 2.2
+            }
+          ]
+        },
+        "sentAt": 1797083456332,
+        "probModeloA": 0.4323,
+        "pushA": 0,
+        "valorA": -0.0489,
+        "aprovaA": false,
+        "probModeloB": 0.4842,
+        "pushB": 0,
+        "valorB": 0.0652,
+        "aprovaB": true,
+        "golos2pA": 1.4706,
+        "golos2pB": 1.6284,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 3,
+        "finalAway": 3,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797089485857,
+        "pnlSombra": 0.6000000000000001
+      },
+      {
+        "fixtureId": 1575251,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 2.5 golos no jogo",
+        "match": "VfB Stuttgart vs Union Berlin",
+        "league": "Bundesliga",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.8,
+        "oddMinima": 1.8,
+        "precoAoVivo": false,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            2,
+            2
+          ],
+          "amarelos": [
+            0,
+            1
+          ],
+          "vermelhos": [
+            0,
+            1
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "golos-mais-de-2026-11-09",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "O Union está com dez desde os 36' e não fez nenhum remate à baliza, contra 3 do Stuttgart. Vai ter de abrir para tentar o empate. Faltam dois golos na 2ª parte, e na Bundesliga isso aconteceu em 55% a 64% dos jogos com este resultado ao intervalo. Só se entra a 1.80 ou mais.",
+        "confianca": 56,
+        "probImplicita": 0.556,
+        "oddAoVivoMercado": null,
+        "sentAt": 1797088845916,
+        "probModeloA": 0.5145,
+        "pushA": 0,
+        "valorA": -0.0739,
+        "aprovaA": false,
+        "probModeloB": 0.596,
+        "pushB": 0,
+        "valorB": 0.0728,
+        "aprovaB": true,
+        "golos2pA": 1.7251,
+        "golos2pB": 2.0074,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 1,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797094020394,
+        "pnlSombra": 0.4
+      },
+      {
+        "fixtureId": 1575256,
+        "strategy": "⏸️ INTERVALO",
+        "market": "SV Elversberg: Mais de 2.5 golos no jogo",
+        "match": "SC Paderborn 07 vs SV Elversberg",
+        "league": "Bundesliga",
+        "elapsed": 45,
+        "score": "0-2",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 2,
+        "odds": 1.666,
+        "oddMinima": 1.55,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            0,
+            6
+          ],
+          "amarelos": [
+            0,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Elversberg ganha 0-2 e manda no jogo: tem 5 remates à baliza contra 0 do Paderborn e 21 toques na área contra 2. Basta-lhe mais um golo em 45 minutos, e a casa paga isso a 1.67.",
+        "confianca": 65,
+        "probImplicita": 0.6,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T15:24:16+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Player Shots",
+              "linha": "-",
+              "lado": "tom baack/over 0.5",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Player Shots",
+              "linha": "-",
+              "lado": "clemens lippmann/over 0.5",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Away Team Goals",
+              "linha": "2.5",
+              "lado": "over",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Away 3rd Goal in Interval",
+              "linha": "80",
+              "lado": "no",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Total Cards",
+              "linha": "3.5",
+              "lado": "under",
+              "odd": 1.666
+            },
+            {
+              "mercado": "How many goals will Away Team score?",
+              "linha": "-",
+              "lado": "3 or more",
+              "odd": 1.666
+            }
+          ]
+        },
+        "sentAt": 1797089186120,
+        "probModeloA": null,
+        "pushA": null,
+        "valorA": null,
+        "aprovaA": null,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.9084,
+        "golos2pB": 1.9244,
+        "ligaForaDoTreinoA": false,
+        "semModelo": "mercado",
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "GREEN",
+        "finalHome": 1,
+        "finalAway": 4,
+        "pnl": 0.33299999999999996,
+        "return": 0.833,
+        "resolvedAt": 1797094020394
+      },
+      {
+        "fixtureId": 1593383,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Kalamata marca na 2ª parte",
+        "match": "Kalamata vs Panetolikos",
+        "league": "Super League 1",
+        "elapsed": 45,
+        "score": "2-0",
+        "homeGoalsAtAlert": 2,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.727,
+        "oddMinima": 1.65,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            1,
+            1
+          ],
+          "amarelos": [
+            1,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Kalamata vai a ganhar 2-0 e manda no jogo: 4 remates à baliza contra 1 e 1.53 de xG contra 0.09. Nesta liga, a equipa que domina assim volta a marcar na 2ª parte em 7 de cada 10 jogos.",
+        "confianca": 62,
+        "probImplicita": 0.579,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T15:46:50+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Corners",
+              "linha": "7",
+              "lado": "under",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "6.5",
+              "lado": "under",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Home Team Goals",
+              "linha": "2.5",
+              "lado": "over",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Home Team Score a Goal (2nd Half)",
+              "linha": "-",
+              "lado": "yes",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Goals Odd/Even",
+              "linha": "-",
+              "lado": "even",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Next 10 Minutes Total",
+              "linha": "50",
+              "lado": "cards/under  0.5",
+              "odd": 1.727
+            }
+          ]
+        },
+        "sentAt": 1797090553642,
+        "probModeloA": 0.5654,
+        "pushA": 0,
+        "valorA": -0.0236,
+        "aprovaA": false,
+        "probModeloB": 0.563,
+        "pushB": 0,
+        "valorB": -0.0278,
+        "aprovaB": false,
+        "golos2pA": 1.3541,
+        "golos2pB": 1.4148,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 2,
+        "finalAway": 1,
+        "pnl": -0.5,
+        "return": 0,
+        "resolvedAt": 1797095730291
+      },
+      {
+        "fixtureId": 1563328,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 8 cantos no jogo (se ficar em 8, devolve)",
+        "match": "Portsmouth vs Birmingham",
+        "league": "Championship",
+        "elapsed": 45,
+        "score": "0-0",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.615,
+        "oddMinima": 1.55,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            2,
+            2
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "Já vão 4 cantos (2 para cada lado), por isso chegam 5 na 2ª parte. No Championship, com 0-0 e jogo equilibrado ao intervalo, isso acontece em cerca de dois terços dos jogos, e nenhuma das equipas se contenta com o empate.",
+        "confianca": 66,
+        "probImplicita": 0.619,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T15:47:26+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Corners",
+              "linha": "8",
+              "lado": "over",
+              "odd": 1.615
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "10",
+              "lado": "under",
+              "odd": 1.615
+            },
+            {
+              "mercado": "1st Goal in Interval",
+              "linha": "70",
+              "lado": "no",
+              "odd": 1.615
+            },
+            {
+              "mercado": "How many goals will Away Team score?",
+              "linha": "-",
+              "lado": "no goal",
+              "odd": 1.615
+            },
+            {
+              "mercado": "Double Chance",
+              "linha": "-",
+              "lado": "home or away",
+              "odd": 1.615
+            },
+            {
+              "mercado": "Away Team Score a Goal (2nd Half)",
+              "linha": "-",
+              "lado": "no",
+              "odd": 1.615
+            }
+          ]
+        },
+        "sentAt": 1797090555822,
+        "probModeloA": 0.6046,
+        "pushA": 0.1586,
+        "valorA": 0.1351,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.2716,
+        "golos2pB": 1.3043,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "RED",
+        "finalHome": 0,
+        "finalAway": 1,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797095730291,
+        "pnlSombra": -0.5
+      },
+      {
+        "fixtureId": 1563334,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 5 cantos no jogo (se ficar em 5, devolve)",
+        "match": "Wolves vs Millwall",
+        "league": "Championship (Inglaterra), 21.ª jornada",
+        "elapsed": 45,
+        "score": "0-0",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.533,
+        "oddMinima": 1.5,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            1,
+            0
+          ],
+          "amarelos": [
+            0,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "boletim",
+        "justificacao": "Só houve 1 canto ao intervalo, por isso basta haver 5 na 2ª parte, e no Championship com 0-0 ao intervalo isso acontece em 68% dos jogos. O Wolves joga em casa, teve 60% de bola e vai ter de carregar para ganhar.",
+        "confianca": 68,
+        "probImplicita": 0.652,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T15:47:25+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Next 10 Minutes Total",
+              "linha": "50",
+              "lado": "corners 3-way/over  0.5",
+              "odd": 1.533
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "5",
+              "lado": "over",
+              "odd": 1.533
+            }
+          ]
+        },
+        "sentAt": 1797090555828,
+        "probModeloA": 0.6118,
+        "pushA": 0.1569,
+        "valorA": 0.0949,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.2782,
+        "golos2pB": 1.6714,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "GREEN",
+        "finalHome": 1,
+        "finalAway": 1,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797095730292,
+        "pnlSombra": 0.26649999999999996
+      },
+      {
+        "fixtureId": 1563323,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 9.5 cantos no jogo",
+        "match": "Blackburn vs Derby",
+        "league": "Championship",
+        "elapsed": 45,
+        "score": "0-0",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.875,
+        "oddMinima": 1.6,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            2,
+            3
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "Há 5 cantos ao intervalo (2-3), o jogo está 0-0 e nenhuma equipa se contenta com o empate. No Championship, com 0-0 ao intervalo, houve 5 ou mais cantos na 2ª parte em dois de cada três jogos, e são esses 5 que faltam para passar os 9.5.",
+        "confianca": 63,
+        "probImplicita": 0.533,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T15:50:22+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Corners",
+              "linha": "9.5",
+              "lado": "over",
+              "odd": 1.875
+            }
+          ]
+        },
+        "sentAt": 1797090743317,
+        "probModeloA": 0.6305,
+        "pushA": 0,
+        "valorA": 0.1821,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.3771,
+        "golos2pB": 1.4215,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": 0.5066,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 0,
+        "finalAway": 1,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797095730292,
+        "pnlSombra": -0.5
+      },
+      {
+        "fixtureId": 1563331,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 6.5 cantos no jogo",
+        "match": "Sheffield Utd vs Burnley",
+        "league": "Championship",
+        "elapsed": 45,
+        "score": "3-0",
+        "homeGoalsAtAlert": 3,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.85,
+        "oddMinima": 1.75,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            1,
+            1
+          ],
+          "amarelos": [
+            1,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "Só houve 2 cantos na 1ª parte (1 para cada lado). Com o Burnley a perder 3-0 e obrigado a carregar, faltam 5 cantos na 2ª parte. No Championship, com dois ou mais golos de diferença ao intervalo, isso aconteceu em cerca de 6 jogos em cada 10.",
+        "confianca": 56,
+        "probImplicita": 0.541,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T15:49:51+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Corners",
+              "linha": "6.5",
+              "lado": "over",
+              "odd": 1.85
+            }
+          ]
+        },
+        "sentAt": 1797090743336,
+        "probModeloA": 0.5595,
+        "pushA": 0,
+        "valorA": 0.0352,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.4151,
+        "golos2pB": 1.6791,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": 0.5132,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 3,
+        "finalAway": 0,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797095730292,
+        "pnlSombra": 0.42500000000000004
+      },
+      {
+        "fixtureId": 1570492,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Menos de 13.5 cantos no jogo",
+        "match": "Villarreal vs Rayo Vallecano",
+        "league": "La Liga",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.833,
+        "oddMinima": 1.75,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            5,
+            3
+          ],
+          "amarelos": [
+            0,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "Já vão 8 cantos (5-3) e para passar dos 13.5 são precisos mais 6 na 2ª parte. Na La Liga, em jogos com um golo de diferença ao intervalo, a 2ª parte deu em média 5 cantos, e mesmo com 7 ou mais cantos na 1ª parte manteve-se nos 5.",
+        "confianca": 58,
+        "probImplicita": 0.546,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T16:01:39+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Player Shots",
+              "linha": "-",
+              "lado": "sergio camello/over 2.5",
+              "odd": 1.833
+            },
+            {
+              "mercado": "Player Shots",
+              "linha": "-",
+              "lado": "andrei ratiu/over 3.5",
+              "odd": 1.833
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "13",
+              "lado": "over",
+              "odd": 1.833
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "14",
+              "lado": "under",
+              "odd": 1.833
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "13.5",
+              "lado": "over",
+              "odd": 1.833
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "13.5",
+              "lado": "under",
+              "odd": 1.833
+            }
+          ]
+        },
+        "sentAt": 1797091448717,
+        "probModeloA": 0.5615,
+        "pushA": 0,
+        "valorA": 0.0292,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.7901,
+        "golos2pB": 1.8775,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 2,
+        "finalAway": 0,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797095730292,
+        "pnlSombra": -0.5
+      },
+      {
+        "fixtureId": 1575566,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Estoril vence o jogo",
+        "match": "Estoril vs Santa Clara",
+        "league": "Primeira Liga",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.5,
+        "oddMinima": 1.5,
+        "precoAoVivo": false,
+        "tipo": "resultado",
+        "aoIntervalo": {
+          "cantos": [
+            5,
+            1
+          ],
+          "amarelos": [
+            1,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Estoril ganha 1-0 e o Santa Clara ainda não fez um remate à baliza: 7 remates contra 1 e 21 toques na área contra nenhum. O Santa Clara tem 54% de bola mas não chega lá à frente.",
+        "confianca": 67,
+        "probImplicita": 0.667,
+        "oddAoVivoMercado": null,
+        "sentAt": 1797092504047,
+        "probModeloA": 0.7436,
+        "pushA": 0,
+        "valorA": 0.1154,
+        "aprovaA": true,
+        "probModeloB": 0.6567,
+        "pushB": 0,
+        "valorB": -0.015,
+        "aprovaB": false,
+        "golos2pA": 1.3997,
+        "golos2pB": 1.448,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 0,
+        "pnl": 0.25,
+        "return": 0.75,
+        "resolvedAt": 1797097598630
+      },
+      {
+        "fixtureId": 1552258,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Utrecht vence a 2ª parte",
+        "match": "Utrecht vs Fortuna Sittard",
+        "league": "Eredivisie",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.909,
+        "oddMinima": 1.9,
+        "precoAoVivo": true,
+        "tipo": "resultado",
+        "aoIntervalo": {
+          "cantos": [
+            5,
+            0
+          ],
+          "amarelos": [
+            0,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Utrecht fez 8 remates contra 0 do Sittard, 5 deles à baliza, e ainda viu dois golos anulados pelo VAR. O Sittard não fez um único remate em 45 minutos, por isso o Utrecht tem tudo para ganhar também a 2ª parte.",
+        "confianca": 53,
+        "probImplicita": 0.524,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T16:21:22+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Goals",
+              "linha": "2.5",
+              "lado": "under",
+              "odd": 1.909
+            },
+            {
+              "mercado": "To Win 2nd Half",
+              "linha": "-",
+              "lado": "home",
+              "odd": 1.909
+            },
+            {
+              "mercado": "Goals Odd/Even",
+              "linha": "-",
+              "lado": "even",
+              "odd": 1.909
+            }
+          ]
+        },
+        "sentAt": 1797092679711,
+        "probModeloA": 0.5056,
+        "pushA": 0,
+        "valorA": -0.0348,
+        "aprovaA": false,
+        "probModeloB": 0.4417,
+        "pushB": 0,
+        "valorB": -0.1567,
+        "aprovaB": false,
+        "golos2pA": 1.6862,
+        "golos2pB": 1.699,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 1,
+        "finalAway": 0,
+        "pnl": -0.5,
+        "return": 0,
+        "resolvedAt": 1797097598630
+      },
+      {
+        "fixtureId": 1584496,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 5.5 cantos no jogo",
+        "match": "Eyüpspor vs Galatasaray",
+        "league": "Süper Lig",
+        "elapsed": 45,
+        "score": "0-3",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 3,
+        "odds": 1.975,
+        "oddMinima": 1.85,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            0,
+            1
+          ],
+          "amarelos": [
+            0,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "Até ao intervalo só houve 1 canto, mas na Turquia, em jogos com 2 ou mais golos de diferença e uma 1ª parte com poucos cantos, a 2ª parte teve 5 ou mais em 65% das vezes. O Eyüpspor perde 0-3 em casa e vai ter de subir, e o Galatasaray já fez 15 remates, 5 deles bloqueados.",
+        "confianca": 55,
+        "probImplicita": 0.506,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T16:48:01+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Over/Under Line",
+              "linha": "5",
+              "lado": "over",
+              "odd": 1.975
+            },
+            {
+              "mercado": "Asian Corners",
+              "linha": "5.5",
+              "lado": "over",
+              "odd": 1.975
+            }
+          ]
+        },
+        "sentAt": 1797094189651,
+        "probModeloA": 0.5502,
+        "pushA": 0,
+        "valorA": 0.0867,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.7806,
+        "golos2pB": 2.1678,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 0,
+        "finalAway": 4,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797099387709,
+        "pnlSombra": -0.5
+      },
+      {
+        "fixtureId": 1570067,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Oviedo marca na 2ª parte",
+        "match": "Oviedo vs Real Sociedad II",
+        "league": "Segunda División",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.666,
+        "oddMinima": 1.6,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            5,
+            2
+          ],
+          "amarelos": [
+            2,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "shortlist",
+        "justificacao": "O Oviedo manda no jogo em casa contra a equipa B da Real Sociedad: 10 remates contra 2, 5 à baliza contra 1 e 62% de bola. A Real Sociedad B vai ter de abrir para empatar e isso deixa espaço ao Oviedo para marcar outra vez.",
+        "confianca": 63,
+        "probImplicita": 0.6,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T18:16:55+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Home Team Score a Goal (2nd Half)",
+              "linha": "-",
+              "lado": "yes",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Home Team Goals",
+              "linha": "1.5",
+              "lado": "over",
+              "odd": 1.666
+            }
+          ]
+        },
+        "sentAt": 1797099553078,
+        "probModeloA": 0.6496,
+        "pushA": 0,
+        "valorA": 0.0822,
+        "aprovaA": true,
+        "probModeloB": 0.561,
+        "pushB": 0,
+        "valorB": -0.0654,
+        "aprovaB": false,
+        "golos2pA": 1.5874,
+        "golos2pB": 1.5313,
+        "ligaForaDoTreinoA": true,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 1,
+        "pnl": 0.33299999999999996,
+        "return": 0.833,
+        "resolvedAt": 1797104730954
+      },
+      {
+        "fixtureId": 1570489,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 3.5 cartões no jogo",
+        "match": "Malaga vs Barcelona",
+        "league": "La Liga",
+        "elapsed": 45,
+        "score": "0-3",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 3,
+        "odds": 1.833,
+        "oddMinima": 1.65,
+        "precoAoVivo": true,
+        "tipo": "cartoes",
+        "aoIntervalo": {
+          "cantos": [
+            1,
+            2
+          ],
+          "amarelos": [
+            2,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Málaga já leva 2 amarelos e 8 faltas, perde 0-3 em casa e passa o jogo atrás da bola, com 20% de posse. Bastam mais 2 cartões na 2ª parte, e nos jogos assim da La Liga saem em média 2 a 3.",
+        "confianca": 62,
+        "probImplicita": 0.546,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T18:23:28+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Corners European Handicap",
+              "linha": "2",
+              "lado": "home",
+              "odd": 1.833
+            },
+            {
+              "mercado": "Total Cards",
+              "linha": "3.5",
+              "lado": "over",
+              "odd": 1.833
+            },
+            {
+              "mercado": "Total Cards",
+              "linha": "3.5",
+              "lado": "under",
+              "odd": 1.833
+            },
+            {
+              "mercado": "Goals Odd/Even",
+              "linha": "-",
+              "lado": "odd",
+              "odd": 1.833
+            },
+            {
+              "mercado": "Goals Odd/Even",
+              "linha": "-",
+              "lado": "even",
+              "odd": 1.833
+            }
+          ]
+        },
+        "sentAt": 1797099909895,
+        "probModeloA": 0.7128,
+        "pushA": 0,
+        "valorA": 0.3066,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.7861,
+        "golos2pB": 2.3404,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "mediana 6 casas"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 0,
+        "finalAway": 6,
+        "pnl": 0.4165,
+        "return": 0.9165,
+        "resolvedAt": 1797104730954
+      },
+      {
+        "fixtureId": 1575569,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 8.5 cantos no jogo",
+        "match": "Maritimo vs Rio Ave",
+        "league": "Primeira Liga",
+        "elapsed": 45,
+        "score": "0-1",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 1,
+        "odds": 1.666,
+        "oddMinima": 1.6,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            4,
+            0
+          ],
+          "amarelos": [
+            2,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "O Marítimo perde em casa e já forçou 4 cantos contra 0 do Rio Ave. Vai ter de carregar na 2ª parte e bastam mais 5 cantos, que na Primeira Liga saem em 63% dos jogos com este resultado ao intervalo.",
+        "confianca": 64,
+        "probImplicita": 0.6,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T18:49:35+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Goals",
+              "linha": "2.5",
+              "lado": "under",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "8",
+              "lado": "over",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Method of 2nd Goal",
+              "linha": "-",
+              "lado": "shot",
+              "odd": 1.666
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "8.5",
+              "lado": "over",
+              "odd": 1.666
+            }
+          ]
+        },
+        "sentAt": 1797101483440,
+        "probModeloA": 0.5587,
+        "pushA": 0,
+        "valorA": -0.0693,
+        "aprovaA": false,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.3987,
+        "golos2pB": 1.3276,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "GREEN",
+        "finalHome": 1,
+        "finalAway": 2,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797105624101,
+        "pnlSombra": 0.33299999999999996
+      },
+      {
+        "fixtureId": 1552846,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 8 cantos no jogo (aposta devolvida se forem exatamente 8)",
+        "match": "Angers vs Strasbourg",
+        "league": "Ligue 1",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.615,
+        "oddMinima": 1.45,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            2,
+            2
+          ],
+          "amarelos": [
+            4,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "Vão 4 cantos (2-2) e o Strasbourg, que é o favorito, perde 1-0 com 65% de bola e 3 remates bloqueados. Vai carregar na 2ª parte e o Angers vai fechar-se. Com 5 cantos na 2ª parte ganha-se, com 4 é devolvida.",
+        "confianca": 57,
+        "probImplicita": 0.619,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T20:38:59+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Corners",
+              "linha": "8",
+              "lado": "over",
+              "odd": 1.615
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "10",
+              "lado": "under",
+              "odd": 1.615
+            },
+            {
+              "mercado": "Player Shots",
+              "linha": "-",
+              "lado": "conrad harder/over 3.5",
+              "odd": 1.615
+            },
+            {
+              "mercado": "Method of 2nd Goal",
+              "linha": "-",
+              "lado": "shot",
+              "odd": 1.615
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "8.5",
+              "lado": "over",
+              "odd": 1.615
+            }
+          ]
+        },
+        "sentAt": 1797108039387,
+        "probModeloA": 0.5667,
+        "pushA": 0.1667,
+        "valorA": 0.0819,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.5809,
+        "golos2pB": 1.5718,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "GREEN",
+        "finalHome": 1,
+        "finalAway": 0,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797112904264,
+        "pnlSombra": 0.3075
+      },
+      {
+        "fixtureId": 1552260,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Excelsior marca na 2ª parte",
+        "match": "PEC Zwolle vs Excelsior",
+        "league": "Eredivisie",
+        "elapsed": 45,
+        "score": "0-2",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 2,
+        "odds": 1.727,
+        "oddMinima": 1.6,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            0,
+            5
+          ],
+          "amarelos": [
+            0,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Excelsior fez 7 remates à baliza contra 2 e 1.46 de xG contra 0.19, e o FotMob confirma (1.45 contra 0.17). O Zwolle já fez duas substituições aos 27 minutos e vai ter de abrir o jogo, por isso deve deixar espaço atrás.",
+        "confianca": 63,
+        "probImplicita": 0.579,
+        "oddAoVivoMercado": {
+          "at": "2026-12-12T20:50:26+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Away Team Goals",
+              "linha": "2.5",
+              "lado": "over",
+              "odd": 1.727
+            },
+            {
+              "mercado": "How many goals will Away Team score?",
+              "linha": "-",
+              "lado": "3 or more",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Last Team to Score (3 way)",
+              "linha": "-",
+              "lado": "2",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Away Team Score a Goal (2nd Half)",
+              "linha": "-",
+              "lado": "yes",
+              "odd": 1.727
+            }
+          ]
+        },
+        "sentAt": 1797108755648,
+        "probModeloA": 0.6179,
+        "pushA": 0,
+        "valorA": 0.0671,
+        "aprovaA": true,
+        "probModeloB": 0.5161,
+        "pushB": 0,
+        "valorB": -0.1086,
+        "aprovaB": false,
+        "golos2pA": 1.784,
+        "golos2pB": 1.6151,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 0,
+        "finalAway": 2,
+        "pnl": -0.5,
+        "return": 0,
+        "resolvedAt": 1797112904264
+      },
+      {
+        "fixtureId": 1570489,
+        "jogo": "Malaga vs Barcelona",
+        "liga": "La Liga",
+        "pais": "Spain",
+        "ko": "2026-12-12T17:30:00+00:00",
+        "casa": "Malaga",
+        "visitante": "Barcelona",
+        "pVisitanteMarca": 0.9856,
+        "pCasaMarca": 0.7041,
+        "pRegra": 0.6939,
+        "lambdaFora": 4.2381,
+        "lambdaCasa": 1.2176,
+        "foraMarcou": 7,
+        "foraJogos": 7,
+        "casaSofreu": 6,
+        "casaJogos": 7,
+        "taxaLiga": {
+          "casa": 1.59,
+          "fora": 1.388,
+          "n": 153
+        },
+        "odd1xbet": 1.72,
+        "pJustaFormula": null,
+        "pConsenso": 0.5473,
+        "nCasas": 6,
+        "evFormula": null,
+        "evConsenso": -0.0586,
+        "oddJusta": 1.83,
+        "fonteJusta": "casas",
+        "oddMinima": 1.89,
+        "stake": 0,
+        "semValor": true,
+        "oddsUpdate": "2026-12-12T06:01:13+00:00",
+        "tipo": "manha",
+        "mercado": "ambas sim",
+        "stakeSombra": 0.5,
+        "shadow": true,
+        "sombraMotivo": "ambas-sem-valor",
+        "noticia": {
+          "baixa_grave": false,
+          "quem": [
+            "Lamine Yamal",
+            "Bardghji"
+          ],
+          "resumo": "Uma previa de 10/12 dá Yamal e Bardghji fora da viagem a Málaga, mas não confirma Lewandowski nem Raphinha como baixas e não é claro que a notícia seja de hoje ou de ontem à noite. Raphinha aparece como provável titular. Na dúvida, sem baixa grave.",
+          "link": "https://www.comuniate.com/noticias/39585/malaga-barcelona-previa-alineaciones-probables-y-consejos-fantasy-jornada-16-de-laliga",
+          "onze_publicado": false,
+          "pesquisas": 3
+        },
+        "saltos": [],
+        "segundaCandidata": {
+          "fixtureId": 1603100,
+          "jogo": "Al-Ettifaq vs Al-Hazm",
+          "ko": "2026-12-12T14:25:00+00:00",
+          "pVisitanteMarca": 0.9145,
+          "pCasaMarca": 0.7955
+        },
+        "porque": "regra do dono: Barcelona marca fora 99%, Malaga marca em casa 70%; sem valor (EV n/d na fórmula, -5.9% no consenso de 6 casas)",
+        "origem": "ambas",
+        "strategy": "🟢🟢 AMBAS",
+        "match": "Malaga vs Barcelona",
+        "league": "La Liga",
+        "market": "Ambas marcam: Sim",
+        "odds": 1.72,
+        "frase": "O Barcelona marcou em 7 dos últimos 7 jogos fora, e o Malaga sofreu em 6 dos últimos 7 em casa.",
+        "sentAt": 1797060234779,
+        "textoGrupo": "🟢🟢 <b>Ambas marcam — Malaga vs Barcelona</b> (17:30)\n\n📊 Barcelona marca fora 99% · Malaga marca em casa 70%\n💰 1xBet <b>@1.72</b> · justo @1.83 · sem valor hoje (stake 0)\n\nO Barcelona marcou em 7 dos últimos 7 jogos fora, e o Malaga sofreu em 6 dos últimos 7 em casa.",
+        "vaiNoBomDia": true,
+        "pertoEm": "2026-12-12T16:03:59.947Z",
+        "oddPertoDoJogo": 1.57,
+        "evPertoDoJogo": {
+          "formula": null,
+          "consenso": -0.0917
+        },
+        "stakePertoDoJogo": 0,
+        "noticiaPertoDoJogo": {
+          "baixa_grave": false,
+          "quem": [],
+          "resumo": "Não encontrei nenhuma notícia de hoje ou de ontem à noite sobre uma baixa grave no ataque do Barcelona. As pesquisas só devolveram páginas genéricas ou de épocas anteriores, e o onze oficial ainda não estava publicado.",
+          "link": null,
+          "onze_publicado": false,
+          "pesquisas": 2
+        },
+        "result": "RED",
+        "finalHome": 0,
+        "finalAway": 6,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797115973109,
+        "pnlSombra": -0.5,
+        "odd_fecho_ref": 1.761,
+        "prob_fecho": 0.5677,
+        "fonte_fecho": "mediana 7 casas",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-12T16:48:20+00:00",
+        "fecho_idade_min": 42,
+        "clv": -0.0235
+      }
+    ],
+    "summary": {
+      "total": 7,
+      "green": 4,
+      "red": 3,
+      "pending": 0,
+      "hit_rate": 57.1429,
+      "stake_total": 3.5,
+      "stake_mensuravel": 3.5,
+      "return_mensuravel": 3.3325,
+      "pnl_mensuravel": -0.1675,
+      "roi_pct_mensuravel": -4.7857,
+      "by_strategy": {
+        "⏸️ INTERVALO": {
+          "total": 7,
+          "green": 4,
+          "red": 3,
+          "pnl": -0.1675
+        }
+      }
+    },
+    "shadow_summary": {
+      "total": 13,
+      "green": 7,
+      "red": 6,
+      "push": 0,
+      "pending": 0,
+      "pnl_se_apostadas": -0.268
+    }
+  },
+  "balance": 30.86,
+  "notes": "Heerenveen e Leganés GREEN, Brest RED; o curto caiu nos Wolves (1-1) e a múltipla da jornada A de ontem fechou RED. Alertas do intervalo apostados: 4 GREEN e 3 RED."
+}

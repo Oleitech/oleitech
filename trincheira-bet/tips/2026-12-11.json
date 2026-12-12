@@ -709,7 +709,18 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:away",
           "ev_justo": 0.0055,
-          "justo_at": "2026-12-11T04:28:17+00:00"
+          "justo_at": "2026-12-11T04:28:17+00:00",
+          "result": "RED",
+          "final_score": "4-1",
+          "jogado_em": "2026-12-12T14:30:00+00:00",
+          "clv_api": 0.0473,
+          "fecho_idade_min": 97,
+          "odd_fecho_ref": 1.862,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-12T12:53:21+00:00",
+          "fecho_aproximado": false,
+          "clv": 0.0473
         },
         {
           "sport": "football",
@@ -730,7 +741,18 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": 0.012,
-          "justo_at": "2026-12-11T03:15:18+00:00"
+          "justo_at": "2026-12-11T03:15:18+00:00",
+          "result": "GREEN",
+          "final_score": "2-0",
+          "jogado_em": "2026-12-12T15:15:00+00:00",
+          "clv_api": -0.0167,
+          "fecho_idade_min": 147,
+          "odd_fecho_ref": 1.739,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-12T12:48:18+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0167
         },
         {
           "sport": "football",
@@ -751,9 +773,25 @@
           "fonte_justa": "Pinnacle",
           "mercado_ref": "1:home",
           "ev_justo": 0.0206,
-          "justo_at": "2026-12-11T04:07:17+00:00"
+          "justo_at": "2026-12-11T04:07:17+00:00",
+          "result": "RED",
+          "final_score": "0-1",
+          "jogado_em": "2026-12-12T19:45:00+00:00",
+          "clv_api": -0.0048,
+          "fecho_idade_min": 105,
+          "odd_fecho_ref": 1.859,
+          "fonte_fecho": "Pinnacle",
+          "fecho_fonte": "api",
+          "fecho_at": "2026-12-12T18:00:24+00:00",
+          "fecho_aproximado": false,
+          "clv": -0.0048
         }
-      ]
+      ],
+      "result": "RED",
+      "return": 0,
+      "pnl": -0.5,
+      "dia_pnl": "2026-12-12",
+      "liquidada_em": "2026-12-12T22:52:56.350Z"
     }
   ]
 }
