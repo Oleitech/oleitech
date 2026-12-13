@@ -1,0 +1,163 @@
+{
+  "gerado": "2026-12-13T18:16:48.394Z",
+  "aposta": false,
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "jogos": [
+    {
+      "fixture": 1575255,
+      "data": "2026-12-13T18:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "Werder Bremen - Bayer Leverkusen",
+      "amostra": {
+        "casa": 9,
+        "fora": 9,
+        "descartados": 1
+      },
+      "amostra_fraca": false,
+      "mercados": {
+        "remates": {
+          "previsao_bruta": 32.2,
+          "previsao": 30.9,
+          "media_da_liga": 26.5,
+          "linha_mediana_da_casa": 32.5,
+          "discordancia": -1.6,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 31.5,
+            "lado": "Over",
+            "odd": 1.91,
+            "minha_prob": 0.423,
+            "prob_da_casa": 0.485,
+            "edge": -19.2,
+            "margem": 7.9
+          },
+          "real": null,
+          "quem_acertou": null
+        },
+        "baliza": {
+          "previsao_bruta": 11.3,
+          "previsao": 10.6,
+          "media_da_liga": 9.5,
+          "linha_mediana_da_casa": 10.5,
+          "discordancia": 0.1,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 10.5,
+            "lado": "Over",
+            "odd": 1.73,
+            "minha_prob": 0.453,
+            "prob_da_casa": 0.536,
+            "edge": -21.7,
+            "margem": 7.8
+          },
+          "real": null,
+          "quem_acertou": null
+        }
+      }
+    },
+    {
+      "fixture": 1557510,
+      "data": "2026-12-13T19:00:00+00:00",
+      "liga": "Premier",
+      "jogo": "Crystal Palace - Manchester United",
+      "amostra": {
+        "casa": 10,
+        "fora": 10,
+        "descartados": 0
+      },
+      "amostra_fraca": false,
+      "mercados": {
+        "remates": {
+          "previsao_bruta": 29.2,
+          "previsao": 28.2,
+          "media_da_liga": 25,
+          "linha_mediana_da_casa": 29.5,
+          "discordancia": -1.3,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 28.5,
+            "lado": "Over",
+            "odd": 1.83,
+            "minha_prob": 0.446,
+            "prob_da_casa": 0.5,
+            "edge": -18.4,
+            "margem": 9.3
+          },
+          "real": null,
+          "quem_acertou": null
+        },
+        "baliza": {
+          "previsao_bruta": 10.9,
+          "previsao": 10,
+          "media_da_liga": 8.4,
+          "linha_mediana_da_casa": 9.5,
+          "discordancia": 0.5,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 9.5,
+            "lado": "Over",
+            "odd": 1.73,
+            "minha_prob": 0.503,
+            "prob_da_casa": 0.536,
+            "edge": -13,
+            "margem": 7.8
+          },
+          "real": null,
+          "quem_acertou": null
+        }
+      }
+    },
+    {
+      "fixture": 1570490,
+      "data": "2026-12-13T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Real Madrid - Osasuna",
+      "amostra": {
+        "casa": 9,
+        "fora": 9,
+        "descartados": 2
+      },
+      "amostra_fraca": false,
+      "mercados": {
+        "remates": {
+          "previsao_bruta": 28.1,
+          "previsao": 27.3,
+          "media_da_liga": 25,
+          "linha_mediana_da_casa": 29.5,
+          "discordancia": -2.2,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 28.5,
+            "lado": "Over",
+            "odd": 1.8,
+            "minha_prob": 0.388,
+            "prob_da_casa": 0.515,
+            "edge": -30.2,
+            "margem": 7.9
+          },
+          "real": null,
+          "quem_acertou": null
+        },
+        "baliza": {
+          "previsao_bruta": 9.2,
+          "previsao": 9,
+          "media_da_liga": 8.7,
+          "linha_mediana_da_casa": 11.5,
+          "discordancia": -2.5,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 10.5,
+            "lado": "Over",
+            "odd": 1.73,
+            "minha_prob": 0.26,
+            "prob_da_casa": 0.536,
+            "edge": -55.1,
+            "margem": 7.8
+          },
+          "real": null,
+          "quem_acertou": null
+        }
+      }
+    }
+  ]
+}

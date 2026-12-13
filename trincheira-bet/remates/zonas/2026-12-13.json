@@ -1,0 +1,134 @@
+{
+  "gerado": "2026-12-13T18:16:48.474Z",
+  "aposta": false,
+  "nota": "Sombra, excepto o campo aposta (Eredivisie e Bundesliga, desde 09/10/2026): esse vira tip baliza pelo tips/WORKFLOW.md.",
+  "jogos": [
+    {
+      "fixture": 1575255,
+      "data": "2026-12-13T18:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "Werder Bremen - Bayer Leverkusen",
+      "jogos_tabela": 12,
+      "amostra_fraca": false,
+      "atq": 1.004,
+      "def": -0.759,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      },
+      "aposta": null
+    },
+    {
+      "fixture": 1552252,
+      "data": "2026-12-13T19:00:00+00:00",
+      "liga": "Eredivisie",
+      "jogo": "Ajax - Cambuur",
+      "jogos_tabela": 15,
+      "amostra_fraca": false,
+      "atq": 0.983,
+      "def": -0.5,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      },
+      "aposta": null
+    },
+    {
+      "fixture": 1557510,
+      "data": "2026-12-13T19:00:00+00:00",
+      "liga": "Premier",
+      "jogo": "Crystal Palace - Manchester United",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": -0.204,
+      "def": -1.663,
+      "zona": null
+    },
+    {
+      "fixture": 1550234,
+      "data": "2026-12-13T19:45:00+00:00",
+      "liga": "Serie A",
+      "jogo": "Napoli - AC Milan",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": 0.411,
+      "def": 0.607,
+      "zona": "defesa",
+      "linhas": {
+        "cantos_6_5": {
+          "casa": "Marathonbet",
+          "odd": 1.13,
+          "preferida": true
+        },
+        "cantos_7_5": {
+          "casa": "Marathonbet",
+          "odd": 1.3,
+          "preferida": true
+        }
+      },
+      "historico": {
+        "cantos_6_5": 0.788,
+        "cantos_7_5": 0.691
+      }
+    },
+    {
+      "fixture": 1552854,
+      "data": "2026-12-13T19:45:00+00:00",
+      "liga": "Ligue 1",
+      "jogo": "Lyon - Marseille",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": 0.643,
+      "def": -0.056,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1570490,
+      "data": "2026-12-13T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Real Madrid - Osasuna",
+      "jogos_tabela": 15,
+      "amostra_fraca": false,
+      "atq": 0.448,
+      "def": 0.134,
+      "zona": null
+    },
+    {
+      "fixture": 1575567,
+      "data": "2026-12-13T20:30:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "FC Porto - Estrela",
+      "jogos_tabela": 13,
+      "amostra_fraca": false,
+      "atq": 1.138,
+      "def": -0.737,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    }
+  ]
+}
