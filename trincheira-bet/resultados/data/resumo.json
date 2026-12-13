@@ -157,26 +157,27 @@
   "2026-12-09.json",
   "2026-12-10.json",
   "2026-12-11.json",
-  "2026-12-12.json"
+  "2026-12-12.json",
+  "2026-12-13.json"
  ],
- "totalPL": -31.89,
+ "totalPL": -32.02,
  "global": {
-  "apostas": 1154,
-  "acertos": 615,
+  "apostas": 1156,
+  "acertos": 616,
   "hitRate": 53.29,
-  "apostado": 962,
-  "pl": -31.89,
-  "roi": -3.31
+  "apostado": 963.5,
+  "pl": -32.02,
+  "roi": -3.32
  },
  "meses": [
   {
    "mes": "2026-12",
-   "dias": 12,
-   "apostas": 60,
-   "acertos": 27,
-   "apostado": 33.5,
-   "pl": -4.35,
-   "roi": -12.97
+   "dias": 13,
+   "apostas": 62,
+   "acertos": 28,
+   "apostado": 35,
+   "pl": -4.48,
+   "roi": -12.8
   },
   {
    "mes": "2026-11",
@@ -243,6 +244,13 @@
   }
  ],
  "dias": [
+  {
+   "date": "2026-12-13",
+   "total": 2,
+   "hits": 1,
+   "profit": -0.1365,
+   "staked": 1.5
+  },
   {
    "date": "2026-12-12",
    "total": 12,

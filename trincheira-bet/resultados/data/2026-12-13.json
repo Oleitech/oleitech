@@ -1,0 +1,629 @@
+{
+  "date": "2026-12-13",
+  "units": "stakes",
+  "curated_tips": {
+    "tips": [],
+    "accumulators": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0,
+      "total_stake": 0,
+      "total_return": 0,
+      "pnl": 0,
+      "roi_pct": 0,
+      "accumulators_total": 0,
+      "accumulators_green": 0,
+      "accumulators_red": 0,
+      "accumulators_stake": 0,
+      "accumulators_return": 0,
+      "accumulators_pnl": 0,
+      "combined_stake": 0,
+      "combined_return": 0,
+      "combined_pnl": 0,
+      "combined_roi_pct": 0
+    }
+  },
+  "btts": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "cards": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "over25": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "corners": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "live_alerts": {
+    "alerts": [
+      {
+        "fixtureId": 1593386,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 3.5 golos no jogo",
+        "match": "PAOK vs Panathinaikos",
+        "league": "Super League 1",
+        "elapsed": 45,
+        "score": "1-1",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 1,
+        "odds": 2.1,
+        "oddMinima": 2,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            1,
+            3
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            1,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "golos-mais-de-2026-11-09",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "Está 1-1 e o PAOK joga com 10 desde os 25 minutos. Já se viram 2,05 golos esperados na 1ª parte (o FotMob dá 2,2), e o Panathinaikos tem 63% de bola e 10 remates. Na Grécia, empates com golos ao intervalo dão 2 ou mais golos na 2ª parte em cerca de metade dos jogos, e com um a menos a balança pende para o lado dos golos.",
+        "confianca": 50,
+        "probImplicita": 0.476,
+        "oddAoVivoMercado": {
+          "at": "2026-12-13T18:26:21+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Goals",
+              "linha": "3.5",
+              "lado": "over",
+              "odd": 2.1
+            },
+            {
+              "mercado": "3-Way Handicap",
+              "linha": "1",
+              "lado": "home",
+              "odd": 2.1
+            },
+            {
+              "mercado": "Double Chance",
+              "linha": "-",
+              "lado": "home or draw",
+              "odd": 2.1
+            },
+            {
+              "mercado": "2-Way Handicap",
+              "linha": "0.5",
+              "lado": "home",
+              "odd": 2.1
+            }
+          ]
+        },
+        "sentAt": 1797186458227,
+        "probModeloA": 0.4318,
+        "pushA": 0,
+        "valorA": -0.0932,
+        "aprovaA": false,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.4691,
+        "golos2pB": null,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": null,
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 1,
+        "finalAway": 2,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797191184372,
+        "pnlSombra": -0.5
+      },
+      {
+        "fixtureId": 1575571,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Menos de 9.5 cantos no jogo",
+        "match": "Vitória SC vs Alverca",
+        "league": "Primeira Liga",
+        "elapsed": 45,
+        "score": "2-0",
+        "homeGoalsAtAlert": 2,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.975,
+        "oddMinima": 1.75,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            4,
+            1
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "liga",
+        "justificacao": "Já se viram 5 cantos (4-1), por isso chegam 4 ou menos na 2ª parte. Na Primeira Liga, em jogos que vão com 2 golos de diferença ao intervalo, só cerca de 4 em cada 10 deram 5 ou mais cantos na 2ª parte. A ganhar 2-0, o Vitória deve recuar e deixar de ir à área do Alverca.",
+        "confianca": 57,
+        "probImplicita": 0.506,
+        "oddAoVivoMercado": {
+          "at": "2026-12-13T18:48:08+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Corners",
+              "linha": "9.5",
+              "lado": "under",
+              "odd": 1.975
+            }
+          ]
+        },
+        "sentAt": 1797187829828,
+        "probModeloA": 0.5073,
+        "pushA": 0,
+        "valorA": 0.002,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.368,
+        "golos2pB": 1.4711,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": 0.4803,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 1,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797192946377,
+        "pnlSombra": 0.48750000000000004
+      },
+      {
+        "fixtureId": 1557510,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Menos de 4.5 cartões no jogo",
+        "match": "Crystal Palace vs Manchester United",
+        "league": "Premier League",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.727,
+        "oddMinima": 1.65,
+        "precoAoVivo": true,
+        "tipo": "cartoes",
+        "aoIntervalo": {
+          "cantos": [
+            0,
+            1
+          ],
+          "amarelos": [
+            1,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "Na 1ª parte viu-se um amarelo, ao Pino por protestos, e houve só 9 faltas. Para esta aposta perder são precisos mais 4 cartões na 2ª parte, e na Premier, com um golo de diferença ao intervalo, a média da 2ª parte anda nos 2,8 amarelos.",
+        "confianca": 62,
+        "probImplicita": 0.579,
+        "oddAoVivoMercado": {
+          "at": "2026-12-13T19:46:53+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Goals",
+              "linha": "2.5",
+              "lado": "over",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "6.5",
+              "lado": "under",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Next 10 Minutes Total",
+              "linha": "50",
+              "lado": "free kicks/under  2.5",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Next 10 Minutes Total",
+              "linha": "50",
+              "lado": "throw-ins/over  3.5",
+              "odd": 1.727
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "7",
+              "lado": "under",
+              "odd": 1.727
+            },
+            {
+              "mercado": "First Action In Next 5 Minutes",
+              "linha": "45",
+              "lado": "throw in",
+              "odd": 1.727
+            }
+          ]
+        },
+        "sentAt": 1797191369821,
+        "probModeloA": 0.6895,
+        "pushA": 0,
+        "valorA": 0.1907,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.637,
+        "golos2pB": 1.8527,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 1,
+        "pnl": 0.36350000000000005,
+        "return": 0.8635,
+        "resolvedAt": 1797196546934
+      },
+      {
+        "fixtureId": 1550234,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Napoli handicap asiático 0 (empate devolve a aposta)",
+        "match": "Napoli vs AC Milan",
+        "league": "Serie A",
+        "elapsed": 45,
+        "score": "0-0",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.525,
+        "oddMinima": 1.45,
+        "precoAoVivo": true,
+        "tipo": "resultado",
+        "aoIntervalo": {
+          "cantos": [
+            3,
+            1
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "O Napoli tem 9 remates contra 2 e 1.14 de xG contra 0.24 do Milan. Só falta o golo, e se acabar empatado o dinheiro volta.",
+        "confianca": 68,
+        "probImplicita": 0.656,
+        "oddAoVivoMercado": {
+          "at": "2026-12-13T20:32:26+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Handicap",
+              "linha": "0",
+              "lado": "home",
+              "odd": 1.525
+            }
+          ]
+        },
+        "sentAt": 1797194086504,
+        "probModeloA": 0.4302,
+        "pushA": 0.3666,
+        "valorA": 0.0226,
+        "aprovaA": true,
+        "probModeloB": 0.3698,
+        "pushB": 0.3616,
+        "valorB": -0.0745,
+        "aprovaB": false,
+        "golos2pA": 1.4327,
+        "golos2pB": 1.5254,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "PUSH",
+        "finalHome": 1,
+        "finalAway": 1,
+        "pnl": 0,
+        "return": 0.5,
+        "resolvedAt": 1797199294786
+      },
+      {
+        "fixtureId": 1570490,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 3.5 cartões no jogo",
+        "match": "Real Madrid vs Osasuna",
+        "league": "La Liga",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.533,
+        "oddMinima": 1.45,
+        "precoAoVivo": true,
+        "tipo": "cartoes",
+        "aoIntervalo": {
+          "cantos": [
+            9,
+            0
+          ],
+          "amarelos": [
+            0,
+            2
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "liga",
+        "justificacao": "Já se viram 2 amarelos, os dois do Osasuna, que fez 12 faltas a correr atrás da bola com 31% de posse. Bastam mais 2 cartões na 2ª parte, e na La Liga a 2ª parte tem dado à volta de 3 amarelos.",
+        "confianca": 70,
+        "probImplicita": 0.652,
+        "oddAoVivoMercado": {
+          "at": "2026-12-13T20:48:30+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Player Shots",
+              "linha": "-",
+              "lado": "ante budimir/over 2.5",
+              "odd": 1.533
+            },
+            {
+              "mercado": "Total Cards",
+              "linha": "3.5",
+              "lado": "over",
+              "odd": 1.533
+            }
+          ]
+        },
+        "sentAt": 1797195042905,
+        "probModeloA": 0.7256,
+        "pushA": 0,
+        "valorA": 0.1123,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.9662,
+        "golos2pB": 2.1142,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "mediana 6 casas"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": true
+        },
+        "result": "RED",
+        "finalHome": 5,
+        "finalAway": 0,
+        "pnl": -0.5,
+        "return": 0,
+        "resolvedAt": 1797199294786
+      },
+      {
+        "fixtureId": 1552254,
+        "jogo": "Groningen vs Feyenoord",
+        "liga": "Eredivisie",
+        "pais": "Netherlands",
+        "ko": "2026-12-13T13:30:00+00:00",
+        "casa": "Groningen",
+        "visitante": "Feyenoord",
+        "pVisitanteMarca": 0.9367,
+        "pCasaMarca": 0.8335,
+        "pRegra": 0.7807,
+        "lambdaFora": 2.7605,
+        "lambdaCasa": 1.7926,
+        "foraMarcou": 7,
+        "foraJogos": 8,
+        "casaSofreu": 7,
+        "casaJogos": 8,
+        "taxaLiga": {
+          "casa": 1.725,
+          "fora": 1.808,
+          "n": 137
+        },
+        "odd1xbet": 1.39,
+        "pJustaFormula": 0.6673,
+        "pConsenso": 0.6698,
+        "nCasas": 6,
+        "evFormula": -0.0724,
+        "evConsenso": -0.069,
+        "oddJusta": 1.5,
+        "fonteJusta": "fórmula",
+        "oddMinima": 1.55,
+        "stake": 0,
+        "semValor": true,
+        "oddsUpdate": "2026-12-13T06:01:24+00:00",
+        "tipo": "manha",
+        "mercado": "ambas sim",
+        "stakeSombra": 0.5,
+        "shadow": true,
+        "sombraMotivo": "ambas-sem-valor",
+        "noticia": null,
+        "saltos": [],
+        "segundaCandidata": {
+          "fixtureId": 1494830,
+          "jogo": "Fredrikstad vs Molde",
+          "ko": "2026-12-13T16:00:00+00:00",
+          "pVisitanteMarca": 0.9182,
+          "pCasaMarca": 0.8596
+        },
+        "porque": "regra do dono: Feyenoord marca fora 94%, Groningen marca em casa 83%; sem valor (EV -7.2% na fórmula, -6.9% no consenso de 6 casas)",
+        "origem": "ambas",
+        "strategy": "🟢🟢 AMBAS",
+        "match": "Groningen vs Feyenoord",
+        "league": "Eredivisie",
+        "market": "Ambas marcam: Sim",
+        "odds": 1.39,
+        "frase": "O Feyenoord marcou em 7 dos últimos 8 jogos fora, e o Groningen sofreu em 7 dos últimos 8 em casa.",
+        "sentAt": 1797154514781,
+        "textoGrupo": "🟢🟢 <b>Ambas marcam — Groningen vs Feyenoord</b> (13:30)\n\n📊 Feyenoord marca fora 94% · Groningen marca em casa 83%\n💰 1xBet <b>@1.39</b> · justo @1.50 · sem valor hoje (stake 0)\n\nO Feyenoord marcou em 7 dos últimos 8 jogos fora, e o Groningen sofreu em 7 dos últimos 8 em casa.",
+        "pertoEm": "2026-12-13T12:05:26.686Z",
+        "oddPertoDoJogo": 1.39,
+        "evPertoDoJogo": {
+          "formula": -0.0762,
+          "consenso": -0.069
+        },
+        "stakePertoDoJogo": 0,
+        "noticiaPertoDoJogo": null,
+        "result": "GREEN",
+        "finalHome": 6,
+        "finalAway": 5,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797202568745,
+        "pnlSombra": 0.195,
+        "odd_fecho_ref": 1.444,
+        "prob_fecho": 0.6924,
+        "fonte_fecho": "mediana 7 casas",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-13T12:23:19+00:00",
+        "fecho_idade_min": 67,
+        "clv": -0.0375,
+        "prob_fecho_formula": 0.6759,
+        "clv_formula": -0.0605
+      }
+    ],
+    "summary": {
+      "total": 3,
+      "green": 1,
+      "red": 1,
+      "push": 1,
+      "pending": 0,
+      "hit_rate": 50,
+      "stake_total": 1.5,
+      "stake_mensuravel": 1.5,
+      "return_mensuravel": 1.3635,
+      "pnl_mensuravel": -0.1365,
+      "roi_pct_mensuravel": -9.1,
+      "by_strategy": {
+        "⏸️ INTERVALO": {
+          "total": 3,
+          "green": 1,
+          "red": 1,
+          "pnl": -0.1365
+        }
+      }
+    },
+    "shadow_summary": {
+      "total": 3,
+      "green": 2,
+      "red": 1,
+      "push": 0,
+      "pending": 0,
+      "pnl_se_apostadas": 0.1825
+    }
+  },
+  "balance": 30.72,
+  "notes": "Domingo sem tips pré-jogo. Alertas do intervalo apostados: 1 GREEN, 1 RED e 1 devolvido, -0,14 stakes. A ambas marcam (Groningen-Feyenoord, 6-5) saiu sem valor, em sombra, GREEN. Banca 30,72 stakes."
+}

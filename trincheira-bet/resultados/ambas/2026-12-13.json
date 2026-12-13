@@ -67,7 +67,23 @@
         "consenso": -0.069
       },
       "stakePertoDoJogo": 0,
-      "noticiaPertoDoJogo": null
+      "noticiaPertoDoJogo": null,
+      "result": "GREEN",
+      "finalHome": 6,
+      "finalAway": 5,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797202568745,
+      "pnlSombra": 0.195,
+      "odd_fecho_ref": 1.444,
+      "prob_fecho": 0.6924,
+      "fonte_fecho": "mediana 7 casas",
+      "fecho_fonte": "api",
+      "fecho_at": "2026-12-13T12:23:19+00:00",
+      "fecho_idade_min": 67,
+      "clv": -0.0375,
+      "prob_fecho_formula": 0.6759,
+      "clv_formula": -0.0605
     }
   ],
   "escolhidaEm": "2026-12-13T09:34:43.618Z",
@@ -284,7 +300,23 @@
     "oddsUpdate": "2026-12-13T06:01:25+00:00",
     "mercado": "ambas sim",
     "odds": 1.71,
-    "origem": "ambas-formula"
+    "origem": "ambas-formula",
+    "result": "RED",
+    "finalHome": 3,
+    "finalAway": 0,
+    "pnl": 0,
+    "return": 0,
+    "resolvedAt": 1797202569455,
+    "pnlSombra": -0.5,
+    "odd_fecho_ref": 1.745,
+    "prob_fecho": 0.573,
+    "fonte_fecho": "mediana 7 casas",
+    "fecho_fonte": "api",
+    "fecho_at": "2026-12-13T12:01:08+00:00",
+    "fecho_idade_min": 239,
+    "clv": -0.0201,
+    "prob_fecho_formula": 0.597,
+    "clv_formula": 0.0209
   },
   "candidatasLive": [
     {
