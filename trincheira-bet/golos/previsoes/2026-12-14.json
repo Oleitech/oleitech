@@ -1,0 +1,257 @@
+{
+  "gerado": "2026-12-14T07:02:22.227Z",
+  "aposta": false,
+  "modelo": {
+    "lambda": 0.2,
+    "phi": 0.5,
+    "limiar": 0.05,
+    "csv_ate": "2026-09-03"
+  },
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "sem_par": [],
+  "jogos": [
+    {
+      "fixture": 1584498,
+      "data": "2026-12-14T17:00:00+00:00",
+      "liga": "T1",
+      "jogo": "Gaziantep FK - Beşiktaş",
+      "pressao": 39.3,
+      "prob_mais": 0.665,
+      "prob_mercado": 0.626,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.54,
+        "valor": 0.025
+      },
+      "marathonbet": {
+        "odd": 1.44,
+        "valor": -0.042
+      },
+      "bet365": {
+        "odd": 1.53,
+        "valor": 0.018
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1593384,
+      "data": "2026-12-14T17:00:00+00:00",
+      "liga": "G1",
+      "jogo": "Kifisia - OFI",
+      "pressao": 35.3,
+      "prob_mais": 0.534,
+      "prob_mercado": 0.461,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 2.11,
+        "valor": 0.126
+      },
+      "marathonbet": {
+        "odd": 2.04,
+        "valor": 0.089
+      },
+      "bet365": {
+        "odd": 2.05,
+        "valor": 0.094
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1550227,
+      "data": "2026-12-14T17:30:00+00:00",
+      "liga": "I1",
+      "jogo": "Atalanta - Genoa",
+      "pressao": 39.5,
+      "prob_mais": 0.515,
+      "prob_mercado": 0.563,
+      "casas": 8,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "1xBet",
+        "odd": 2.24,
+        "valor": 0.087
+      },
+      "marathonbet": {
+        "odd": 2.17,
+        "valor": 0.053
+      },
+      "bet365": {
+        "odd": 2.2,
+        "valor": 0.068
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1570062,
+      "data": "2026-12-14T19:30:00+00:00",
+      "liga": "SP2",
+      "jogo": "Eldense - FC Andorra",
+      "pressao": 35.6,
+      "prob_mais": 0.527,
+      "prob_mercado": 0.486,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 2.02,
+        "valor": 0.065
+      },
+      "marathonbet": {
+        "odd": 1.92,
+        "valor": 0.012
+      },
+      "bet365": {
+        "odd": 1.95,
+        "valor": 0.028
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1550231,
+      "data": "2026-12-14T19:45:00+00:00",
+      "liga": "I1",
+      "jogo": "Juventus - Monza",
+      "pressao": 37.7,
+      "prob_mais": 0.523,
+      "prob_mercado": 0.558,
+      "casas": 8,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "1xBet",
+        "odd": 2.23,
+        "valor": 0.064
+      },
+      "marathonbet": {
+        "odd": 2.16,
+        "valor": 0.03
+      },
+      "bet365": {
+        "odd": 2.1,
+        "valor": 0.002
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1552557,
+      "data": "2026-12-14T19:45:00+00:00",
+      "liga": "F2",
+      "jogo": "Sochaux - Montpellier",
+      "pressao": 36.7,
+      "prob_mais": 0.525,
+      "prob_mercado": 0.484,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 2.02,
+        "valor": 0.06
+      },
+      "marathonbet": {
+        "odd": 1.85,
+        "valor": -0.029
+      },
+      "bet365": {
+        "odd": 2,
+        "valor": 0.049
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1557512,
+      "data": "2026-12-14T20:00:00+00:00",
+      "liga": "E0",
+      "jogo": "Hull City - Tottenham",
+      "pressao": 36,
+      "prob_mais": 0.511,
+      "prob_mercado": 0.497,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "1xBet",
+        "odd": 1.98,
+        "valor": 0.012
+      },
+      "marathonbet": {
+        "odd": 1.92,
+        "valor": -0.019
+      },
+      "bet365": {
+        "odd": 1.91,
+        "valor": -0.024
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1570487,
+      "data": "2026-12-14T20:00:00+00:00",
+      "liga": "SP1",
+      "jogo": "Espanyol - Celta Vigo",
+      "pressao": 31.7,
+      "prob_mais": 0.431,
+      "prob_mercado": 0.445,
+      "casas": 8,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "1xBet",
+        "odd": 1.81,
+        "valor": 0.03
+      },
+      "marathonbet": {
+        "odd": 1.75,
+        "valor": -0.005
+      },
+      "bet365": {
+        "odd": 1.67,
+        "valor": -0.05
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1575564,
+      "data": "2026-12-14T20:15:00+00:00",
+      "liga": "P1",
+      "jogo": "Benfica - SC Braga",
+      "pressao": 35.3,
+      "prob_mais": 0.662,
+      "prob_mercado": 0.625,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Betano",
+        "odd": 1.57,
+        "valor": 0.04
+      },
+      "marathonbet": {
+        "odd": 1.46,
+        "valor": -0.033
+      },
+      "bet365": {
+        "odd": 1.5,
+        "valor": -0.007
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    }
+  ]
+}

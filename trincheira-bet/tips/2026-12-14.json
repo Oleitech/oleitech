@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T07:12:07Z",
+  "units": "stakes",
+  "notes": "Segunda-feira magra: Hull-Tottenham, Benfica-Braga, Juventus-Monza e pouco mais com mercado a sério. Não sai nenhuma simples, e não se força boletim.\n\nOs candidatos ficaram todos pelo caminho. O Beşiktaş em Gaziantep parecia o mais óbvio, mas joga sem Vlahović nem Trossard, vem de levar quatro em Leverkusen na quinta-feira e nos últimos cinco com o Gaziantep só ganhou um. O Benfica está numa forma tremenda, mas a 1.45 não dá simples, e nos últimos quatro com o Braga não ganhou nenhum. O Tottenham em Hull paga 1.91, sem valor nenhum contra a Pinnacle.\n\nO mais de 2.5 no Kifisia-OFI tinha a fórmula a favor, mas a 1xBet paga menos do que o preço justo e ficou de fora. O menos de 2.5 no Atalanta-Genoa também: odd acima do tecto, e os últimos cinco jogos da Atalanta tiveram todos três golos ou mais.\n\nSai um curto a meia stake a 2.70: Juventus vence, Karpaty vence e mais de 1.5 golos no Kifisia-OFI. A perna mais arriscada é a da Juventus: sem Yildiz, Kolo Muani, Thuram e Locatelli, vale pela força em casa contra um Monza que fora perdeu seis de sete.\n\nExposição do dia: meia stake.",
+  "tips": [],
+  "sombra": [
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Menos de 2.5 golos",
+      "fixtureId": 1550227,
+      "home": {
+        "name": "Atalanta",
+        "logo": "https://media.api-sports.io/football/teams/499.png"
+      },
+      "away": {
+        "name": "Genoa",
+        "logo": "https://media.api-sports.io/football/teams/495.png"
+      },
+      "match": "Atalanta vs Genoa",
+      "league": "Serie A (Itália), 15.ª jornada",
+      "leagueId": 135,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/135.png",
+      "kickoff": "2026-12-14T17:30:00Z",
+      "odds": 2.2,
+      "bookmaker": "Bet365",
+      "score": 50,
+      "stake": 0,
+      "shadow": true,
+      "context_depth": "full",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 39.5,
+        "prob_modelo": 0.485,
+        "prob_mercado": 0.437,
+        "valor": 0.068
+      },
+      "motivo_sombra": "Odd 2.20, acima do tecto de 2.10 das simples: vai para sombra pela regra. E a investigação vai contra o lado do modelo: os últimos cinco jogos oficiais da Atalanta tiveram todos três golos ou mais (6-1, 2-2, 2-1, 3-2, 4-4) e em casa sofre 2,1 por jogo.",
+      "tese": "O modelo pede menos de 2.5, mas a Atalanta deste ano não fecha jogos: em casa marca 2,1 e sofre 2,1 por jogo, com uma só baliza a zero em sete, e os últimos cinco oficiais deram todos três golos ou mais. Sem o Carnesecchi na baliza e sem o Hien atrás, nada aponta para um jogo fechado.",
+      "factors": [
+        "API, estatísticas Serie A 2026/27: Atalanta em casa 2,1 marcados e 2,1 sofridos por jogo, 1 baliza a zero em 7; Genoa fora 0,8 marcados, 1,7 sofridos, em branco em 3 de 6",
+        "Forma API, últimos 5 oficiais da Atalanta: 6-1 Riga, 2-2 Lazio, 2-1 Lecce, 3-2 Borac, 4-4 Inter — mais de 2.5 em 5/5",
+        "Baixas (API /injuries): Atalanta sem Carnesecchi (joelho), Hien e Raspadori (músculo); Genoa sem Colombo (ligamentos), Nuredini e Ostigard (doença)",
+        "Preço: Bet365 2.20, Marathonbet 2.17, 1xBet 2.24 no menos de 2.5"
+      ],
+      "sources": [
+        "golos/previsoes/2026-12-14.json: sinal menos, Bet365 2.20 (6,8%), Marathonbet 2.17 (5,3%)",
+        "API-Football: /teams/statistics, /fixtures?team=&last=8, /injuries?fixture=1550227, /odds"
+      ],
+      "odd_nossa": 2.2,
+      "justo_gravado_em": "2026-12-14T07:12:13.431Z",
+      "odd_justa_ref": 2.296,
+      "prob_justa": 0.4355,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:under 2.5",
+      "ev_justo": -0.0419,
+      "justo_at": "2026-12-14T02:15:17+00:00"
+    },
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Mais de 2.5 golos",
+      "fixtureId": 1593384,
+      "home": {
+        "name": "Kifisia",
+        "logo": "https://media.api-sports.io/football/teams/5050.png"
+      },
+      "away": {
+        "name": "OFI",
+        "logo": "https://media.api-sports.io/football/teams/1124.png"
+      },
+      "match": "Kifisia vs OFI",
+      "league": "Super League (Grécia), 14.ª jornada",
+      "leagueId": 197,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/197.png",
+      "kickoff": "2026-12-14T17:00:00Z",
+      "odds": 2.05,
+      "bookmaker": "Bet365",
+      "score": 66,
+      "stake": 0,
+      "context_depth": "partial",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 35.3,
+        "prob_modelo": 0.534,
+        "prob_mercado": 0.461,
+        "valor": 0.094
+      },
+      "tese": "Os jogos do Kifisia são abertos: nos últimos cinco oficiais houve três ou mais golos em quatro (4-1 em Trípoli, 2-2 com o Kalamata, 0-4 no PAOK, 3-1 em Volos), e o SportsGambler dá mais de 2.5 em 8 dos últimos 10 da liga do Kifisia. O OFI fora sofre 1,83 golos por jogo e chega cansado: jogou quinta-feira em Lisboa e levou seis do Benfica. O que pesa contra é o próprio OFI, que em casa fecha a porta e fora marca só um golo por jogo, e os encontros entre os dois, que deram dois golos de média em nove. Aposta pequena, de teste: o ritmo do Kifisia contra uma defesa cansada.",
+      "factors": [
+        "API, classificação Super League 2026/27: Kifisia 8.º, em casa 1V-3E-2D com 8-8 (n=6, 2,67 golos por jogo); OFI 6.º, fora 2V-0E-4D com 6-11 (n=6, 2,83 golos por jogo)",
+        "Forma API, últimos 5 oficiais do Kifisia: 4-1 fora Asteras (liga), 1-0 Larisa (Taça), 2-2 Kalamata, 0-4 fora PAOK, 3-1 fora Volos — mais de 2.5 em 4/5",
+        "Forma API, últimos 5 oficiais do OFI: 1-6 fora Benfica (Liga Europa, 10/12), 2-0 Iraklis, 2-1 Volos (Taça), 1-0 Levadiakos, 1-3 Anderlecht (Liga Europa) — mais de 2.5 em 3/5",
+        "H2H oficial (API, Super League), últimos 5: 0-2, 2-2, 3-1, 0-0, 2-1 do lado do Kifisia — mais de 2.5 em 3/5; FootyStats: 9 encontros, média de 2 golos, ambas marcam 44%",
+        "SportsGambler (últimos 10 da liga): Kifisia em casa 2,40 golos por jogo e mais de 2.5 em 5/10; OFI fora 3,00 golos por jogo e mais de 2.5 em 5/10; Kifisia em todos os jogos mais de 2.5 em 8/10",
+        "FootyStats, Super League 2026/27 (n=6-7 por lado): ambas marcam 67% nos jogos do Kifisia em casa; OFI fora 33% sem sofrer e xGA 1,87",
+        "Baixas: API /injuries sem nenhum registo para o jogo e SportsGambler sem lista de ausências — sem segunda fonte com nomes, por isso contexto parcial",
+        "Preço: Bet365 2.05, Marathonbet 2.04, 1xBet 2.04, Pinnacle 2.11; o SportsGambler dá OFI +0.25 como pick principal e mais de 2.5 a 1.98 como alternativa"
+      ],
+      "sources": [
+        "golos/previsoes/2026-12-14.json: sinal mais, Bet365 2.05 (valor 9,4%), Marathonbet 2.04 (8,9%)",
+        "API-Football: /standings 197/2026, /fixtures?team=&last=8, /fixtures/headtohead, /injuries?fixture=1593384, /odds todas as casas",
+        "SportsGambler: kifisia-vs-ofi-prediction-lineups-odds-2026-12-14 (tendências de golos, pick OFI +0.25, sem ausências)",
+        "FootyStats: ofi-fc-vs-kifisias-fc-h2h-stats (splits 2026/27, H2H de 9 jogos)",
+        "Pesquisa em grego (apostas/ausências): só convocatórias de 2025 e Fev/2026, nada para este jogo"
+      ],
+      "odd_nossa": 2.05,
+      "justo_gravado_em": "2026-12-14T07:12:13.428Z",
+      "odd_justa_ref": 2.194,
+      "prob_justa": 0.4558,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:over 2.5",
+      "ev_justo": -0.0655,
+      "justo_at": "2026-12-14T04:26:33+00:00",
+      "banda_190_210": true,
+      "odd_1xbet": 2.04,
+      "ev_publicacao": -0.0702,
+      "stake_proposta": 0.5,
+      "shadow": true,
+      "motivo_sombra": "Odd 2.05, na banda 1.90–2.10 sem valor: EV -7.0% na 1xBet a 2.04 contra o justo 2.194 (Pinnacle), abaixo de +2% (decisão do dono 09/11)."
+    }
+  ],
+  "accumulators": [
+    {
+      "label": "curto",
+      "combined_odds": 2.7,
+      "score": 65,
+      "stake": 0.5,
+      "bookmaker": "1xBet",
+      "notes": "Duas vitórias e um mais de 1.5, três ligas diferentes (Itália, Ucrânia, Grécia), tudo na 1xBet. As três vitórias (Juventus, Karpaty e Pyramids) davam 3.03, acima do tecto de 3.0, por isso a terceira perna é o mais de 1.5 no Kifisia-OFI.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1550231,
+          "match": "Juventus vs Monza",
+          "league": "Serie A (Itália), 15.ª jornada",
+          "leagueId": 135,
+          "pick": "Juventus vence",
+          "odds": 1.43,
+          "kickoff": "2026-12-14T19:45:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais: 5-1 fora Hapoel Beer Sheva (Liga Europa), 4-0 Udinese, 2-1 Sassuolo (Taça), 0-3 fora Como, 4-1 Omonia (Liga Europa) — 4/5 vitórias",
+            "Classificação API, Serie A 2026/27: Juventus em casa 5V-1E-1D com 15-4; Monza fora 0V-1E-6D com 8-20 (n=7)",
+            "H2H oficial (API, Serie A), do lado da Juventus: 2-0 (04/2025), 2-1 fora (12/2024), 2-0 (05/2024), 2-1 fora (12/2023), 0-2 (01/2023) — 4/5",
+            "Baixas (API /injuries + SportsGambler, concordantes): Juventus sem Yildiz (pé), Kolo Muani (vermelho), Thuram e Locatelli (joelho) e Cabal; o SportsGambler junta o Bremer por amarelos mas mete-o no onze provável — não confirmado. Monza sem Birindelli (tornozelo) e Ngonge",
+            "Preço: 1xBet 1.43, Pinnacle 1.39, Bet365 1.38"
+          ],
+          "odd_nossa": 1.43,
+          "justo_gravado_em": "2026-12-14T07:12:13.433Z",
+          "odd_justa_ref": 1.412,
+          "prob_justa": 0.7082,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": 0.0128,
+          "justo_at": "2026-12-14T02:15:18+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1565553,
+          "match": "Karpaty vs Kryvbas KR",
+          "league": "Premier League (Ucrânia), 16.ª jornada",
+          "leagueId": 333,
+          "pick": "Karpaty vence",
+          "odds": 1.45,
+          "kickoff": "2026-12-14T16:00:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais (sem o particular com o Veres): 2-1 fora Kharkiv, 1-0 Obolon, 1-1 Polessya, 1-0 Zorya, 5-0 Kudrivka — 4/5 vitórias",
+            "Classificação API, Premier League ucraniana 2026/27: Karpaty 4.º, em casa 5V-3E-1D com 18-6; Kryvbas 15.º de 16, fora 1V-3E-3D com 4-6",
+            "Forma API do Kryvbas, últimos 5: 0-2 fora Obolon, 0-0 fora Shakhtar, 2-0 Veres, 0-2 Kharkiv, 0-1 Kudrivka — uma vitória, quatro jogos em branco",
+            "H2H oficial (API, liga), do lado do Karpaty: 4-1 fora (08/2026), 0-1 fora (05/2026), 1-0 (11/2025), 0-2 fora (12/2024), 3-0 (08/2024) — 3/5",
+            "Baixas: API sem lesionados registados para o jogo; sem antevisão com equipas (a SportsGambler não tem página do jogo)",
+            "Jogo confirmado hoje pela API (16:00, Lviv, árbitro Shurman), apesar de uma página de previsões o datar de sábado",
+            "Preço: 1xBet 1.45, Pinnacle 1.42, Bet365 1.40"
+          ],
+          "odd_nossa": 1.45,
+          "justo_gravado_em": "2026-12-14T07:12:13.435Z",
+          "odd_justa_ref": 1.463,
+          "prob_justa": 0.6833,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0092,
+          "justo_at": "2026-12-14T04:15:18+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1593384,
+          "match": "Kifisia vs OFI",
+          "league": "Super League (Grécia), 14.ª jornada",
+          "leagueId": 197,
+          "pick": "Mais de 1.5 golos",
+          "odds": 1.3,
+          "kickoff": "2026-12-14T17:00:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais com 2+ golos: Kifisia 4/5 (4-1, 1-0, 2-2, 0-4, 3-1); OFI 4/5 (1-6, 2-0, 2-1, 1-0, 1-3)",
+            "H2H oficial (API, Super League), últimos 5: 0-2, 2-2, 3-1, 0-0, 2-1 do lado do Kifisia — 2+ golos em 4/5",
+            "Classificação API 2026/27: Kifisia em casa 8-8 em 6 jogos; OFI fora 6-11 em 6 jogos",
+            "Sem red flag: API sem lesionados; o OFI vem de levar seis em Lisboa na quinta-feira",
+            "Preço: 1xBet 1.30"
+          ],
+          "odd_nossa": 1.3,
+          "justo_gravado_em": "2026-12-14T07:12:13.435Z",
+          "odd_justa_ref": 1.364,
+          "prob_justa": 0.7329,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "5:over 1.5",
+          "ev_justo": -0.0472,
+          "justo_at": "2026-12-14T04:26:33+00:00"
+        }
+      ]
+    },
+    {
+      "label": "curto-vence",
+      "combined_odds": 2.7,
+      "score": 65,
+      "stake": 0,
+      "shadow": true,
+      "igual_ao_real": true,
+      "bookmaker": "1xBet",
+      "notes": "Igual ao curto: a única vitória que podia entrar no lugar do mais de 1.5 é a do Pyramids (1.46), e com ela o bilhete ia a 3.03, fora da banda. As outras (CSKA, Nordsjaelland, Ferencváros) não passaram o filtro.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1550231,
+          "match": "Juventus vs Monza",
+          "league": "Serie A (Itália), 15.ª jornada",
+          "leagueId": 135,
+          "pick": "Juventus vence",
+          "odds": 1.43,
+          "kickoff": "2026-12-14T19:45:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais: 5-1 fora Hapoel Beer Sheva (Liga Europa), 4-0 Udinese, 2-1 Sassuolo (Taça), 0-3 fora Como, 4-1 Omonia (Liga Europa) — 4/5 vitórias",
+            "Classificação API, Serie A 2026/27: Juventus em casa 5V-1E-1D com 15-4; Monza fora 0V-1E-6D com 8-20 (n=7)",
+            "H2H oficial (API, Serie A), do lado da Juventus: 2-0 (04/2025), 2-1 fora (12/2024), 2-0 (05/2024), 2-1 fora (12/2023), 0-2 (01/2023) — 4/5",
+            "Baixas (API /injuries + SportsGambler, concordantes): Juventus sem Yildiz (pé), Kolo Muani (vermelho), Thuram e Locatelli (joelho) e Cabal; o SportsGambler junta o Bremer por amarelos mas mete-o no onze provável — não confirmado. Monza sem Birindelli (tornozelo) e Ngonge",
+            "Preço: 1xBet 1.43, Pinnacle 1.39, Bet365 1.38"
+          ],
+          "odd_nossa": 1.43,
+          "justo_gravado_em": "2026-12-14T07:12:13.435Z",
+          "odd_justa_ref": 1.412,
+          "prob_justa": 0.7082,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": 0.0128,
+          "justo_at": "2026-12-14T02:15:18+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1565553,
+          "match": "Karpaty vs Kryvbas KR",
+          "league": "Premier League (Ucrânia), 16.ª jornada",
+          "leagueId": 333,
+          "pick": "Karpaty vence",
+          "odds": 1.45,
+          "kickoff": "2026-12-14T16:00:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais (sem o particular com o Veres): 2-1 fora Kharkiv, 1-0 Obolon, 1-1 Polessya, 1-0 Zorya, 5-0 Kudrivka — 4/5 vitórias",
+            "Classificação API, Premier League ucraniana 2026/27: Karpaty 4.º, em casa 5V-3E-1D com 18-6; Kryvbas 15.º de 16, fora 1V-3E-3D com 4-6",
+            "Forma API do Kryvbas, últimos 5: 0-2 fora Obolon, 0-0 fora Shakhtar, 2-0 Veres, 0-2 Kharkiv, 0-1 Kudrivka — uma vitória, quatro jogos em branco",
+            "H2H oficial (API, liga), do lado do Karpaty: 4-1 fora (08/2026), 0-1 fora (05/2026), 1-0 (11/2025), 0-2 fora (12/2024), 3-0 (08/2024) — 3/5",
+            "Baixas: API sem lesionados registados para o jogo; sem antevisão com equipas (a SportsGambler não tem página do jogo)",
+            "Jogo confirmado hoje pela API (16:00, Lviv, árbitro Shurman), apesar de uma página de previsões o datar de sábado",
+            "Preço: 1xBet 1.45, Pinnacle 1.42, Bet365 1.40"
+          ],
+          "odd_nossa": 1.45,
+          "justo_gravado_em": "2026-12-14T07:12:13.435Z",
+          "odd_justa_ref": 1.463,
+          "prob_justa": 0.6833,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0092,
+          "justo_at": "2026-12-14T04:15:18+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1593384,
+          "match": "Kifisia vs OFI",
+          "league": "Super League (Grécia), 14.ª jornada",
+          "leagueId": 197,
+          "pick": "Mais de 1.5 golos",
+          "odds": 1.3,
+          "kickoff": "2026-12-14T17:00:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais com 2+ golos: Kifisia 4/5 (4-1, 1-0, 2-2, 0-4, 3-1); OFI 4/5 (1-6, 2-0, 2-1, 1-0, 1-3)",
+            "H2H oficial (API, Super League), últimos 5: 0-2, 2-2, 3-1, 0-0, 2-1 do lado do Kifisia — 2+ golos em 4/5",
+            "Classificação API 2026/27: Kifisia em casa 8-8 em 6 jogos; OFI fora 6-11 em 6 jogos",
+            "Sem red flag: API sem lesionados; o OFI vem de levar seis em Lisboa na quinta-feira",
+            "Preço: 1xBet 1.30"
+          ],
+          "odd_nossa": 1.3,
+          "justo_gravado_em": "2026-12-14T07:12:13.435Z",
+          "odd_justa_ref": 1.364,
+          "prob_justa": 0.7329,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "5:over 1.5",
+          "ev_justo": -0.0472,
+          "justo_at": "2026-12-14T04:26:33+00:00"
+        }
+      ]
+    }
+  ]
+}

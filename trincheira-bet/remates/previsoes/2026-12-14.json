@@ -1,0 +1,111 @@
+{
+  "gerado": "2026-12-14T07:02:36.952Z",
+  "aposta": false,
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "jogos": [
+    {
+      "fixture": 1557512,
+      "data": "2026-12-14T20:00:00+00:00",
+      "liga": "Premier",
+      "jogo": "Hull City - Tottenham",
+      "amostra": {
+        "casa": 10,
+        "fora": 7,
+        "descartados": 3
+      },
+      "amostra_fraca": false,
+      "mercados": {
+        "remates": {
+          "previsao_bruta": 25.4,
+          "previsao": 25.3,
+          "media_da_liga": 25,
+          "linha_mediana_da_casa": 25.5,
+          "discordancia": -0.2,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 24.5,
+            "lado": "Over",
+            "odd": 1.91,
+            "minha_prob": 0.522,
+            "prob_da_casa": 0.485,
+            "edge": -0.4,
+            "margem": 7.9
+          },
+          "real": null,
+          "quem_acertou": null
+        },
+        "baliza": {
+          "previsao_bruta": 8.8,
+          "previsao": 8.7,
+          "media_da_liga": 8.4,
+          "linha_mediana_da_casa": 8.5,
+          "discordancia": 0.2,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 8.5,
+            "lado": "Over",
+            "odd": 2,
+            "minha_prob": 0.46,
+            "prob_da_casa": 0.464,
+            "edge": -8,
+            "margem": 7.8
+          },
+          "real": null,
+          "quem_acertou": null
+        }
+      }
+    },
+    {
+      "fixture": 1570487,
+      "data": "2026-12-14T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Espanyol - Celta Vigo",
+      "amostra": {
+        "casa": 7,
+        "fora": 6,
+        "descartados": 6
+      },
+      "amostra_fraca": false,
+      "mercados": {
+        "remates": {
+          "previsao_bruta": 27,
+          "previsao": 26.5,
+          "media_da_liga": 25,
+          "linha_mediana_da_casa": 24.5,
+          "discordancia": 2,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 24.5,
+            "lado": "Over",
+            "odd": 2,
+            "minha_prob": 0.602,
+            "prob_da_casa": 0.464,
+            "edge": 20.4,
+            "margem": 7.8
+          },
+          "real": null,
+          "quem_acertou": null
+        },
+        "baliza": {
+          "previsao_bruta": 8.9,
+          "previsao": 8.8,
+          "media_da_liga": 8.7,
+          "linha_mediana_da_casa": 8.5,
+          "discordancia": 0.3,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 7.5,
+            "lado": "Over",
+            "odd": 1.73,
+            "minha_prob": 0.602,
+            "prob_da_casa": 0.536,
+            "edge": 4.2,
+            "margem": 7.8
+          },
+          "real": null,
+          "quem_acertou": null
+        }
+      }
+    }
+  ]
+}
