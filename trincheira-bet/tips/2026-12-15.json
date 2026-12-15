@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-15",
+  "units": "stakes",
+  "generated_at": "2026-12-15T07:11:01Z",
+  "notes": "Terça de Taças e pouco mais: Copa del Rey com o Barcelona em Saragoça, o Manchester City com o Bradford na Taça da Liga, o Bologna com o Palermo na Taça de Itália, e as ligas inglesas de baixo. Não sai nenhuma simples, e não se força boletim.\n\nOs favoritos das Taças pagam pouco e não há histórico entre clubes de escalões diferentes, por isso não dão nem simples nem pernas. Onde o preço dava simples, não havia valor: o Bologna paga menos na 1xBet do que na Pinnacle, o Sevilla vai a Cartagena contra uma equipa que não perde em casa (quatro vitórias e um empate nos últimos cinco, e eliminou o Elche), e o Linfield em Ballymena está ao preço justo.\n\nO menos de 2.5 no Spartans-Dumbarton tinha a fórmula a favor, mas está acima do tecto e os jogos do Spartans são todos de golos. Fica de fora.\n\nSai um curto a meia stake a 2.52: Al-Qadisiyah vence em casa do Al-Hazm, ambas marcam no Doncaster-Oxford e mais de 1.5 golos no Colchester-Port Vale. A perna mais arriscada é o ambas marcam: o Oxford marca sempre fora, mas o Doncaster joga sem o Will Keane e em casa ficou em branco num quarto dos jogos.\n\nNão é dia de múltipla da jornada. Exposição do dia: meia stake.",
+  "tips": [],
+  "sombra": [
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Menos de 2.5 golos",
+      "fixtureId": 1557822,
+      "home": {
+        "name": "Spartans",
+        "logo": "https://media.api-sports.io/football/teams/6781.png"
+      },
+      "away": {
+        "name": "Dumbarton",
+        "logo": "https://media.api-sports.io/football/teams/1382.png"
+      },
+      "match": "Spartans vs Dumbarton",
+      "league": "League Two (Escócia), 15.ª jornada",
+      "leagueId": 184,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/184.png",
+      "kickoff": "2026-12-15T19:45:00Z",
+      "odds": 2.35,
+      "bookmaker": "Bet365",
+      "score": 50,
+      "stake": 0,
+      "stake_proposta": 0.5,
+      "shadow": true,
+      "context_depth": "partial",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 29.5,
+        "prob_modelo": 0.455,
+        "prob_mercado": 0.406,
+        "valor": 0.07
+      },
+      "motivo_sombra": "Odd 2.35, acima do tecto de 2.10 das simples: vai para sombra pela regra. E a investigação vai contra o lado do modelo: os últimos cinco oficiais do Spartans tiveram todos três golos ou mais e quatro dos últimos cinco entre os dois também.",
+      "tese": "O modelo pede menos de 2.5, mas o Spartans não faz jogos fechados: os últimos cinco oficiais deram todos três golos ou mais (4-1, 2-1, 4-1, 2-1, 3-2), e o Dumbarton anda a sofrer muito (0-5 com o Annan, 3-4 na Taça). Entre os dois, quatro dos últimos cinco passaram os dois golos e meio. Fica registado, não se joga.",
+      "factors": [
+        "Forma API, últimos 5 oficiais do Spartans: 4-1 Stirling Albion, 2-1 fora Kelty Hearts, 1-4 fora Queens Park (Taça), 2-1 fora Forfar, 3-2 fora Clyde — mais de 2.5 em 5/5",
+        "Forma API, últimos 5 oficiais do Dumbarton: 2-2 Kelty Hearts, 0-2 Stranraer, 3-4 Johnstone Burgh (Taça), 0-5 Annan, 0-2 fora Elgin — mais de 2.5 em 3/5",
+        "H2H oficial (API, League Two), últimos 5: 3-0, 3-0, 2-0, 1-2, 1-2 — mais de 2.5 em 4/5",
+        "Baixas: API /injuries sem registos; sem antevisão com equipas — uma só fonte",
+        "Preço: Bet365 2.35, Marathonbet 2.28, 1xBet 2.28 no menos de 2.5; Pinnacle 2.12"
+      ],
+      "sources": [
+        "golos/previsoes/2026-12-15.json: sinal menos, Bet365 2.35 (7,0%), Marathonbet 2.28 (3,8%)",
+        "API-Football: /fixtures?team=&last=8 (6781, 1382), /fixtures/headtohead 6781-1382, /injuries?fixture=1557822, /odds?fixture=1557822"
+      ],
+      "odd_nossa": 2.35,
+      "justo_gravado_em": "2026-12-15T07:11:06.825Z",
+      "odd_justa_ref": 2.36,
+      "prob_justa": 0.4238,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:under 2.5",
+      "ev_justo": -0.0042,
+      "justo_at": "2026-12-15T04:10:09+00:00"
+    }
+  ],
+  "accumulators": [
+    {
+      "label": "curto",
+      "combined_odds": 2.52,
+      "score": 65,
+      "stake": 0.5,
+      "bookmaker": "1xBet",
+      "notes": "Uma vitória, um ambas marcam e um mais de 1.5, três ligas diferentes (Arábia Saudita, League One, League Two), tudo na 1xBet. Era o único trio possível: só estas três pernas passaram o filtro, e a 2.52 fica mesmo à justa dentro da banda.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1603110,
+          "match": "Al-Hazm vs Al-Qadisiyah FC",
+          "league": "Pro League (Arábia Saudita), 16.ª jornada",
+          "leagueId": 307,
+          "pick": "Al-Qadisiyah FC vence",
+          "odds": 1.29,
+          "kickoff": "2026-12-15T14:50:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais do Al-Qadisiyah: 2-1 Al-Fateh (liga), 3-2 Al Shamal (Liga dos Campeões AFC), 0-1 fora Al-Nassr (liga), 2-0 Al-Fayha (liga), 5-1 fora Shabab Al Ahli (AFC) — 4/5 vitórias",
+            "H2H oficial (API), do lado do Al-Qadisiyah: 2-0 (05/2026, Pro League), 5-1 fora (01/2026, Pro League), 3-1 (10/2025, Taça do Rei), 1-1 (03/2023, Division 1), 0-1 fora (10/2022, Division 1) — 3/5",
+            "Forma API do Al-Hazm, últimos 5 oficiais: 1-2 fora Al-Ettifaq, 6-2 fora Al Riyadh, 0-1 Al-Nassr, 2-4 fora Al Khaleej, 2-2 Al-Fayha — uma vitória; SoccerVital dá o Al-Hazm 14.º (13 pontos em 15) e o Al-Qadisiyah 3.º (34 pontos)",
+            "Sem red flag: API /injuries sem baixas registadas para o jogo; nenhuma antevisão encontrada com lista de baixas (perna de curto, o B1 não exige pesquisa completa)",
+            "Preço: 1xBet 1.29, Bet365 1.33, Pinnacle 1.34"
+          ],
+          "odd_nossa": 1.29,
+          "justo_gravado_em": "2026-12-15T07:11:06.828Z",
+          "odd_justa_ref": 1.369,
+          "prob_justa": 0.7302,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.058,
+          "justo_at": "2026-12-15T04:21:17+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1564321,
+          "match": "Doncaster vs Oxford United",
+          "league": "League One (Inglaterra)",
+          "leagueId": 41,
+          "pick": "Ambas marcam: Sim",
+          "odds": 1.54,
+          "kickoff": "2026-12-15T19:45:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais do Doncaster com ambas a marcar: 1-1 Bromley, 0-2 fora Wigan (EFL Trophy), 2-1 fora Reading, 2-3 Huddersfield, 2-2 fora Bradford — 4/5",
+            "Forma API, últimos 5 oficiais do Oxford com ambas a marcar: 3-1 Blackpool, 5-1 Brentford sub-21 (EFL Trophy), 1-1 fora Peterborough, 2-1 Sheffield Wednesday, 2-2 fora Luton — 5/5",
+            "H2H oficial (API, League One), últimos 5: 1-1, 1-2, 0-3, 3-2, 1-0 — ambas marcam em 3/5 (encontros de 2020 a 2022)",
+            "FootyStats, League One 2026/27 (n=8 em casa / n=8 fora): Doncaster em casa ambas marcam 50%, baliza a zero 38%, em branco 25%; Oxford fora ambas marcam 88%, em branco 0%, sofre xGA 1,68",
+            "Baixas (API /injuries): Doncaster sem W. Keane (gémeo) e H. Clifton; Oxford sem McDonnell (posterior da coxa), Dembélé e Helik inactivos — não confirmado por segunda fonte (o B1 não o exige)",
+            "Preço: 1xBet 1.54, Bet365 1.57"
+          ],
+          "odd_nossa": 1.54,
+          "justo_gravado_em": "2026-12-15T07:11:06.830Z",
+          "odd_justa_ref": 1.635,
+          "prob_justa": 0.6115,
+          "fonte_justa": "mediana 7 casas",
+          "mercado_ref": "8:yes",
+          "ev_justo": -0.0583,
+          "justo_at": "2026-12-15T04:11:20+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1563782,
+          "match": "Colchester vs Port Vale",
+          "league": "League Two (Inglaterra)",
+          "leagueId": 42,
+          "pick": "Mais de 1.5 golos",
+          "odds": 1.27,
+          "kickoff": "2026-12-15T19:45:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais do Port Vale com 2+ golos: 3-2 fora Shrewsbury, 1-4 fora Stockport (EFL Trophy), 2-2 Leyton Orient (Taça), 3-0 fora Crawley, 3-2 Newport — 5/5",
+            "Forma API, últimos 5 oficiais do Colchester com 2+ golos: 0-1 fora Salford, 0-1 Mansfield (Taça), 1-2 fora Grimsby, 2-1 York, 1-2 fora Tranmere — 3/5",
+            "H2H oficial (API, League Two), últimos 5: 2-1, 1-1, 1-0, 0-3, 0-1 — 2+ golos em 3/5",
+            "Sem red flag: API /injuries sem baixas registadas",
+            "Preço: 1xBet 1.27, Bet365 1.30, Pinnacle 1.31"
+          ],
+          "odd_nossa": 1.27,
+          "justo_gravado_em": "2026-12-15T07:11:06.835Z",
+          "odd_justa_ref": 1.348,
+          "prob_justa": 0.7421,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "5:over 1.5",
+          "ev_justo": -0.0576,
+          "justo_at": "2026-12-15T06:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "label": "curto-vence",
+      "combined_odds": 2.52,
+      "score": 65,
+      "stake": 0,
+      "shadow": true,
+      "igual_ao_real": true,
+      "bookmaker": "1xBet",
+      "notes": "Igual ao curto: não há outra vitória elegível para trocar com o ambas marcam ou o mais de 1.5. As que estavam na banda caíram todas no filtro (Al-Ahli, USM Alger e Kaizer Chiefs pelo H2H, Torquay pela forma, Villarreal, Betis e Cliftonville sem H2H possível na Taça).",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1603110,
+          "match": "Al-Hazm vs Al-Qadisiyah FC",
+          "league": "Pro League (Arábia Saudita), 16.ª jornada",
+          "leagueId": 307,
+          "pick": "Al-Qadisiyah FC vence",
+          "odds": 1.29,
+          "kickoff": "2026-12-15T14:50:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais do Al-Qadisiyah: 2-1 Al-Fateh (liga), 3-2 Al Shamal (Liga dos Campeões AFC), 0-1 fora Al-Nassr (liga), 2-0 Al-Fayha (liga), 5-1 fora Shabab Al Ahli (AFC) — 4/5 vitórias",
+            "H2H oficial (API), do lado do Al-Qadisiyah: 2-0 (05/2026, Pro League), 5-1 fora (01/2026, Pro League), 3-1 (10/2025, Taça do Rei), 1-1 (03/2023, Division 1), 0-1 fora (10/2022, Division 1) — 3/5",
+            "Forma API do Al-Hazm, últimos 5 oficiais: 1-2 fora Al-Ettifaq, 6-2 fora Al Riyadh, 0-1 Al-Nassr, 2-4 fora Al Khaleej, 2-2 Al-Fayha — uma vitória; SoccerVital dá o Al-Hazm 14.º (13 pontos em 15) e o Al-Qadisiyah 3.º (34 pontos)",
+            "Sem red flag: API /injuries sem baixas registadas para o jogo; nenhuma antevisão encontrada com lista de baixas (perna de curto, o B1 não exige pesquisa completa)",
+            "Preço: 1xBet 1.29, Bet365 1.33, Pinnacle 1.34"
+          ],
+          "odd_nossa": 1.29,
+          "justo_gravado_em": "2026-12-15T07:11:06.835Z",
+          "odd_justa_ref": 1.369,
+          "prob_justa": 0.7302,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.058,
+          "justo_at": "2026-12-15T04:21:17+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1564321,
+          "match": "Doncaster vs Oxford United",
+          "league": "League One (Inglaterra)",
+          "leagueId": 41,
+          "pick": "Ambas marcam: Sim",
+          "odds": 1.54,
+          "kickoff": "2026-12-15T19:45:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais do Doncaster com ambas a marcar: 1-1 Bromley, 0-2 fora Wigan (EFL Trophy), 2-1 fora Reading, 2-3 Huddersfield, 2-2 fora Bradford — 4/5",
+            "Forma API, últimos 5 oficiais do Oxford com ambas a marcar: 3-1 Blackpool, 5-1 Brentford sub-21 (EFL Trophy), 1-1 fora Peterborough, 2-1 Sheffield Wednesday, 2-2 fora Luton — 5/5",
+            "H2H oficial (API, League One), últimos 5: 1-1, 1-2, 0-3, 3-2, 1-0 — ambas marcam em 3/5 (encontros de 2020 a 2022)",
+            "FootyStats, League One 2026/27 (n=8 em casa / n=8 fora): Doncaster em casa ambas marcam 50%, baliza a zero 38%, em branco 25%; Oxford fora ambas marcam 88%, em branco 0%, sofre xGA 1,68",
+            "Baixas (API /injuries): Doncaster sem W. Keane (gémeo) e H. Clifton; Oxford sem McDonnell (posterior da coxa), Dembélé e Helik inactivos — não confirmado por segunda fonte (o B1 não o exige)",
+            "Preço: 1xBet 1.54, Bet365 1.57"
+          ],
+          "odd_nossa": 1.54,
+          "justo_gravado_em": "2026-12-15T07:11:06.835Z",
+          "odd_justa_ref": 1.635,
+          "prob_justa": 0.6115,
+          "fonte_justa": "mediana 7 casas",
+          "mercado_ref": "8:yes",
+          "ev_justo": -0.0583,
+          "justo_at": "2026-12-15T04:11:20+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1563782,
+          "match": "Colchester vs Port Vale",
+          "league": "League Two (Inglaterra)",
+          "leagueId": 42,
+          "pick": "Mais de 1.5 golos",
+          "odds": 1.27,
+          "kickoff": "2026-12-15T19:45:00Z",
+          "factors": [
+            "Forma API, últimos 5 oficiais do Port Vale com 2+ golos: 3-2 fora Shrewsbury, 1-4 fora Stockport (EFL Trophy), 2-2 Leyton Orient (Taça), 3-0 fora Crawley, 3-2 Newport — 5/5",
+            "Forma API, últimos 5 oficiais do Colchester com 2+ golos: 0-1 fora Salford, 0-1 Mansfield (Taça), 1-2 fora Grimsby, 2-1 York, 1-2 fora Tranmere — 3/5",
+            "H2H oficial (API, League Two), últimos 5: 2-1, 1-1, 1-0, 0-3, 0-1 — 2+ golos em 3/5",
+            "Sem red flag: API /injuries sem baixas registadas",
+            "Preço: 1xBet 1.27, Bet365 1.30, Pinnacle 1.31"
+          ],
+          "odd_nossa": 1.27,
+          "justo_gravado_em": "2026-12-15T07:11:06.835Z",
+          "odd_justa_ref": 1.348,
+          "prob_justa": 0.7421,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "5:over 1.5",
+          "ev_justo": -0.0576,
+          "justo_at": "2026-12-15T06:00:20+00:00"
+        }
+      ]
+    }
+  ]
+}

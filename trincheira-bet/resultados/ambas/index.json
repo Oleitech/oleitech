@@ -1,15 +1,15 @@
 {
-  "atualizado": "2026-12-14T07:17:05.169Z",
+  "atualizado": "2026-12-15T07:14:55.422Z",
   "units": "stakes",
   "resumo": {
-    "escolhas": 35,
-    "liquidadas": 34,
+    "escolhas": 36,
+    "liquidadas": 35,
     "acertos": 23,
-    "clvMedio": -0.0618,
-    "nClv": 34,
+    "clvMedio": -0.0612,
+    "nClv": 35,
     "comStake": 0,
     "pnl": 0,
-    "pnlSombra": 0.555,
+    "pnlSombra": 0.055,
     "live": {
       "escolhas": 0,
       "liquidadas": 0,
@@ -23,6 +23,24 @@
   },
   "dias": [
     {
+      "date": "2026-12-15",
+      "jogo": "FC Cartagena vs Sevilla",
+      "liga": "Copa del Rey",
+      "ko": "2026-12-15T20:00:00+00:00",
+      "odd": 1.65,
+      "oddJusta": 1.71,
+      "stake": 0,
+      "semValor": true,
+      "pVisitanteMarca": 0.8815,
+      "pCasaMarca": 0.8634,
+      "result": null,
+      "final": null,
+      "clv": null,
+      "pnl": 0,
+      "pnlSombra": null,
+      "live": []
+    },
+    {
       "date": "2026-12-14",
       "jogo": "Al Sadd vs Al-Rayyan SC",
       "liga": "Qatar Cup",
@@ -33,11 +51,11 @@
       "semValor": true,
       "pVisitanteMarca": 0.9027,
       "pCasaMarca": 0.8996,
-      "result": null,
-      "final": null,
-      "clv": null,
+      "result": "RED",
+      "final": "2-0",
+      "clv": -0.0416,
       "pnl": 0,
-      "pnlSombra": null,
+      "pnlSombra": -0.5,
       "live": []
     },
     {

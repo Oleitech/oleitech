@@ -1,0 +1,176 @@
+{
+  "gerado": "2026-12-15T07:01:49.938Z",
+  "aposta": false,
+  "modelo": {
+    "lambda": 0.2,
+    "phi": 0.5,
+    "limiar": 0.05,
+    "csv_ate": "2026-09-03"
+  },
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "sem_par": [],
+  "jogos": [
+    {
+      "fixture": 1556902,
+      "data": "2026-12-15T19:45:00+00:00",
+      "liga": "SC1",
+      "jogo": "Dunfermline - Morton",
+      "pressao": 29.1,
+      "prob_mais": 0.547,
+      "prob_mercado": 0.566,
+      "casas": 6,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 2.26,
+        "valor": 0.023
+      },
+      "marathonbet": {
+        "odd": 2.12,
+        "valor": -0.041
+      },
+      "bet365": {
+        "odd": 2.1,
+        "valor": -0.05
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1557822,
+      "data": "2026-12-15T19:45:00+00:00",
+      "liga": "SC3",
+      "jogo": "Spartans - Dumbarton",
+      "pressao": 29.5,
+      "prob_mais": 0.545,
+      "prob_mercado": 0.594,
+      "casas": 7,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Betfair",
+        "odd": 2.38,
+        "valor": 0.083
+      },
+      "marathonbet": {
+        "odd": 2.28,
+        "valor": 0.038
+      },
+      "bet365": {
+        "odd": 2.35,
+        "valor": 0.07
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1563782,
+      "data": "2026-12-15T19:45:00+00:00",
+      "liga": "E3",
+      "jogo": "Colchester - Port Vale",
+      "pressao": 32.3,
+      "prob_mais": 0.454,
+      "prob_mercado": 0.473,
+      "casas": 8,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.81,
+        "valor": -0.012
+      },
+      "marathonbet": {
+        "odd": 1.77,
+        "valor": -0.034
+      },
+      "bet365": {
+        "odd": 1.8,
+        "valor": -0.018
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1564321,
+      "data": "2026-12-15T19:45:00+00:00",
+      "liga": "E2",
+      "jogo": "Doncaster - Oxford United",
+      "pressao": 40.2,
+      "prob_mais": 0.618,
+      "prob_mercado": 0.564,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.7,
+        "valor": 0.051
+      },
+      "marathonbet": {
+        "odd": 1.61,
+        "valor": -0.005
+      },
+      "bet365": {
+        "odd": 1.67,
+        "valor": 0.032
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1564332,
+      "data": "2026-12-15T19:45:00+00:00",
+      "liga": "E2",
+      "jogo": "Barnsley - Milton Keynes Dons",
+      "pressao": 41.7,
+      "prob_mais": 0.702,
+      "prob_mercado": 0.634,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.5,
+        "valor": 0.053
+      },
+      "marathonbet": {
+        "odd": 1.42,
+        "valor": -0.003
+      },
+      "bet365": {
+        "odd": 1.48,
+        "valor": 0.039
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1564339,
+      "data": "2026-12-15T19:45:00+00:00",
+      "liga": "E2",
+      "jogo": "Peterborough - Notts County",
+      "pressao": 36.9,
+      "prob_mais": 0.53,
+      "prob_mercado": 0.505,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.93,
+        "valor": 0.022
+      },
+      "marathonbet": {
+        "odd": 1.86,
+        "valor": -0.015
+      },
+      "bet365": {
+        "odd": 1.85,
+        "valor": -0.02
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    }
+  ]
+}
