@@ -58,12 +58,18 @@
       "justo_at": "2026-12-14T02:15:17+00:00",
       "clv_api": -0.0935,
       "fecho_idade_min": 87,
-      "odd_fecho_ref": 2.427,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 2.356,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-14T16:03:20+00:00",
       "fecho_aproximado": false,
-      "clv": -0.0935
+      "clv": -0.0662,
+      "odd_fecho_api": 2.427,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0662,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "I1: Atalanta - Genoa",
+      "fecho_real_em": "2026-12-15T22:03:17.171Z"
     },
     {
       "market": "over25",
@@ -129,12 +135,18 @@
       "motivo_sombra": "Odd 2.05, na banda 1.90–2.10 sem valor: EV -7.0% na 1xBet a 2.04 contra o justo 2.194 (Pinnacle), abaixo de +2% (decisão do dono 09/11).",
       "clv_api": -0.0474,
       "fecho_idade_min": 37,
-      "odd_fecho_ref": 2.152,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 2.176,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-14T16:23:17+00:00",
       "fecho_aproximado": false,
-      "clv": -0.0474
+      "clv": -0.0578,
+      "odd_fecho_api": 2.152,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0578,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "G1: Kifisia - OFI Crete",
+      "fecho_real_em": "2026-12-15T22:03:17.172Z"
     }
   ],
   "accumulators": [
@@ -174,12 +186,18 @@
           "justo_at": "2026-12-14T02:15:18+00:00",
           "clv_api": 0.0085,
           "fecho_idade_min": 105,
-          "odd_fecho_ref": 1.418,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.432,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-14T18:00:12+00:00",
           "fecho_aproximado": false,
-          "clv": 0.0085
+          "clv": -0.0012,
+          "odd_fecho_api": 1.418,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": -0.0012,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "I1: Juventus - Monza",
+          "fecho_real_em": "2026-12-15T22:03:17.173Z"
         },
         {
           "sport": "football",
@@ -251,7 +269,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-14T16:23:17+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0385
+          "clv": -0.0385,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ]
     },
@@ -293,12 +312,18 @@
           "justo_at": "2026-12-14T02:15:18+00:00",
           "clv_api": 0.0085,
           "fecho_idade_min": 105,
-          "odd_fecho_ref": 1.418,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.432,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-14T18:00:12+00:00",
           "fecho_aproximado": false,
-          "clv": 0.0085
+          "clv": -0.0012,
+          "odd_fecho_api": 1.418,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": -0.0012,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "I1: Juventus - Monza",
+          "fecho_real_em": "2026-12-15T22:03:17.174Z"
         },
         {
           "sport": "football",
@@ -370,7 +395,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-14T16:23:17+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0385
+          "clv": -0.0385,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ]
     }
