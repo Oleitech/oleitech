@@ -1,0 +1,41 @@
+{
+  "gerado": "2026-12-16T07:01:50.117Z",
+  "aposta": false,
+  "modelo": {
+    "lambda": 0.2,
+    "phi": 0.5,
+    "limiar": 0.05,
+    "csv_ate": "2026-09-03"
+  },
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "sem_par": [],
+  "jogos": [
+    {
+      "fixture": 1593331,
+      "data": "2026-12-16T17:00:00+00:00",
+      "liga": "G1",
+      "jogo": "Atromitos - AEK Athens FC",
+      "pressao": 32.8,
+      "prob_mais": 0.603,
+      "prob_mercado": 0.554,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Betano",
+        "odd": 1.75,
+        "valor": 0.055
+      },
+      "marathonbet": {
+        "odd": 1.7,
+        "valor": 0.025
+      },
+      "bet365": {
+        "odd": 1.7,
+        "valor": 0.025
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    }
+  ]
+}
