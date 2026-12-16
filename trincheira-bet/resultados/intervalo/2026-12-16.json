@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-16",
+  "units": "stakes",
+  "alerts": [
+    {
+      "fixtureId": 1603109,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 14.5 cantos no jogo",
+      "match": "Al-Fayha vs Al-Nassr",
+      "league": "Pro League",
+      "elapsed": 45,
+      "score": "1-2",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 2,
+      "odds": 1.8,
+      "oddMinima": 1.8,
+      "precoAoVivo": false,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          9
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Já vão 10 cantos ao intervalo, 9 do Al-Nassr. Bastam mais 5 na 2ª parte, e o Al-Fayha, a perder 1-2, vai ter de ir para a frente. Só vale a pena a 1.80 ou mais.",
+      "confianca": 57,
+      "probImplicita": 0.556,
+      "oddAoVivoMercado": null,
+      "sentAt": 1797439886307,
+      "probModeloA": 0.577,
+      "pushA": 0,
+      "valorA": 0.0386,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.6479,
+      "golos2pB": 1.8937,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 2,
+      "finalAway": 4,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797445005386,
+      "pnlSombra": 0.4
+    }
+  ]
+}

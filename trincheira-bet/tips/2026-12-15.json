@@ -60,12 +60,18 @@
       "justo_at": "2026-12-15T04:10:09+00:00",
       "clv_api": -0.1306,
       "fecho_idade_min": 104,
-      "odd_fecho_ref": 2.703,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 2.965,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-15T18:01:08+00:00",
       "fecho_aproximado": false,
-      "clv": -0.1306
+      "clv": -0.2075,
+      "odd_fecho_api": 2.703,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.2075,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "SC3: Spartans - Dumbarton",
+      "fecho_real_em": "2026-12-16T22:03:57.733Z"
     }
   ],
   "accumulators": [
@@ -146,7 +152,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-15T18:01:09+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0546
+          "clv": -0.0546,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         },
         {
           "sport": "football",
@@ -181,7 +188,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-15T18:01:09+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0551
+          "clv": -0.0551,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ]
     },
@@ -264,7 +272,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-15T18:01:09+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0546
+          "clv": -0.0546,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         },
         {
           "sport": "football",
@@ -299,7 +308,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-15T18:01:09+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0551
+          "clv": -0.0551,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ]
     }
