@@ -1,15 +1,15 @@
 {
-  "atualizado": "2026-12-16T22:03:38.454Z",
+  "atualizado": "2026-12-17T07:21:17.014Z",
   "units": "stakes",
   "resumo": {
-    "escolhas": 37,
-    "liquidadas": 36,
-    "acertos": 24,
+    "escolhas": 38,
+    "liquidadas": 37,
+    "acertos": 25,
     "clvMedio": -0.0597,
     "nClv": 37,
     "comStake": 0,
     "pnl": 0,
-    "pnlSombra": 0.29,
+    "pnlSombra": 0.615,
     "live": {
       "escolhas": 0,
       "liquidadas": 0,
@@ -22,6 +22,24 @@
     }
   },
   "dias": [
+    {
+      "date": "2026-12-17",
+      "jogo": "Al Riyadh vs Al-Ittihad FC",
+      "liga": "Pro League",
+      "ko": "2026-12-17T14:45:00+00:00",
+      "odd": 1.59,
+      "oddJusta": 1.7,
+      "stake": 0,
+      "semValor": true,
+      "pVisitanteMarca": 0.9397,
+      "pCasaMarca": 0.7067,
+      "result": null,
+      "final": null,
+      "clv": null,
+      "pnl": 0,
+      "pnlSombra": null,
+      "live": []
+    },
     {
       "date": "2026-12-16",
       "jogo": "Al-Fateh vs Al Kholood",
@@ -51,11 +69,11 @@
       "semValor": true,
       "pVisitanteMarca": 0.8815,
       "pCasaMarca": 0.8634,
-      "result": null,
-      "final": null,
+      "result": "GREEN",
+      "final": "1-1",
       "clv": 0.021,
       "pnl": 0,
-      "pnlSombra": null,
+      "pnlSombra": 0.325,
       "live": []
     },
     {

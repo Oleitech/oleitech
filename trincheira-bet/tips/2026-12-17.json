@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T07:15:05Z",
+  "units": "stakes",
+  "notes": "Quinta de Liga Conferência, a última jornada da fase de liga, com quase toda a gente a jogar por alguma coisa, mais Taça de Portugal e Taça do Rei.\n\nSaiu uma tip só, e a meia stake: o CSKA a vencer o Thun. As duas precisam de ganhar para ficar nos 24, e o Thun está em queda, a sofrer dois golos e meio por jogo e com três derrotas seguidas fora. É também a mais arriscada do dia: as fontes não batem certo sobre o Sensi e o Thun marca em quase tudo, por isso o jogo pode partir-se. A odd é a justa, não há valor a mais.\n\nO Gent e o Midtjylland andaram perto, mas as baixas não se confirmam em duas fontes e não chegam ao piso. Ficam de fora.\n\nHá um curto a meia stake só com vitórias: Jablonec, Aarhus e Porto em Leiria, a 2.76.\n\nA múltipla da semana europeia não sai: só três pernas aguentaram a pesquisa e juntas não chegam à odd mínima, e não se força com pernas caras. O corvo também não sai.\n\nExposição do dia: 1 stake.",
+  "tips": [
+    {
+      "market": "favorites",
+      "marketLabel": "Vitória",
+      "pick": "CSKA Sofia vence",
+      "fixtureId": 1636400,
+      "home": {
+        "name": "CSKA Sofia",
+        "logo": "https://media.api-sports.io/football/teams/853.png"
+      },
+      "away": {
+        "name": "FC Thun",
+        "logo": "https://media.api-sports.io/football/teams/1012.png"
+      },
+      "match": "CSKA Sofia vs FC Thun",
+      "league": "Liga Conferência, 6.ª e última jornada da fase de liga",
+      "leagueId": 848,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/848.png",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "odds": 1.7,
+      "bookmaker": "1xBet",
+      "score": 76,
+      "stake": 0.5,
+      "context_depth": "partial",
+      "tese": "É uma final para os dois: o CSKA está em 26.º com 4 pontos, o Thun em 31.º com 3, e só quem ganhar tem hipótese de entrar nos 24. O CSKA ganhou três dos últimos cinco oficiais, incluindo em Kuopio na semana passada, e em casa ganhou 7 dos últimos 10. O Thun está a desfazer-se: perdeu os últimos três fora, sofre 2,5 golos por jogo nos últimos dez e só ficou sem sofrer num deles, e o treinador que o fez campeão foi-se embora para o Union Berlin. Três antevisões (SportsGambler, The Stats Zone e footballpredictions) dão vitória do CSKA. O que trava a confiança: as duas fontes de baixas não batem certo (o Sensi pode falhar por uma pancada) e o Thun marca em quase todos os jogos, por isso isto pode partir-se. O preço da 1xBet é o justo, sem valor a mais: vai a meia stake.",
+      "factors": [
+        "Classificação API, Liga Conferência 2026/27 (5 jogos cada): CSKA 26.º, 4 pts, 6-8; Thun 31.º, 3 pts, 5-10. Do 9.º ao 24.º vai ao play-off; as duas precisam de ganhar",
+        "Forma API, últimos 5 oficiais do CSKA: 4-0 fora Slavia (Taça, onze alternativo), 1-0 fora KuPS (Conferência), 1-0 Septemvri (liga), 1-2 Trabzonspor (Conferência), 3-3 fora Botev (liga) = 3V-1E-1D",
+        "Forma API, últimos 5 oficiais do Thun: 1-2 fora Lugano (liga), 2-3 Gent (Conferência), 3-3 Luzern (liga), 3-2 fora Yverdon (Taça), 2-0 St. Gallen (liga); antes 0-4 fora Ajax (Conferência). SportsGambler: perdeu os últimos 3 fora, 3V em 10 fora",
+        "footballpredictions, últimos 10 oficiais de todas as provas (a lista da API não tem amigáveis): CSKA 1,80 marcados e 0,90 sofridos por jogo, 60% sem sofrer, xG 2,11 e xGA 1,32; Thun 2,40 marcados e 2,50 sofridos, 10% sem sofrer, ambas marcam em 80%, xGA 1,90",
+        "SportsGambler: CSKA ganhou 7 dos últimos 10 em casa; estima 65-70% para o CSKA contra 60% implícito",
+        "Baixas, duas fontes consultadas (SportsGambler e footballpredictions; API /injuries sem registos). CSKA: SportsGambler sem baixas; footballpredictions dá o Sensi em dúvida (pancada em Kuopio) e ele ficou fora da convocatória da Taça a 14/12 (API lineups). Discordante, daí o partial. Thun: SportsGambler dá Steffen (GR), Käit, Christoffersson, Dähler, Bamert e Balaruban fora; footballpredictions dá o Roth lesionado e conta com o Käit. Discordante; a 13/12 a baliza foi do Spycher (API lineups)",
+        "Treinador: o Thun perdeu o Lustrinelli para o Union Berlin a meio da época (The Stats Zone); está em 8.º na liga suíça",
+        "H2H: primeiro encontro oficial (API /headtohead vazio)",
+        "Preço: 1xBet 1.70, Pinnacle 1.65, Bet365 1.67, Marathonbet 1.64; a API (predictions) aconselha CSKA ou empate",
+        "Padrões ao intervalo: indisponíveis (lacuna conhecida)"
+      ],
+      "sources": [
+        "API-Football: /fixtures?team=853|1012&last=8, /fixtures/headtohead 853-1012 (vazio), /injuries?fixture=1636400 (vazio), /predictions, /standings 848/2026, /fixtures/lineups 1648216 e 1555443, /odds todas as casas",
+        "SportsGambler: cska-sofia-vs-thun-prediction-lineups-odds-2026-12-17 (baixas, forma casa/fora, pick CSKA vence)",
+        "footballpredictions.com: cska-sofia-vs-thun-prediction-17-12-2026 (baixas, onzes prováveis, médias dos últimos 10, prognóstico 2-1)",
+        "The Stats Zone: cska-sofia-vs-thun-preview-prediction-2026-27 (saída do treinador do Thun, pick CSKA vence)",
+        "Pesquisa aberta em búlgaro (bet365 news BG): sem baixas do CSKA noticiadas; Sensi sem confirmação"
+      ],
+      "odd_nossa": 1.7,
+      "justo_gravado_em": "2026-12-17T07:15:07.727Z",
+      "odd_justa_ref": 1.692,
+      "prob_justa": 0.5909,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:home",
+      "ev_justo": 0.0045,
+      "justo_at": "2026-12-17T04:06:15+00:00"
+    }
+  ],
+  "sombra": [
+    {
+      "market": "favorites",
+      "marketLabel": "Vitória",
+      "pick": "Gent vence",
+      "fixtureId": 1636413,
+      "home": {
+        "name": "Gent",
+        "logo": "https://media.api-sports.io/football/teams/631.png"
+      },
+      "away": {
+        "name": "Brann",
+        "logo": "https://media.api-sports.io/football/teams/319.png"
+      },
+      "match": "Gent vs Brann",
+      "league": "Liga Conferência, 6.ª e última jornada da fase de liga",
+      "leagueId": 848,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/848.png",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "odds": 1.74,
+      "bookmaker": "1xBet",
+      "score": 70,
+      "stake": 0,
+      "stake_proposta": 0.5,
+      "shadow": true,
+      "context_depth": "partial",
+      "motivo_sombra": "Score 70, abaixo do piso de 75 (decisão do dono 04/10); baixas do Gent discordantes entre as duas fontes.",
+      "tese": "O Gent em casa é outra equipa (2,00 pontos por jogo nos últimos quatro em casa, 0,75 golos sofridos) e o Brann chega sem Tronstad, Kjartansson e Sørensen e com a época norueguesa acabada. Mas o Gent ganhou só um dos últimos cinco oficiais, as baixas do Gent não batem certo entre as fontes e a odd está abaixo do justo.",
+      "factors": [
+        "Forma API, últimos 5 oficiais do Gent: 2-2 St. Truiden, 3-2 fora Thun, 1-3 fora Union, 1-1 Crvena Zvezda, 0-1 fora Beveren = 1V-2E-2D",
+        "footballpredictions, últimos 10 oficiais: Gent em casa (n=4) 2,00 pts/jogo, 2,00 marcados e 0,75 sofridos; Brann fora (n=5) 1,60 pts/jogo, 2,20 marcados e 1,80 sofridos",
+        "Baixas do Brann concordantes (SportsGambler e footballpredictions): Tronstad, Kjartansson, Sørensen, Pedersen; Knudsen e Torsvik em dúvida; footballpredictions junta Boakye, Opsahl e o Lægreid castigado",
+        "Baixas do Gent discordantes: SportsGambler dá De Vlieger, Burgess e Ngom; footballpredictions diz sem baixas",
+        "Classificação API: Gent 18.º (8 pts), Brann 9.º (10 pts); primeiro encontro oficial",
+        "Preço: 1xBet 1.74, Pinnacle 1.75; SportsGambler e footballpredictions dão Gent; The Stats Zone dá Gent ou empate e menos de 3.5"
+      ],
+      "sources": [
+        "API-Football: /fixtures?team=631|319&last=8, /headtohead (vazio), /injuries (vazio), /standings 848, /odds",
+        "SportsGambler: gent-vs-brann-prediction-lineups-odds-2026-12-17",
+        "footballpredictions.com: gent-vs-brann-prediction-17-12-2026",
+        "The Stats Zone: gent-vs-brann-preview-prediction-2026-27"
+      ],
+      "odd_nossa": 1.74,
+      "justo_gravado_em": "2026-12-17T07:15:07.731Z",
+      "odd_justa_ref": 1.794,
+      "prob_justa": 0.5573,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:home",
+      "ev_justo": -0.0302,
+      "justo_at": "2026-12-17T04:06:15+00:00"
+    },
+    {
+      "market": "favorites",
+      "marketLabel": "Vitória",
+      "pick": "FC Midtjylland vence",
+      "fixtureId": 1636450,
+      "home": {
+        "name": "FC Midtjylland",
+        "logo": "https://media.api-sports.io/football/teams/397.png"
+      },
+      "away": {
+        "name": "HNK Hajduk Split",
+        "logo": "https://media.api-sports.io/football/teams/608.png"
+      },
+      "match": "FC Midtjylland vs HNK Hajduk Split",
+      "league": "Liga Conferência, 6.ª e última jornada da fase de liga",
+      "leagueId": 848,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/848.png",
+      "kickoff": "2026-12-17T20:00:00Z",
+      "odds": 1.59,
+      "bookmaker": "1xBet",
+      "score": 70,
+      "stake": 0,
+      "stake_proposta": 0.5,
+      "shadow": true,
+      "context_depth": "partial",
+      "motivo_sombra": "Score 70, abaixo do piso de 75; baixas sem duas fontes concordantes nas duas equipas.",
+      "tese": "O Midtjylland ganhou cinco dos últimos seis oficiais, dois deles ao Copenhaga sem sofrer, e o Hajduk perdeu 0-2 com o Rijeka e 0-4 na Dinamarca e pode rodar por ter jogo da liga logo a seguir. Só que em casa o Midtjylland sofre muito (2,25 golos por jogo nos últimos quatro) e as baixas não se confirmam em duas fontes.",
+      "factors": [
+        "Forma API, últimos 5 oficiais do Midtjylland: 3-0 Copenhaga (Taça), 4-0 fora Lincoln (Conferência), 3-1 Silkeborg, 2-0 fora Copenhaga (Taça), 0-0 fora Copenhaga = 4V-1E",
+        "Forma API, últimos 5 oficiais do Hajduk: 0-2 Rijeka, 0-4 fora Nordsjaelland (Conferência), 4-0 fora Slavonija (Taça, escalão abaixo), 4-1 Rudes, 0-2 St. Truiden (Conferência); o 1-1 com o Hamburgo foi amigável e fica de fora",
+        "footballpredictions, últimos 10 oficiais: Midtjylland em casa (n=4) 1,75 pts/jogo e 2,25 sofridos; fora (n=6) 2,67 pts/jogo. Hajduk fora (n=5) 2,00 pts/jogo e 0,60 sofridos",
+        "Baixas discordantes: footballpredictions dá Bakker, Castillo, Brumado e Martinez fora no Midtjylland e o Hadzikadunic suspenso no Hajduk; Starting11 não lista baixas",
+        "Classificação API: Midtjylland 21.º (7 pts), Hajduk 22.º (6 pts); primeiro encontro oficial; FootyStats descartado (amostras sem competição declarada)",
+        "Preço: 1xBet 1.59, Pinnacle 1.55"
+      ],
+      "sources": [
+        "API-Football: /fixtures?team=397|608&last=8, /headtohead (vazio), /injuries (vazio), /standings 848, /odds",
+        "footballpredictions.com: midtjylland-vs-hajduk-split-prediction-17-12-2026",
+        "Starting11: fc-midtjylland-vs-hnk-hajduk-split",
+        "FootyStats: fc-midtjylland-vs-hnk-hajduk-split-h2h-stats (descartado: sem competição/amostra declaradas)"
+      ],
+      "odd_nossa": 1.59,
+      "justo_gravado_em": "2026-12-17T07:15:07.733Z",
+      "odd_justa_ref": 1.586,
+      "prob_justa": 0.6304,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:home",
+      "ev_justo": 0.0023,
+      "justo_at": "2026-12-17T04:06:15+00:00"
+    }
+  ],
+  "accumulators": [
+    {
+      "label": "curto",
+      "combined_odds": 2.76,
+      "score": 65,
+      "stake": 0.5,
+      "bookmaker": "1xBet",
+      "notes": "Três vitórias, de duas provas (Liga Conferência e Taça de Portugal), tudo na 1xBet: 1.43 x 1.52 x 1.27 = 2.76. Jablonec e Aarhus são primeiros encontros europeus (o H2H não trava); o Porto ganhou os quatro jogos que há com o Leiria.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1636432,
+          "match": "FK Jablonec vs FC Iberia 1999",
+          "league": "Liga Conferência, 6.ª jornada",
+          "leagueId": 848,
+          "pick": "FK Jablonec vence",
+          "odds": 1.43,
+          "kickoff": "2026-12-17T20:00:00Z",
+          "excepcao_primeiro_encontro": true,
+          "factors": [
+            "H2H: primeiro encontro oficial (API vazio); excepção do primeiro encontro europeu",
+            "Forma API, últimos 5 oficiais do Jablonec: 0-2 fora Trabzonspor (Conferência), 2-1 fora Slovácko, 1-0 Pardubice, 2-0 Lugano (Conferência), 1-3 fora Artis = 3/5 vitórias",
+            "Forma API do Iberia, últimos 5 oficiais: 0-1 Crvena Zvezda (Conferência), 0-3 Rustavi, 0-0 Dinamo Batumi, 1-0 Getafe (Conferência), 1-0 fora Samgurali; 1 golo nos últimos 4",
+            "Sem red flag: API /injuries sem registos e nenhuma antevisão com notícias de equipa (perna de curto, o B1 não exige pesquisa completa)",
+            "Contexto: Jablonec 23.º (5 pts), Iberia 27.º (4 pts), os dois a jogar pelos 24",
+            "Preço: 1xBet 1.43, Pinnacle 1.43"
+          ],
+          "odd_nossa": 1.43,
+          "justo_gravado_em": "2026-12-17T07:15:07.735Z",
+          "odd_justa_ref": 1.461,
+          "prob_justa": 0.6844,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0214,
+          "justo_at": "2026-12-17T04:06:15+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1636427,
+          "match": "Inter Club d'Escaldes vs Aarhus",
+          "league": "Liga Conferência, 6.ª jornada",
+          "leagueId": 848,
+          "pick": "Aarhus vence",
+          "odds": 1.52,
+          "kickoff": "2026-12-17T20:00:00Z",
+          "excepcao_primeiro_encontro": true,
+          "factors": [
+            "H2H: primeiro encontro oficial (API vazio); excepção do primeiro encontro europeu",
+            "Forma API, últimos 5 oficiais do Aarhus: 4-0 Brabrand (Taça), 1-0 Twente (Conferência), 2-2 Randers, 2-2 fora Brabrand (Taça), 3-0 fora Silkeborg = 3/5 vitórias, sem perder há 7",
+            "Forma API do Escaldes, últimos 5 oficiais: 3-1 fora Carroi, 1-4 fora Getafe (Conferência), 0-2 Santa Coloma, 1-1 Casa de Portugal, 2-0 Copenhaga (Conferência)",
+            "Baixas: Tingager fora até ao fim do ano (footballpredictions e Flashscore); Serra e Yakob só no footballpredictions",
+            "Contexto: Aarhus 14.º (8 pts), Escaldes 32.º (3 pts); footballpredictions dá 0-2",
+            "Preço: 1xBet 1.52, Pinnacle 1.52"
+          ],
+          "odd_nossa": 1.52,
+          "justo_gravado_em": "2026-12-17T07:15:07.736Z",
+          "odd_justa_ref": 1.553,
+          "prob_justa": 0.6438,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.0215,
+          "justo_at": "2026-12-17T04:06:15+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1651282,
+          "match": "União de Leiria vs FC Porto",
+          "league": "Taça de Portugal, oitavos de final",
+          "leagueId": 96,
+          "pick": "FC Porto vence",
+          "odds": 1.27,
+          "kickoff": "2026-12-17T19:00:00Z",
+          "factors": [
+            "H2H oficial (API, Primeira Liga), do lado do Porto: 4-0 (02/2012), 5-2 fora (09/2011), 2-0 fora (03/2011), 5-1 (10/2010) = 4/4 vitórias (só há quatro encontros)",
+            "Forma API, últimos 5 oficiais do Porto: 3-2 Estrela, 2-1 fora Liverpool (Champions), 2-2 fora Santa Clara, 2-0 Sporting, 1-0 fora Feyenoord (Champions) = 4/5 vitórias",
+            "Forma API do Leiria (Liga 2), últimos 5 oficiais: 0-0 fora Feirense, 2-4 Chaves, 1-1 Sporting B, 0-1 fora Farense, 4-2 Leça (Taça) = 1 vitória",
+            "Sem red flag conhecida; pode haver rotação de Taça (o preço já a conta)",
+            "Preço: 1xBet 1.27, Pinnacle 1.26"
+          ],
+          "odd_nossa": 1.27,
+          "justo_gravado_em": "2026-12-17T07:15:07.737Z",
+          "odd_justa_ref": 1.291,
+          "prob_justa": 0.7748,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.016,
+          "justo_at": "2026-12-17T04:17:18+00:00"
+        }
+      ]
+    },
+    {
+      "label": "curto-vence",
+      "combined_odds": 2.76,
+      "score": 65,
+      "stake": 0,
+      "shadow": true,
+      "igual_ao_real": true,
+      "bookmaker": "1xBet",
+      "notes": "Igual ao curto: as três pernas já são vitórias secas, não há nada para trocar.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1636432,
+          "match": "FK Jablonec vs FC Iberia 1999",
+          "league": "Liga Conferência, 6.ª jornada",
+          "leagueId": 848,
+          "pick": "FK Jablonec vence",
+          "odds": 1.43,
+          "kickoff": "2026-12-17T20:00:00Z",
+          "excepcao_primeiro_encontro": true,
+          "factors": [
+            "H2H: primeiro encontro oficial (API vazio); excepção do primeiro encontro europeu",
+            "Forma API, últimos 5 oficiais do Jablonec: 0-2 fora Trabzonspor (Conferência), 2-1 fora Slovácko, 1-0 Pardubice, 2-0 Lugano (Conferência), 1-3 fora Artis = 3/5 vitórias",
+            "Forma API do Iberia, últimos 5 oficiais: 0-1 Crvena Zvezda (Conferência), 0-3 Rustavi, 0-0 Dinamo Batumi, 1-0 Getafe (Conferência), 1-0 fora Samgurali; 1 golo nos últimos 4",
+            "Sem red flag: API /injuries sem registos e nenhuma antevisão com notícias de equipa (perna de curto, o B1 não exige pesquisa completa)",
+            "Contexto: Jablonec 23.º (5 pts), Iberia 27.º (4 pts), os dois a jogar pelos 24",
+            "Preço: 1xBet 1.43, Pinnacle 1.43"
+          ],
+          "odd_nossa": 1.43,
+          "justo_gravado_em": "2026-12-17T07:15:07.737Z",
+          "odd_justa_ref": 1.461,
+          "prob_justa": 0.6844,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0214,
+          "justo_at": "2026-12-17T04:06:15+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1636427,
+          "match": "Inter Club d'Escaldes vs Aarhus",
+          "league": "Liga Conferência, 6.ª jornada",
+          "leagueId": 848,
+          "pick": "Aarhus vence",
+          "odds": 1.52,
+          "kickoff": "2026-12-17T20:00:00Z",
+          "excepcao_primeiro_encontro": true,
+          "factors": [
+            "H2H: primeiro encontro oficial (API vazio); excepção do primeiro encontro europeu",
+            "Forma API, últimos 5 oficiais do Aarhus: 4-0 Brabrand (Taça), 1-0 Twente (Conferência), 2-2 Randers, 2-2 fora Brabrand (Taça), 3-0 fora Silkeborg = 3/5 vitórias, sem perder há 7",
+            "Forma API do Escaldes, últimos 5 oficiais: 3-1 fora Carroi, 1-4 fora Getafe (Conferência), 0-2 Santa Coloma, 1-1 Casa de Portugal, 2-0 Copenhaga (Conferência)",
+            "Baixas: Tingager fora até ao fim do ano (footballpredictions e Flashscore); Serra e Yakob só no footballpredictions",
+            "Contexto: Aarhus 14.º (8 pts), Escaldes 32.º (3 pts); footballpredictions dá 0-2",
+            "Preço: 1xBet 1.52, Pinnacle 1.52"
+          ],
+          "odd_nossa": 1.52,
+          "justo_gravado_em": "2026-12-17T07:15:07.737Z",
+          "odd_justa_ref": 1.553,
+          "prob_justa": 0.6438,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.0215,
+          "justo_at": "2026-12-17T04:06:15+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1651282,
+          "match": "União de Leiria vs FC Porto",
+          "league": "Taça de Portugal, oitavos de final",
+          "leagueId": 96,
+          "pick": "FC Porto vence",
+          "odds": 1.27,
+          "kickoff": "2026-12-17T19:00:00Z",
+          "factors": [
+            "H2H oficial (API, Primeira Liga), do lado do Porto: 4-0 (02/2012), 5-2 fora (09/2011), 2-0 fora (03/2011), 5-1 (10/2010) = 4/4 vitórias (só há quatro encontros)",
+            "Forma API, últimos 5 oficiais do Porto: 3-2 Estrela, 2-1 fora Liverpool (Champions), 2-2 fora Santa Clara, 2-0 Sporting, 1-0 fora Feyenoord (Champions) = 4/5 vitórias",
+            "Forma API do Leiria (Liga 2), últimos 5 oficiais: 0-0 fora Feirense, 2-4 Chaves, 1-1 Sporting B, 0-1 fora Farense, 4-2 Leça (Taça) = 1 vitória",
+            "Sem red flag conhecida; pode haver rotação de Taça (o preço já a conta)",
+            "Preço: 1xBet 1.27, Pinnacle 1.26"
+          ],
+          "odd_nossa": 1.27,
+          "justo_gravado_em": "2026-12-17T07:15:07.737Z",
+          "odd_justa_ref": 1.291,
+          "prob_justa": 0.7748,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.016,
+          "justo_at": "2026-12-17T04:17:18+00:00"
+        }
+      ]
+    }
+  ],
+  "multipla_jornada": {
+    "jornada_id": "uefa-2026-12-17",
+    "motivo": "nenhuma combinação de 3 a 5 pernas elegíveis cai entre 4 e 6.5 (3 pernas, odds 1.7, 1.45, 1.52)",
+    "decidido_em": "2026-12-17T07:15:11.435Z"
+  }
+}
