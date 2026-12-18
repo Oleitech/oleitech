@@ -1,0 +1,1265 @@
+{
+  "date": "2026-12-18",
+  "units": "stakes",
+  "curated_tips": {
+    "tips": [],
+    "accumulators": [
+      {
+        "label": "curto",
+        "combined_odds": 2.79,
+        "score": 65,
+        "stake": 0.5,
+        "bookmaker": "1xBet",
+        "notes": "Três provas diferentes, tudo na 1xBet: 1.41 x 1.30 x 1.52 = 2.79. Uma só perna de ambas marcam. Não houve perna de vitória que passasse o filtro hoje (Fenerbahçe e Waalwijk com o rival em boa forma, Inter e Bayern com duas vitórias em cinco).",
+        "selections": [
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "score": 65,
+            "fixtureId": 1550241,
+            "match": "Frosinone vs Lazio",
+            "league": "Serie A (Itália), 16.ª jornada",
+            "leagueId": 135,
+            "pick": "Lazio ou empate (dupla hipótese X2)",
+            "odds": 1.41,
+            "kickoff": "2026-12-18T17:30:00Z",
+            "factors": [
+              "H2H API, oficiais: a Lazio ganhou os quatro últimos (3-2 fora 2024, 3-1 2023, 1-0 fora 2019, 1-0 2018); os de 2024 e 2026 em Frosinone foram particulares e não contam = 4/4",
+              "Forma API, últimos 5 da Lazio (Serie A): 2-1 Roma, 2-2 Atalanta, 2-1 fora Torino, 3-0 Lecce, 1-1 fora Napoli = 5/5 sem perder",
+              "SportsGambler: Lazio 8V-2E nos últimos 10 da liga, 0,8 sofridos fora",
+              "Red flag vista e aceite: o Frosinone é forte em casa (4-4 Inter, 3-0 Parma, 2-0 Torino, 5-1 Lecce) e a Lazio perde o Rovella (vermelho, SportsGambler) e o Tavares; nada que tire a perna",
+              "Preço: 1xBet 1.41, Marathonbet 1.40"
+            ],
+            "odd_nossa": 1.41,
+            "justo_gravado_em": "2026-12-18T07:15:35.807Z",
+            "odd_justa_ref": 1.422,
+            "prob_justa": 0.7032,
+            "fonte_justa": "Pinnacle 1X2",
+            "mercado_ref": "1:Draw/Away",
+            "ev_justo": -0.0084,
+            "justo_at": "2026-12-18T06:00:20+00:00",
+            "clv_api": -0.0035,
+            "fecho_idade_min": 84,
+            "odd_fecho_ref": 1.415,
+            "fonte_fecho": "Pinnacle 1X2",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T16:06:21+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0035,
+            "result": "GREEN",
+            "final_score": "2-6"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "score": 65,
+            "fixtureId": 1563345,
+            "match": "West Brom vs Sheffield Utd",
+            "league": "Championship (Inglaterra), 22.ª jornada",
+            "leagueId": 40,
+            "pick": "Mais de 1.5 golos",
+            "odds": 1.3,
+            "kickoff": "2026-12-18T20:00:00Z",
+            "factors": [
+              "H2H API, Championship: 1-1, 2-0, 1-1, 2-2, 2-0, 0-2 = mais de 1.5 em 6/6",
+              "Forma API, últimos 5 do Sheffield United: 3-0 Burnley, 2-2 fora Millwall, 1-1 West Ham, 1-1 fora QPR, 1-1 Southampton = mais de 1.5 em 5/5",
+              "Forma API, últimos 5 do West Brom: 0-1 fora Stoke, 1-1 Cardiff, 2-0 fora Portsmouth, 1-0 Bristol City, 3-1 fora Bolton = mais de 1.5 em 3/5",
+              "SportsGambler (últimos 10 da liga): West Brom 1,7 marcados e 0,8 sofridos; Sheffield 1,8 marcados e 1,0 sofridos. Baixas dos dois lados (Collyer, Price, Diakité; Chong, Doherty, Seriki), nenhuma de avançado titular",
+              "Preço: 1xBet 1.30, Marathonbet 1.30"
+            ],
+            "odd_nossa": 1.3,
+            "justo_gravado_em": "2026-12-18T07:15:35.809Z",
+            "odd_justa_ref": 1.382,
+            "prob_justa": 0.7234,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "5:over 1.5",
+            "ev_justo": -0.0596,
+            "justo_at": "2026-12-18T02:32:20+00:00",
+            "clv_api": -0.0734,
+            "fecho_idade_min": 120,
+            "odd_fecho_ref": 1.403,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T18:00:21+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0734,
+            "result": "GREEN",
+            "final_score": "2-0"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "score": 65,
+            "fixtureId": 1653662,
+            "match": "Nice vs Toulouse",
+            "league": "Taça de França, 32 avos de final",
+            "leagueId": 66,
+            "pick": "Ambas marcam: Sim",
+            "odds": 1.52,
+            "kickoff": "2026-12-18T17:00:00Z",
+            "factors": [
+              "H2H API, Ligue 1: 5-1, 0-1, 1-1, 1-1, 2-1 = ambas marcam em 4/5",
+              "Forma API, últimos 5 do Nice (Ligue 1): 1-2 Lens, 0-1 fora Marseille, 4-1 Troyes, 2-3 PSG, 2-0 fora Angers = 3/5",
+              "Forma API, últimos 5 do Toulouse (Ligue 1): 1-1 fora Auxerre, 0-2 PSG, 3-2 Rennes, 1-1 fora Lens, 3-1 Strasbourg = 4/5",
+              "SportsGambler (últimos 10, liga e Taça): ambas marcam em 8/10 do Nice em casa e 7/10 do Toulouse fora",
+              "Risco: jogo de taça, sem onzes prováveis publicados; pode haver poupanças",
+              "Preço: 1xBet 1.52"
+            ],
+            "odd_nossa": 1.52,
+            "justo_gravado_em": "2026-12-18T07:15:35.810Z",
+            "odd_justa_ref": 1.606,
+            "prob_justa": 0.6228,
+            "fonte_justa": "mediana 5 casas",
+            "mercado_ref": "8:yes",
+            "ev_justo": -0.0534,
+            "justo_at": "2026-12-18T01:16:16+00:00",
+            "clv_api": -0.044,
+            "fecho_idade_min": 203,
+            "odd_fecho_ref": 1.59,
+            "fonte_fecho": "mediana 5 casas",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T13:37:14+00:00",
+            "fecho_aproximado": true,
+            "clv": -0.044,
+            "result": "GREEN",
+            "final_score": "3-1"
+          }
+        ],
+        "result": "GREEN",
+        "hit": true,
+        "return": 1.4,
+        "pnl": 0.9
+      },
+      {
+        "label": "curto",
+        "combined_odds": 2.58,
+        "score": 65,
+        "stake": 0.5,
+        "bookmaker": "1xBet",
+        "notes": "Três provas diferentes, tudo na 1xBet: 1.48 x 1.33 x 1.31 = 2.58. Uma só perna de ambas marcam. Nenhuma perna repete o primeiro curto.",
+        "selections": [
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "score": 65,
+            "fixtureId": 1584122,
+            "match": "FC Viktoria Köln vs Waldhof Mannheim",
+            "league": "3. Liga (Alemanha), 18.ª jornada",
+            "leagueId": 80,
+            "pick": "Ambas marcam: Sim",
+            "odds": 1.48,
+            "kickoff": "2026-12-18T18:00:00Z",
+            "factors": [
+              "H2H API, 3. Liga: 1-3, 2-0, 1-0, 1-2, 2-2 = ambas marcam em 3/5",
+              "Forma API, últimos 5 do Viktoria Köln (3. Liga): 1-0 Düsseldorf, 4-1 fora Würzburg, 4-1 Fortuna Köln, 6-1 fora Havelse, 5-3 Saarbrücken = 4/5",
+              "Forma API, últimos 5 do Mannheim (3. Liga): 1-0 Regensburg, 1-3 fora Duisburg, 1-1 Stuttgart II, 0-3 fora Aachen, 2-1 Fortuna Köln = 3/5",
+              "Sem red flag: API /injuries sem registos (perna de curto, o B1 não exige pesquisa completa)",
+              "Preço: 1xBet 1.48"
+            ],
+            "odd_nossa": 1.48,
+            "justo_gravado_em": "2026-12-18T07:15:35.812Z",
+            "odd_justa_ref": 1.563,
+            "prob_justa": 0.6398,
+            "fonte_justa": "mediana 5 casas",
+            "mercado_ref": "8:yes",
+            "ev_justo": -0.0532,
+            "justo_at": "2026-12-18T04:25:14+00:00",
+            "clv_api": -0.0531,
+            "fecho_idade_min": 78,
+            "odd_fecho_ref": 1.563,
+            "fonte_fecho": "mediana 5 casas",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T16:42:17+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0531,
+            "result": "RED",
+            "final_score": "1-0"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "score": 65,
+            "fixtureId": 1653653,
+            "match": "Clermont Foot vs RED Star FC 93",
+            "league": "Taça de França, 32 avos de final",
+            "leagueId": 66,
+            "pick": "Mais de 1.5 golos",
+            "odds": 1.33,
+            "kickoff": "2026-12-18T19:45:00Z",
+            "factors": [
+              "H2H API, Ligue 2: 2-3, 0-1, 2-2, 1-1, 1-1 = mais de 1.5 em 4/5",
+              "Forma API, últimos 5 oficiais do Clermont: 1-1 fora Nancy, 0-3 Metz, 2-0 fora Montluçon (Taça), 2-4 fora Annecy, 5-0 fora Vendée Fontenay (Taça) = 5/5",
+              "Forma API, últimos 5 oficiais do Red Star: 1-0 Grenoble, 2-3 fora Dunkerque, 1-0 fora Tremblay (Taça), 2-1 Pau, 2-0 fora Gobelins (Taça) = 3/5",
+              "Sem red flag conhecida (API /injuries sem registos); jogo de taça entre duas equipas da Ligue 2",
+              "Preço: 1xBet 1.33"
+            ],
+            "odd_nossa": 1.33,
+            "justo_gravado_em": "2026-12-18T07:15:35.814Z",
+            "odd_justa_ref": 1.349,
+            "prob_justa": 0.7415,
+            "fonte_justa": "mediana 4 casas",
+            "mercado_ref": "5:over 1.5",
+            "ev_justo": -0.0138,
+            "justo_at": "2026-12-18T06:00:20+00:00",
+            "clv_api": -0.0264,
+            "fecho_idade_min": 97,
+            "odd_fecho_ref": 1.366,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T18:08:14+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0264,
+            "result": "GREEN",
+            "final_score": "6-1"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "score": 65,
+            "fixtureId": 1556919,
+            "match": "Queen's Park vs Raith Rovers",
+            "league": "Championship (Escócia), 19.ª jornada",
+            "leagueId": 180,
+            "pick": "Mais de 1.5 golos",
+            "odds": 1.31,
+            "kickoff": "2026-12-18T19:30:00Z",
+            "factors": [
+              "H2H API, oficiais: 2-0, 1-2, 0-2, 1-1 (Challenge Cup), 4-1 = mais de 1.5 em 5/5",
+              "Forma API, últimos 5 oficiais do Queen's Park: 0-3 fora Inverness, 1-3 Arbroath, 4-1 Spartans (Taça), 3-3 fora Clydebank, 1-4 Livingston = 5/5",
+              "Forma API, últimos 5 oficiais do Raith: 2-3 Morton, 1-3 fora Livingston, 3-0 fora Troon (Taça), 0-2 Partick, 1-3 fora Ayr = 5/5",
+              "Sem red flag: API /injuries sem registos",
+              "Preço: 1xBet 1.31"
+            ],
+            "odd_nossa": 1.31,
+            "justo_gravado_em": "2026-12-18T07:15:35.815Z",
+            "odd_justa_ref": 1.404,
+            "prob_justa": 0.7122,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "5:over 1.5",
+            "ev_justo": -0.0671,
+            "justo_at": "2026-12-18T04:10:17+00:00",
+            "clv_api": -0.0493,
+            "fecho_idade_min": 90,
+            "odd_fecho_ref": 1.378,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T18:00:21+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0493,
+            "result": "GREEN",
+            "final_score": "1-1"
+          }
+        ],
+        "result": "RED",
+        "hit": false,
+        "return": 0,
+        "pnl": -0.5
+      }
+    ],
+    "sombra": [
+      {
+        "market": "favorites",
+        "marketLabel": "Vitória",
+        "pick": "Holstein Kiel vence",
+        "fixtureId": 1576270,
+        "home": {
+          "name": "Energie Cottbus",
+          "logo": "https://media.api-sports.io/football/teams/1320.png"
+        },
+        "away": {
+          "name": "Holstein Kiel",
+          "logo": "https://media.api-sports.io/football/teams/191.png"
+        },
+        "match": "Energie Cottbus vs Holstein Kiel",
+        "league": "2. Bundesliga (Alemanha), 16.ª jornada",
+        "leagueId": 79,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/79.png",
+        "kickoff": "2026-12-18T17:30:00Z",
+        "odds": 1.92,
+        "bookmaker": "1xBet",
+        "score": 70,
+        "stake": 0,
+        "shadow": true,
+        "context_depth": "partial",
+        "motivo_sombra": "Score 70, abaixo do piso de 75. A forma recente é boa (quatro vitórias nos últimos cinco oficiais), mas fora de casa o Kiel ganhou só 3 dos últimos 10 e as fontes de baixas não batem certo. E a odd de 1.92 está na banda 1.90–2.10 com a 1xBet abaixo do justo da Pinnacle.",
+        "tese": "O Kiel chega lançado: ganhou ao Hannover por 4-0, em Karlsruhe, ao Köln na Taça e ao Kaiserslautern, e o Cottbus só ganhou um dos últimos cinco e sofre quase dois por jogo. O que trava é o Kiel fora de casa: 3 vitórias em 10 e uma série de derrotas fora antes de Karlsruhe, segundo o Forebet. Com o preço da 1xBet abaixo do justo, não há margem para o risco.",
+        "factors": [
+          "Forma API, últimos 5 oficiais do Kiel (sem o particular com o Odense): 4-0 Hannover, 1-0 fora Karlsruhe, 5-2 Köln (Taça), 3-0 Kaiserslautern, 0-3 fora Wolfsburg = 4V-1D",
+          "Forma API, últimos 5 do Cottbus (2. Bundesliga): 0-3 fora Dresden, 2-1 Osnabrück, 1-2 fora Magdeburg, 0-4 Hertha, 0-0 fora Braunschweig = 1V-1E-3D",
+          "SportsGambler, últimos 10 da liga: Cottbus 1V-4E-5D, 0,8 marcados e 1,8 sofridos; Kiel fora 3V-1E-6D, 0,70 marcados e 1,30 sofridos",
+          "FootyStats (Cottbus, 7 jogos da época): xG 1,78 e xGA 1,85 por jogo, ambas marcam em 71%, 14% sem sofrer",
+          "H2H API (oficiais): 5 jogos de 2011 a 2016 (3. Liga e Taça), 3 vitórias do Kiel; antigos, pouco peso",
+          "Baixas, duas fontes: API /injuries sem registos; SportsGambler dá Copado e Guwara (Cottbus) e Roslyng (Kiel). Discordantes, daí o partial",
+          "Preço: 1xBet 1.92, Pinnacle 1.90 (justo ~1.94), Bet365 1.90; SportsGambler aposta Kiel vence, a API aconselha empate ou Kiel",
+          "Padrões ao intervalo: indisponíveis (lacuna conhecida)"
+        ],
+        "sources": [
+          "API-Football: /fixtures?team=1320|191&last=8, /fixtures/headtohead 1320-191, /injuries?fixture=1576270 (vazio), /predictions, /odds todas as casas",
+          "SportsGambler: energie-cottbus-vs-holstein-kiel-prediction-lineups-odds-2026-12-18 (baixas, onzes prováveis, forma casa/fora, pick Kiel vence)",
+          "FootyStats e Forebet (pesquisa restrita aos três domínios): splits do Cottbus e série fora do Kiel"
+        ],
+        "odd_nossa": 1.92,
+        "justo_gravado_em": "2026-12-18T07:15:35.788Z",
+        "odd_justa_ref": 1.944,
+        "prob_justa": 0.5143,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "1:away",
+        "ev_justo": -0.0125,
+        "justo_at": "2026-12-18T04:21:16+00:00",
+        "clv_api": 0.0762,
+        "fecho_idade_min": 55,
+        "odd_fecho_ref": 1.784,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-18T16:35:16+00:00",
+        "fecho_aproximado": false,
+        "clv": 0.0762,
+        "result": "RED",
+        "final_score": "1-0",
+        "hit": false,
+        "return": 0,
+        "pnl": 0,
+        "note": "Final 1-0."
+      },
+      {
+        "market": "over25",
+        "marketLabel": "Mais/menos 2.5 golos",
+        "pick": "Menos de 2.5 golos",
+        "fixtureId": 1550241,
+        "home": {
+          "name": "Frosinone",
+          "logo": "https://media.api-sports.io/football/teams/512.png"
+        },
+        "away": {
+          "name": "Lazio",
+          "logo": "https://media.api-sports.io/football/teams/487.png"
+        },
+        "match": "Frosinone vs Lazio",
+        "league": "Serie A (Itália), 16.ª jornada",
+        "leagueId": 135,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/135.png",
+        "kickoff": "2026-12-18T17:30:00Z",
+        "odds": 3.4,
+        "bookmaker": "Bet365",
+        "score": 50,
+        "stake": 0,
+        "shadow": true,
+        "context_depth": "full",
+        "modelo": "gap",
+        "gap": {
+          "pressao": 43.9,
+          "prob_modelo": 0.37,
+          "prob_mercado": 0.297,
+          "valor": 0.257
+        },
+        "motivo_sombra": "Odd 3.40, acima do tecto de 2.10 das simples: vai para sombra pela regra. E a investigação vai contra o lado do modelo: quatro dos últimos cinco jogos do Frosinone tiveram três golos ou mais, e as duas equipas marcam 2,6 por jogo.",
+        "tese": "O modelo pede menos de 2.5, mas este Frosinone não fecha jogos: 4-4 com o Inter, 3-2 em Udine, 3-0 ao Parma, 1-5 em Milão. A Lazio ganha fora quase sempre e marca. Nada nos números aponta para um jogo fechado.",
+        "factors": [
+          "Forma API, últimos 5 do Frosinone (Serie A): 3-2 fora Udinese, 4-4 Inter, 3-0 Parma, 1-5 fora Milan, 0-1 fora Cagliari = mais de 2.5 em 4/5",
+          "Forma API, últimos 5 da Lazio (Serie A): 2-1 Roma, 2-2 Atalanta, 2-1 fora Torino, 3-0 Lecce, 1-1 fora Napoli = mais de 2.5 em 4/5",
+          "SportsGambler, últimos 10 da liga: Frosinone 2,6 marcados e 2,2 sofridos; Lazio 2,6 marcados e 1,0 sofridos",
+          "Baixas: API /injuries dá Birligea e Monterisi (Frosinone), Furlanetto, Pedraza e Sutalo (Lazio); SportsGambler dá Monterisi, Rovella (vermelho), Tavares, Taylor e Furlanetto. Concordam em Monterisi e Furlanetto",
+          "Preço: Bet365 3.40, Marathonbet 3.10, 1xBet 3.16 no menos de 2.5"
+        ],
+        "sources": [
+          "golos/previsoes/2026-12-18.json: sinal menos, Bet365 3.40 (valor 25,7%), Marathonbet 3.10 (14,6%)",
+          "API-Football: /fixtures?team=512|487&last=8, /injuries?fixture=1550241, /odds",
+          "SportsGambler: frosinone-vs-lazio-prediction-lineups-odds-2026-12-18"
+        ],
+        "odd_nossa": 3.4,
+        "justo_gravado_em": "2026-12-18T07:15:35.804Z",
+        "odd_justa_ref": 3.676,
+        "prob_justa": 0.272,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "5:under 2.5",
+        "ev_justo": -0.0751,
+        "justo_at": "2026-12-18T06:00:20+00:00",
+        "clv_api": 0.0353,
+        "fecho_idade_min": 84,
+        "odd_fecho_ref": 3.284,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-18T16:06:21+00:00",
+        "fecho_aproximado": false,
+        "clv": 0.0353,
+        "result": "RED",
+        "final_score": "2-6",
+        "hit": false,
+        "return": 0,
+        "pnl": 0,
+        "note": "Final 2-6."
+      },
+      {
+        "market": "over25",
+        "marketLabel": "Mais/menos 2.5 golos",
+        "pick": "Menos de 2.5 golos",
+        "fixtureId": 1550243,
+        "home": {
+          "name": "Lecce",
+          "logo": "https://media.api-sports.io/football/teams/867.png"
+        },
+        "away": {
+          "name": "Inter",
+          "logo": "https://media.api-sports.io/football/teams/505.png"
+        },
+        "match": "Lecce vs Inter",
+        "league": "Serie A (Itália), 16.ª jornada",
+        "leagueId": 135,
+        "leagueLogo": "https://media.api-sports.io/football/leagues/135.png",
+        "kickoff": "2026-12-18T19:45:00Z",
+        "odds": 3,
+        "bookmaker": "Bet365",
+        "score": 55,
+        "stake": 0,
+        "shadow": true,
+        "context_depth": "full",
+        "modelo": "gap",
+        "gap": {
+          "pressao": 38.2,
+          "prob_modelo": 0.359,
+          "prob_mercado": 0.324,
+          "valor": 0.078
+        },
+        "motivo_sombra": "Odd 3.00, acima do tecto de 2.10 das simples: vai para sombra pela regra. A investigação divide-se: o Lecce marca pouco em casa (0,8 por jogo), mas o Inter teve 3-3, 4-4 e 4-4 nos últimos jogos de liga e marca há 25 jogos seguidos.",
+        "tese": "O lado do menos tem um argumento, que é o Lecce não marcar: perdeu os últimos cinco em casa e marca 0,8 por jogo. Mas o Inter anda a sofrer muito e a marcar muito, e basta um golo do Lecce para o 0-2 virar 1-2. Sem leitura clara para um preço destes.",
+        "factors": [
+          "Forma API, últimos 5 oficiais do Inter: 3-3 Torino, 1-2 fora Dortmund (Champions), 4-4 fora Frosinone, 1-0 Genoa (Taça), 4-0 Genoa = mais de 2.5 em 4/5",
+          "Forma API, últimos 5 do Lecce (Serie A): 0-1 Sassuolo, 1-0 fora Napoli, 1-2 Atalanta, 0-3 fora Lazio, 1-1 fora Torino = mais de 2.5 em 2/5",
+          "SportsGambler, últimos 10 da liga: Lecce 0,9 marcados e 1,8 sofridos (em casa 0,8 e 1,7), perdeu os últimos 5 em casa; Inter 2,8 marcados e 1,6 sofridos",
+          "H2H API (Serie A): 0-2, 1-0, 0-4, 2-0, 0-4, 2-0, o Inter ganhou os seis; mais de 2.5 em 2/6",
+          "Baixas: API /injuries dá Berisha, Gandelman, Ilic, Pierotti (Lecce) e Carlos Augusto, Calhanoglu, Diouf, Zielinski (Inter); SportsGambler dá Gandelman, Berisha, Marchwinski, Pierotti e Bisseck, Carlos Augusto, Zielinski, Calhanoglu. Concordam no essencial",
+          "Preço: Bet365 3.00, Marathonbet 2.94, 1xBet 2.86 no menos de 2.5"
+        ],
+        "sources": [
+          "golos/previsoes/2026-12-18.json: sinal menos, Bet365 3.00 (valor 7,8%), Marathonbet 2.94 (5,7%)",
+          "API-Football: /fixtures?team=867|505&last=8, /fixtures/headtohead 867-505, /injuries?fixture=1550243, /odds",
+          "SportsGambler: lecce-vs-inter-milan-prediction-lineups-odds-2026-12-18"
+        ],
+        "odd_nossa": 3,
+        "justo_gravado_em": "2026-12-18T07:15:35.807Z",
+        "odd_justa_ref": 2.991,
+        "prob_justa": 0.3343,
+        "fonte_justa": "Pinnacle",
+        "mercado_ref": "5:under 2.5",
+        "ev_justo": 0.003,
+        "justo_at": "2026-12-18T06:00:20+00:00",
+        "clv_api": 0.0431,
+        "fecho_idade_min": 105,
+        "odd_fecho_ref": 2.876,
+        "fonte_fecho": "Pinnacle",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-18T18:00:21+00:00",
+        "fecho_aproximado": false,
+        "clv": 0.0431,
+        "result": "RED",
+        "final_score": "1-5",
+        "hit": false,
+        "return": 0,
+        "pnl": 0,
+        "note": "Final 1-5."
+      }
+    ],
+    "sombra_accumulators": [
+      {
+        "label": "curto-vence",
+        "combined_odds": 2.79,
+        "score": 65,
+        "stake": 0,
+        "shadow": true,
+        "igual_ao_real": true,
+        "bookmaker": "1xBet",
+        "notes": "Igual ao primeiro curto real: não houve perna de vitória elegível para trocar. Fenerbahçe (1.50) e Waalwijk (1.48) caíram por red flag (Kasımpaşa sem perder em casa nos últimos 10, Jong Ajax sem perder há 5); Inter (1.33) e Bayern (1.37) por forma de 2/5; NAC, Viktoria Köln, Bursaspor e Espérance pelo H2H.",
+        "selections": [
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "score": 65,
+            "fixtureId": 1550241,
+            "match": "Frosinone vs Lazio",
+            "league": "Serie A (Itália), 16.ª jornada",
+            "leagueId": 135,
+            "pick": "Lazio ou empate (dupla hipótese X2)",
+            "odds": 1.41,
+            "kickoff": "2026-12-18T17:30:00Z",
+            "odd_nossa": 1.41,
+            "justo_gravado_em": "2026-12-18T07:15:35.815Z",
+            "odd_justa_ref": 1.422,
+            "prob_justa": 0.7032,
+            "fonte_justa": "Pinnacle 1X2",
+            "mercado_ref": "1:Draw/Away",
+            "ev_justo": -0.0084,
+            "justo_at": "2026-12-18T06:00:20+00:00",
+            "clv_api": -0.0035,
+            "fecho_idade_min": 84,
+            "odd_fecho_ref": 1.415,
+            "fonte_fecho": "Pinnacle 1X2",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T16:06:21+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0035,
+            "result": "GREEN",
+            "final_score": "2-6"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "score": 65,
+            "fixtureId": 1563345,
+            "match": "West Brom vs Sheffield Utd",
+            "league": "Championship (Inglaterra), 22.ª jornada",
+            "leagueId": 40,
+            "pick": "Mais de 1.5 golos",
+            "odds": 1.3,
+            "kickoff": "2026-12-18T20:00:00Z",
+            "odd_nossa": 1.3,
+            "justo_gravado_em": "2026-12-18T07:15:35.815Z",
+            "odd_justa_ref": 1.382,
+            "prob_justa": 0.7234,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "5:over 1.5",
+            "ev_justo": -0.0596,
+            "justo_at": "2026-12-18T02:32:20+00:00",
+            "clv_api": -0.0734,
+            "fecho_idade_min": 120,
+            "odd_fecho_ref": 1.403,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T18:00:21+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0734,
+            "result": "GREEN",
+            "final_score": "2-0"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "1xBet",
+            "score": 65,
+            "fixtureId": 1653662,
+            "match": "Nice vs Toulouse",
+            "league": "Taça de França, 32 avos de final",
+            "leagueId": 66,
+            "pick": "Ambas marcam: Sim",
+            "odds": 1.52,
+            "kickoff": "2026-12-18T17:00:00Z",
+            "odd_nossa": 1.52,
+            "justo_gravado_em": "2026-12-18T07:15:35.815Z",
+            "odd_justa_ref": 1.606,
+            "prob_justa": 0.6228,
+            "fonte_justa": "mediana 5 casas",
+            "mercado_ref": "8:yes",
+            "ev_justo": -0.0534,
+            "justo_at": "2026-12-18T01:16:16+00:00",
+            "clv_api": -0.044,
+            "fecho_idade_min": 203,
+            "odd_fecho_ref": 1.59,
+            "fonte_fecho": "mediana 5 casas",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T13:37:14+00:00",
+            "fecho_aproximado": true,
+            "clv": -0.044,
+            "result": "GREEN",
+            "final_score": "3-1"
+          }
+        ],
+        "return": 0,
+        "pnl": 0,
+        "result": "GREEN",
+        "pnl_se_apostado": 1.79
+      },
+      {
+        "label": "corvo",
+        "combined_odds": 2,
+        "score": 65,
+        "stake": 0,
+        "shadow": true,
+        "bookmaker": "Marathonbet",
+        "notes": "Em sombra desde 10/11, sem stake. Sem sobreposição com as tips nem com os curtos.",
+        "selections": [
+          {
+            "sport": "football",
+            "bookmaker": "Marathonbet",
+            "score": 65,
+            "fixtureId": 1584507,
+            "match": "Kasımpaşa vs Fenerbahçe",
+            "league": "Süper Lig (Turquia), 16.ª jornada",
+            "leagueId": 203,
+            "pick": "Fenerbahçe marca mais de 1.5 golos",
+            "odds": 1.38,
+            "kickoff": "2026-12-18T17:00:00Z",
+            "factors": [
+              "H2H API, oficiais (últimos 5): o Fenerbahçe marcou 1, 1, 3, 3 e 2 = 2+ em 3/5",
+              "Forma API, últimos 5 oficiais do Fenerbahçe: 3-1 Trabzonspor, 2-2 fora Lask (Champions), 2-2 fora Başakşehir, 3-0 Erzurumspor, 1-0 fora Shakhtar (Champions) = 2+ em 4/5",
+              "SportsGambler: Fenerbahçe 3,1 golos por jogo nos últimos 10 da liga; o Kasımpaşa sofre 1,1",
+              "Baixas: API dá Asensio e Oosterwolde fora; SportsGambler dá o Diego Carlos. Discordantes",
+              "Preço: Marathonbet 1.38 (Total - Away, mais de 1.5)"
+            ],
+            "odd_nossa": 1.38,
+            "justo_gravado_em": "2026-12-18T07:15:35.817Z",
+            "odd_justa_ref": 1.478,
+            "prob_justa": 0.6766,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "17:over 1.5",
+            "ev_justo": -0.0664,
+            "justo_at": "2026-12-18T02:56:14+00:00",
+            "clv_api": -0.0065,
+            "fecho_idade_min": 17,
+            "odd_fecho_ref": 1.389,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T16:43:17+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0065,
+            "result": "RED",
+            "final_score": "0-0"
+          },
+          {
+            "sport": "football",
+            "bookmaker": "Marathonbet",
+            "score": 65,
+            "fixtureId": 1551933,
+            "match": "NAC Breda vs Roda",
+            "league": "Eerste Divisie (Países Baixos), 20.ª jornada",
+            "leagueId": 89,
+            "pick": "NAC Breda marca mais de 1.5 golos",
+            "odds": 1.45,
+            "kickoff": "2026-12-18T19:00:00Z",
+            "factors": [
+              "H2H API, oficiais (últimos 5): o NAC marcou 2, 5, 3, 1 e 1 = 2+ em 3/5",
+              "Forma API, últimos 5 oficiais do NAC: 2-1 fora Jong AZ, 0-1 Volendam, 5-1 Genemuiden (Taça), 6-2 Den Bosch, 4-1 fora Almere = 2+ em 4/5",
+              "Roda sofreu 0, 1, 2, 2 e 1 nos últimos 5 oficiais",
+              "Baixas: API /injuries sem registos; sem segunda fonte (o SportsGambler não cobre a Eerste Divisie hoje)",
+              "Preço: Marathonbet 1.45 (Total - Home, mais de 1.5)"
+            ],
+            "odd_nossa": 1.45,
+            "justo_gravado_em": "2026-12-18T07:15:35.819Z",
+            "odd_justa_ref": 1.579,
+            "prob_justa": 0.6334,
+            "fonte_justa": "Pinnacle",
+            "mercado_ref": "16:over 1.5",
+            "ev_justo": -0.0815,
+            "justo_at": "2026-12-18T04:04:14+00:00",
+            "clv_api": -0.0717,
+            "fecho_idade_min": 60,
+            "odd_fecho_ref": 1.562,
+            "fonte_fecho": "Pinnacle",
+            "fecho_fonte": "api",
+            "fecho_at": "2026-12-18T18:00:21+00:00",
+            "fecho_aproximado": false,
+            "clv": -0.0717,
+            "result": "GREEN",
+            "final_score": "2-0"
+          }
+        ],
+        "return": 0,
+        "pnl": 0,
+        "result": "RED",
+        "pnl_se_apostado": -1
+      }
+    ],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0,
+      "total_stake": 0,
+      "total_return": 0,
+      "pnl": 0,
+      "roi_pct": 0,
+      "accumulators_total": 2,
+      "accumulators_green": 1,
+      "accumulators_red": 1,
+      "accumulators_stake": 1,
+      "accumulators_return": 1.4,
+      "accumulators_pnl": 0.4,
+      "combined_stake": 1,
+      "combined_return": 1.4,
+      "combined_pnl": 0.4,
+      "combined_roi_pct": 40
+    },
+    "sombra_summary": {
+      "total": 3,
+      "green": 0,
+      "red": 3,
+      "push": 0,
+      "pending": 0,
+      "pnl_se_apostadas": -3,
+      "corvo": {
+        "total": 1,
+        "green": 0,
+        "red": 1,
+        "pending": 0,
+        "pnl_se_apostado": -1
+      },
+      "curto_vence": {
+        "total": 1,
+        "green": 1,
+        "red": 0,
+        "pending": 0,
+        "pnl_se_apostado": 1.79,
+        "iguais": 1
+      }
+    }
+  },
+  "btts": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "cards": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "over25": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "corners": {
+    "tips": [],
+    "summary": {
+      "total": 0,
+      "green": 0,
+      "red": 0,
+      "hit_rate": 0
+    }
+  },
+  "live_alerts": {
+    "alerts": [
+      {
+        "fixtureId": 1576275,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Nürnberg marca o 2º golo do jogo",
+        "match": "1. FC Nürnberg vs VfL Osnabrück",
+        "league": "2. Bundesliga",
+        "elapsed": 45,
+        "score": "1-0",
+        "homeGoalsAtAlert": 1,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.909,
+        "oddMinima": 1.85,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            2,
+            1
+          ],
+          "amarelos": [
+            0,
+            1
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "shortlist",
+        "justificacao": "O Nürnberg teve 69% de bola e rematou 9 vezes contra 2. Fez 4 remates à baliza contra 1, e o Osnabrück quase não passou do meio-campo, por isso o próximo golo deve ser da casa.",
+        "confianca": 55,
+        "probImplicita": 0.524,
+        "oddAoVivoMercado": {
+          "at": "2026-12-18T18:16:00+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Which team will score the 2nd goal?",
+              "linha": "-",
+              "lado": "1",
+              "odd": 1.909
+            },
+            {
+              "mercado": "Total Corners (3way) (2nd Half)",
+              "linha": "5",
+              "lado": "over",
+              "odd": 1.909
+            },
+            {
+              "mercado": "Goals Odd/Even",
+              "linha": "-",
+              "lado": "even",
+              "odd": 1.909
+            }
+          ]
+        },
+        "sentAt": 1797617895460,
+        "probModeloA": 0.6937,
+        "pushA": 0,
+        "valorA": 0.3242,
+        "aprovaA": true,
+        "probModeloB": 0.6409,
+        "pushB": 0,
+        "valorB": 0.2234,
+        "aprovaB": true,
+        "golos2pA": 1.668,
+        "golos2pB": 1.7719,
+        "ligaForaDoTreinoA": true,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 2,
+        "finalAway": 2,
+        "pnl": -0.5,
+        "return": 0,
+        "resolvedAt": 1797636729933
+      },
+      {
+        "fixtureId": 1576270,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Menos de 1.5 golos no jogo",
+        "match": "Energie Cottbus vs Holstein Kiel",
+        "league": "2. Bundesliga",
+        "elapsed": 45,
+        "score": "0-0",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 0,
+        "odds": 1.909,
+        "oddMinima": 1.8,
+        "precoAoVivo": true,
+        "tipo": "golos",
+        "aoIntervalo": {
+          "cantos": [
+            1,
+            1
+          ],
+          "amarelos": [
+            1,
+            2
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "shortlist",
+        "justificacao": "1ª parte sem nada: um único remate à baliza nas duas equipas e 0.39 de xG somado. É preciso que a 2ª parte dê dois golos para isto cair.",
+        "confianca": 57,
+        "probImplicita": 0.524,
+        "oddAoVivoMercado": {
+          "at": "2026-12-18T18:18:56+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Match Corners",
+              "linha": "7",
+              "lado": "over",
+              "odd": 1.909
+            },
+            {
+              "mercado": "Home Team Score a Goal (2nd Half)",
+              "linha": "-",
+              "lado": "yes",
+              "odd": 1.909
+            },
+            {
+              "mercado": "Home Team Goals",
+              "linha": "0.5",
+              "lado": "over",
+              "odd": 1.909
+            },
+            {
+              "mercado": "Match Goals",
+              "linha": "1.5",
+              "lado": "under",
+              "odd": 1.909
+            },
+            {
+              "mercado": "Which team will score the 4th corner? (2 Way)",
+              "linha": "-",
+              "lado": "1",
+              "odd": 1.909
+            },
+            {
+              "mercado": "Goals Odd/Even",
+              "linha": "-",
+              "lado": "odd",
+              "odd": 1.909
+            }
+          ]
+        },
+        "sentAt": 1797618094595,
+        "probModeloA": 0.6211,
+        "pushA": 0,
+        "valorA": 0.1857,
+        "aprovaA": true,
+        "probModeloB": 0.4891,
+        "pushB": 0,
+        "valorB": -0.0662,
+        "aprovaB": false,
+        "golos2pA": 1.3161,
+        "golos2pB": 1.7133,
+        "ligaForaDoTreinoA": true,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 1,
+        "finalAway": 0,
+        "pnl": 0.4545,
+        "return": 0.9545,
+        "resolvedAt": 1797623219148
+      },
+      {
+        "fixtureId": 1550241,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Menos de 12.5 cantos no jogo",
+        "match": "Frosinone vs Lazio",
+        "league": "Serie A (Itália), 16.ª jornada",
+        "elapsed": 45,
+        "score": "0-2",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 2,
+        "odds": 1.8,
+        "oddMinima": 1.65,
+        "precoAoVivo": true,
+        "tipo": "cantos",
+        "aoIntervalo": {
+          "cantos": [
+            4,
+            2
+          ],
+          "amarelos": [
+            1,
+            2
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0,
+        "contraFavorito": false,
+        "shadow": true,
+        "sombraMotivo": "cantos-2026-11-30",
+        "stakeSombra": 0.5,
+        "origem": "boletim",
+        "justificacao": "Vão 6 cantos ao intervalo (4-2) e a casa precisa de mais 7 na 2ª parte para isto cair. Em jogos assim, com dois golos de diferença ao intervalo, a 2ª parte dá uns 5 cantos em média.",
+        "confianca": 62,
+        "probImplicita": 0.556,
+        "oddAoVivoMercado": {
+          "at": "2026-12-18T18:18:25+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Asian Handicap",
+              "linha": "0.25",
+              "lado": "away",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Total Corners",
+              "linha": "12.5",
+              "lado": "under",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Last Team to Score (3 way)",
+              "linha": "-",
+              "lado": "2",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Match Corners",
+              "linha": "13",
+              "lado": "under",
+              "odd": 1.8
+            },
+            {
+              "mercado": "Result / Both Teams To Score",
+              "linha": "-",
+              "lado": "away/yes",
+              "odd": 1.8
+            }
+          ]
+        },
+        "sentAt": 1797618098524,
+        "probModeloA": 0.6601,
+        "pushA": 0,
+        "valorA": 0.1882,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.6619,
+        "golos2pB": 2.0088,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "GREEN",
+        "finalHome": 2,
+        "finalAway": 6,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797623219148,
+        "pnlSombra": 0.4
+      },
+      {
+        "fixtureId": 1550243,
+        "strategy": "⏸️ INTERVALO",
+        "market": "Mais de 1.5 cartões no jogo",
+        "match": "Lecce vs Inter",
+        "league": "Serie A",
+        "elapsed": 45,
+        "score": "0-3",
+        "homeGoalsAtAlert": 0,
+        "awayGoalsAtAlert": 3,
+        "odds": 2.375,
+        "oddMinima": 2.1,
+        "precoAoVivo": true,
+        "tipo": "cartoes",
+        "aoIntervalo": {
+          "cantos": [
+            2,
+            1
+          ],
+          "amarelos": [
+            0,
+            0
+          ],
+          "vermelhos": [
+            0,
+            0
+          ]
+        },
+        "padrao": "a favor",
+        "stake": 0.5,
+        "contraFavorito": false,
+        "shadow": false,
+        "origem": "shortlist",
+        "justificacao": "Ainda não se viu nenhum amarelo. Mas na Serie A, quando se chega ao intervalo com dois ou mais golos de diferença, a 2ª parte dá em média 2 amarelos, e o Lecce, a perder 3-0 em casa, vai ter de ir mais duro aos lances.",
+        "confianca": 48,
+        "probImplicita": 0.421,
+        "oddAoVivoMercado": {
+          "at": "2026-12-18T20:35:24+00:00",
+          "fonte": "api-football odds/live",
+          "candidatos": [
+            {
+              "mercado": "Player Shots",
+              "linha": "-",
+              "lado": "pio esposito/over 2.5",
+              "odd": 2.375
+            },
+            {
+              "mercado": "Player Shots on Targets",
+              "linha": "-",
+              "lado": "henrikh mkhitaryan/over 0.5",
+              "odd": 2.375
+            },
+            {
+              "mercado": "Total Cards",
+              "linha": "1.5",
+              "lado": "over",
+              "odd": 2.375
+            }
+          ]
+        },
+        "sentAt": 1797626233966,
+        "probModeloA": 0.6661,
+        "pushA": 0,
+        "valorA": 0.5821,
+        "aprovaA": true,
+        "probModeloB": null,
+        "pushB": null,
+        "valorB": null,
+        "aprovaB": null,
+        "golos2pA": 1.4856,
+        "golos2pB": 1.8863,
+        "ligaForaDoTreinoA": false,
+        "semModelo": null,
+        "probMercadoVivo": null,
+        "preJogoFonte": {
+          "x12": "Pinnacle",
+          "totais": "Pinnacle"
+        },
+        "seriaCortado": {
+          "dia8": false,
+          "hora3": false,
+          "odd170": false
+        },
+        "result": "RED",
+        "finalHome": 1,
+        "finalAway": 5,
+        "pnl": -0.5,
+        "return": 0,
+        "resolvedAt": 1797630484683
+      },
+      {
+        "fixtureId": 1550243,
+        "jogo": "Lecce vs Inter",
+        "liga": "Serie A",
+        "pais": "Italy",
+        "ko": "2026-12-18T19:45:00+00:00",
+        "casa": "Lecce",
+        "visitante": "Inter",
+        "pVisitanteMarca": 0.9277,
+        "pCasaMarca": 0.7569,
+        "pRegra": 0.7022,
+        "lambdaFora": 2.6265,
+        "lambdaCasa": 1.4145,
+        "foraMarcou": 7,
+        "foraJogos": 7,
+        "casaSofreu": 7,
+        "casaJogos": 7,
+        "taxaLiga": {
+          "casa": 1.656,
+          "fora": 1.35,
+          "n": 150
+        },
+        "odd1xbet": 1.72,
+        "pJustaFormula": 0.5443,
+        "pConsenso": 0.5391,
+        "nCasas": 4,
+        "evFormula": -0.0638,
+        "evConsenso": -0.0728,
+        "oddJusta": 1.84,
+        "fonteJusta": "fórmula",
+        "oddMinima": 1.92,
+        "stake": 0,
+        "semValor": true,
+        "oddsUpdate": "2026-12-18T06:00:20+00:00",
+        "tipo": "manha",
+        "mercado": "ambas sim",
+        "stakeSombra": 0.5,
+        "shadow": true,
+        "sombraMotivo": "ambas-sem-valor",
+        "noticia": {
+          "baixa_grave": false,
+          "quem": [],
+          "resumo": "Lautaro e Pio Esposito deverão ser titulares; Thuram, recuperado do problema de Dortmund, só deve jogar uns minutos, e Çalhanoğlu e Zielinski (médios) estão de fora. Nenhuma baixa nova que tire o ataque do Inter.",
+          "link": "https://calciodangolo.com/lecce-inter-anteprima-probabili-formazioni-consigli-fantacalcio/",
+          "onze_publicado": false,
+          "pesquisas": 2
+        },
+        "saltos": [],
+        "segundaCandidata": {
+          "fixtureId": 1550241,
+          "jogo": "Frosinone vs Lazio",
+          "ko": "2026-12-18T17:30:00+00:00",
+          "pVisitanteMarca": 0.8615,
+          "pCasaMarca": 0.8245
+        },
+        "porque": "regra do dono: Inter marca fora 93%, Lecce marca em casa 76%; sem valor (EV -6.4% na fórmula, -7.3% no consenso de 4 casas)",
+        "origem": "ambas",
+        "strategy": "🟢🟢 AMBAS",
+        "match": "Lecce vs Inter",
+        "league": "Serie A",
+        "market": "Ambas marcam: Sim",
+        "odds": 1.72,
+        "frase": "O Inter marcou em 7 dos últimos 7 jogos fora, e o Lecce sofreu em 7 dos últimos 7 em casa.",
+        "sentAt": 1797578351281,
+        "textoGrupo": "🟢🟢 <b>Ambas marcam — Lecce vs Inter</b> (19:45)\n\n📊 Inter marca fora 93% · Lecce marca em casa 76%\n💰 1xBet <b>@1.72</b> · justo @1.84 · sem valor hoje (stake 0)\n\nO Inter marcou em 7 dos últimos 7 jogos fora, e o Lecce sofreu em 7 dos últimos 7 em casa.",
+        "vaiNoBomDia": true,
+        "pertoEm": "2026-12-18T18:20:06.342Z",
+        "oddPertoDoJogo": 1.83,
+        "evPertoDoJogo": {
+          "formula": -0.0615,
+          "consenso": -0.0677
+        },
+        "stakePertoDoJogo": 0,
+        "noticiaPertoDoJogo": {
+          "baixa_grave": false,
+          "quem": [],
+          "resumo": "Não encontrei nenhuma notícia de hoje ou de ontem à noite sobre baixas no ataque do Inter. Os resultados são todos de jogos antigos, em especial o Lecce-Inter de fevereiro, e o onze oficial ainda não estava publicado.",
+          "link": null,
+          "onze_publicado": false,
+          "pesquisas": 2
+        },
+        "result": "GREEN",
+        "finalHome": 1,
+        "finalAway": 5,
+        "pnl": 0,
+        "return": 0,
+        "resolvedAt": 1797636646239,
+        "pnlSombra": 0.36,
+        "odd_fecho_ref": 1.965,
+        "prob_fecho": 0.509,
+        "fonte_fecho": "mediana 5 casas",
+        "fecho_fonte": "api",
+        "fecho_at": "2026-12-18T18:00:21+00:00",
+        "fecho_idade_min": 105,
+        "clv": -0.1245,
+        "prob_fecho_formula": 0.5129,
+        "clv_formula": -0.1179
+      }
+    ],
+    "summary": {
+      "total": 3,
+      "green": 1,
+      "red": 2,
+      "push": 0,
+      "pending": 0,
+      "hit_rate": 33.33,
+      "stake_total": 1.5,
+      "stake_mensuravel": 1.5,
+      "return_mensuravel": 0.9545,
+      "pnl_mensuravel": -0.5455,
+      "roi_pct_mensuravel": -36.37,
+      "by_strategy": {
+        "⏸️ INTERVALO": {
+          "total": 3,
+          "green": 1,
+          "red": 2,
+          "pnl": -0.5455
+        }
+      }
+    },
+    "shadow_summary": {
+      "total": 2,
+      "green": 2,
+      "red": 0,
+      "push": 0,
+      "pending": 0,
+      "pnl_se_apostadas": 0.76
+    }
+  },
+  "balance": 28.78,
+  "notes": "Sem simples hoje. O primeiro curto ganhou (Lazio 2-6 em Frosinone, West Brom 2-0 e Nice 3-1, a 2.79). O segundo caiu no Viktoria Köln-Mannheim, 1-0 sem golo do Mannheim. Intervalo: Cottbus-Kiel com menos de 1.5 golos GREEN, Nürnberg-Osnabrück RED (o 2.º golo foi do Osnabrück) e cartões no Lecce-Inter RED. A múltipla da jornada já está RED (o Kiel perdeu em Cottbus) mas só se fecha amanhã, depois de Elversberg e Augsburg. Em sombra: ambas marcam da manhã (Lecce-Inter 1-5) GREEN, cantos do Frosinone-Lazio GREEN, corvo RED, curto-vence GREEN. P&L do dia -0.15 stakes, banca 28.78 stakes."
+}
