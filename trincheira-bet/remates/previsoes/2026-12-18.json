@@ -1,0 +1,59 @@
+{
+  "gerado": "2026-12-18T07:02:07.832Z",
+  "aposta": false,
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "jogos": [
+    {
+      "fixture": 1575257,
+      "data": "2026-12-18T19:30:00+00:00",
+      "liga": "Bundesliga",
+      "jogo": "Bayern München - Werder Bremen",
+      "amostra": {
+        "casa": 7,
+        "fora": 10,
+        "descartados": 3
+      },
+      "amostra_fraca": false,
+      "mercados": {
+        "remates": {
+          "previsao_bruta": 33.3,
+          "previsao": 31.7,
+          "media_da_liga": 26.5,
+          "linha_mediana_da_casa": 31.5,
+          "discordancia": 0.2,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 30.5,
+            "lado": "Over",
+            "odd": 1.8,
+            "minha_prob": 0.548,
+            "prob_da_casa": 0.515,
+            "edge": -1.3,
+            "margem": 7.9
+          },
+          "real": null,
+          "quem_acertou": null
+        },
+        "baliza": {
+          "previsao_bruta": 12.1,
+          "previsao": 11.1,
+          "media_da_liga": 9.5,
+          "linha_mediana_da_casa": 11.5,
+          "discordancia": -0.4,
+          "melhor_linha": {
+            "casa": "Bet365",
+            "linha": 11.5,
+            "lado": "Over",
+            "odd": 1.91,
+            "minha_prob": 0.391,
+            "prob_da_casa": 0.485,
+            "edge": -25.4,
+            "margem": 7.9
+          },
+          "real": null,
+          "quem_acertou": null
+        }
+      }
+    }
+  ]
+}
