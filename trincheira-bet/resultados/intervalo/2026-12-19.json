@@ -1,0 +1,1285 @@
+{
+  "date": "2026-12-19",
+  "units": "stakes",
+  "alerts": [
+    {
+      "fixtureId": 1563335,
+      "strategy": "⏸️ INTERVALO",
+      "market": "West Ham vence o jogo",
+      "match": "Birmingham vs West Ham",
+      "league": "Championship",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.5,
+      "oddMinima": 1.45,
+      "precoAoVivo": true,
+      "tipo": "resultado",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          1
+        ],
+        "amarelos": [
+          0,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "O West Ham está a ganhar 1-0 fora e manda no jogo, com 55% de bola. Rematou 2 vezes à baliza e o Birmingham nenhuma, e em golos esperados vai 0.55 contra 0.05. O Birmingham quase não chegou à área.",
+      "confianca": 70,
+      "probImplicita": 0.667,
+      "oddAoVivoMercado": {
+        "at": "2026-12-19T13:20:26+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Asian Handicap",
+            "linha": "0.5",
+            "lado": "away",
+            "odd": 1.5
+          },
+          {
+            "mercado": "2-Way Handicap",
+            "linha": "-0.5",
+            "lado": "away",
+            "odd": 1.5
+          },
+          {
+            "mercado": "2nd Goal in Interval",
+            "linha": "80",
+            "lado": "yes",
+            "odd": 1.5
+          },
+          {
+            "mercado": "Over/Under Line",
+            "linha": "2",
+            "lado": "over",
+            "odd": 1.5
+          },
+          {
+            "mercado": "Fulltime Result",
+            "linha": "-",
+            "lado": "away",
+            "odd": 1.5
+          }
+        ]
+      },
+      "sentAt": 1797686542646,
+      "probModeloA": 0.7071,
+      "pushA": 0,
+      "valorA": 0.0606,
+      "aprovaA": true,
+      "probModeloB": 0.6669,
+      "pushB": 0,
+      "valorB": 0.0004,
+      "aprovaB": true,
+      "golos2pA": 1.2119,
+      "golos2pB": 1.5415,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "GREEN",
+      "finalHome": 0,
+      "finalAway": 2,
+      "pnl": 0.25,
+      "return": 0.75,
+      "resolvedAt": 1797691517436
+    },
+    {
+      "fixtureId": 1550244,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 11.5 cantos no jogo",
+      "match": "Sassuolo vs Parma",
+      "league": "Serie A",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.833,
+      "oddMinima": 1.6,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          2
+        ],
+        "amarelos": [
+          0,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Vão 5 cantos ao intervalo (3-2), e para esta linha perder tinham de sair mais 7 na 2ª parte. Na Serie A, em jogos com um golo de diferença e 4 a 6 cantos ao intervalo, a média na 2ª parte é de 5 cantos, por isso 1.83 paga bem mesmo com o Sassuolo a carregar.",
+      "confianca": 63,
+      "probImplicita": 0.546,
+      "oddAoVivoMercado": {
+        "at": "2026-12-19T14:48:22+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Total Corners",
+            "linha": "11.5",
+            "lado": "over",
+            "odd": 1.833
+          },
+          {
+            "mercado": "Total Corners",
+            "linha": "11.5",
+            "lado": "under",
+            "odd": 1.833
+          },
+          {
+            "mercado": "Corners European Handicap",
+            "linha": "-4",
+            "lado": "home",
+            "odd": 1.833
+          },
+          {
+            "mercado": "Match Corners",
+            "linha": "11",
+            "lado": "over",
+            "odd": 1.833
+          },
+          {
+            "mercado": "Match Corners",
+            "linha": "12",
+            "lado": "under",
+            "odd": 1.833
+          }
+        ]
+      },
+      "sentAt": 1797691811507,
+      "probModeloA": 0.7386,
+      "pushA": 0,
+      "valorA": 0.3539,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.5695,
+      "golos2pB": 1.578,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 4,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797696988088,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1575261,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 2.5 golos no jogo",
+      "match": "FC Augsburg vs SC Paderborn 07",
+      "league": "Bundesliga",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.8,
+      "oddMinima": 1.8,
+      "precoAoVivo": false,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          0
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "O Augsburg está a perder em casa e tem de ir para a frente: teve 11 toques na área contra 3. Na 1ª parte já se juntou quase um golo e meio esperado (0.6 contra 0.83). Basta mais dois golos, e na Bundesliga isso acontece em 6 de cada 10 jogos assim. Só entrar a 1.80 ou mais.",
+      "confianca": 56,
+      "probImplicita": 0.556,
+      "oddAoVivoMercado": null,
+      "sentAt": 1797693558591,
+      "probModeloA": 0.4973,
+      "pushA": 0,
+      "valorA": -0.1048,
+      "aprovaA": false,
+      "probModeloB": 0.6242,
+      "pushB": 0,
+      "valorB": 0.1236,
+      "aprovaB": true,
+      "golos2pA": 1.6698,
+      "golos2pB": 2.1151,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 3,
+      "finalAway": 2,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797698769008,
+      "pnlSombra": 0.4
+    },
+    {
+      "fixtureId": 1575264,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Elversberg vence",
+      "match": "SV Elversberg vs Hamburger SV",
+      "league": "Bundesliga",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.3,
+      "oddMinima": 2.3,
+      "precoAoVivo": false,
+      "tipo": "resultado",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          4
+        ],
+        "amarelos": [
+          0,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "O Elversberg dominou a 1ª parte: fez 10 remates contra 2 e 4 à baliza contra nenhum. Criou 1.07 golos esperados contra 0.06 do HSV, e o FotMob dá números parecidos. Só falta o golo. Entrar a 2.30 ou mais.",
+      "confianca": 44,
+      "probImplicita": 0.435,
+      "oddAoVivoMercado": null,
+      "sentAt": 1797693558615,
+      "probModeloA": 0.4962,
+      "pushA": 0,
+      "valorA": 0.1413,
+      "aprovaA": true,
+      "probModeloB": 0.4748,
+      "pushB": 0,
+      "valorB": 0.0921,
+      "aprovaB": true,
+      "golos2pA": 1.7699,
+      "golos2pB": 1.7263,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 1,
+      "finalAway": 1,
+      "pnl": -0.5,
+      "return": 0,
+      "resolvedAt": 1797698769008
+    },
+    {
+      "fixtureId": 1563346,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 7.5 cantos no jogo",
+      "match": "Wrexham vs QPR",
+      "league": "Championship",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.8,
+      "oddMinima": 1.6,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          0
+        ],
+        "amarelos": [
+          0,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Já vão 3 cantos, todos do Wrexham, e chegam mais 5 na 2ª parte. No Championship, com 0-0 ao intervalo, isso acontece em perto de 7 jogos em cada 10, e a 1.80 a odd paga bem acima do justo.",
+      "confianca": 63,
+      "probImplicita": 0.556,
+      "oddAoVivoMercado": {
+        "at": "2026-12-19T15:47:50+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Asian Handicap",
+            "linha": "0",
+            "lado": "home",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Method of 1st Goal",
+            "linha": "-",
+            "lado": "shot",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Match Corners",
+            "linha": "7",
+            "lado": "over",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Asian Corners",
+            "linha": "7.5",
+            "lado": "over",
+            "odd": 1.8
+          },
+          {
+            "mercado": "Total Corners",
+            "linha": "7.5",
+            "lado": "over",
+            "odd": 1.8
+          },
+          {
+            "mercado": "1x2 - 80 minutes",
+            "linha": "-",
+            "lado": "draw",
+            "odd": 1.8
+          }
+        ]
+      },
+      "sentAt": 1797695410785,
+      "probModeloA": 0.6258,
+      "pushA": 0,
+      "valorA": 0.1265,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.2389,
+      "golos2pB": 1.2777,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 2,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797700593095,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1563338,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 7 cantos no jogo",
+      "match": "Derby vs Lincoln",
+      "league": "Championship",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.571,
+      "oddMinima": 1.55,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          1
+        ],
+        "amarelos": [
+          2,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Já vão 3 cantos ao intervalo, por isso bastam 5 na 2ª parte para chegar aos 8. No Championship, com 0-0 ao intervalo, isso acontece em perto de 7 jogos em cada 10, e a casa paga 1.57.",
+      "confianca": 65,
+      "probImplicita": 0.637,
+      "oddAoVivoMercado": {
+        "at": "2026-12-19T15:47:57+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "7",
+            "lado": "over",
+            "odd": 1.571
+          },
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "ben house/over 0.5",
+            "odd": 1.571
+          }
+        ]
+      },
+      "sentAt": 1797695410803,
+      "probModeloA": 0.6229,
+      "pushA": 0.1542,
+      "valorA": 0.1329,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.236,
+      "golos2pB": 1.3168,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "GREEN",
+      "finalHome": 1,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797700593095,
+      "pnlSombra": 0.2855
+    },
+    {
+      "fixtureId": 1563339,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 10.5 cantos no jogo",
+      "match": "Middlesbrough vs Portsmouth",
+      "league": "Championship",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 1.833,
+      "oddMinima": 1.55,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          5,
+          1
+        ],
+        "amarelos": [
+          0,
+          2
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Já vão 6 cantos, 5 do Middlesbrough. O Portsmouth não fez um remate e passou a 1ª parte encostado lá atrás. Faltam 5 cantos na 2ª parte, e no Championship isso sai em dois de cada três jogos que estão 0-0 ao intervalo.",
+      "confianca": 64,
+      "probImplicita": 0.546,
+      "oddAoVivoMercado": {
+        "at": "2026-12-19T15:50:47+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "10",
+            "lado": "over",
+            "odd": 1.833
+          },
+          {
+            "mercado": "Match Corners",
+            "linha": "11",
+            "lado": "under",
+            "odd": 1.833
+          },
+          {
+            "mercado": "1st Goal in Interval",
+            "linha": "70",
+            "lado": "yes",
+            "odd": 1.833
+          },
+          {
+            "mercado": "1st Goal in Interval",
+            "linha": "70",
+            "lado": "no",
+            "odd": 1.833
+          },
+          {
+            "mercado": "Total Corners",
+            "linha": "10.5",
+            "lado": "over",
+            "odd": 1.833
+          },
+          {
+            "mercado": "Total Corners",
+            "linha": "10.5",
+            "lado": "under",
+            "odd": 1.833
+          }
+        ]
+      },
+      "sentAt": 1797695606494,
+      "probModeloA": 0.6434,
+      "pushA": 0,
+      "valorA": 0.1794,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.3154,
+      "golos2pB": 1.5065,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 1,
+      "finalAway": 0,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797700593095,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1557522,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 1.5 golos no jogo",
+      "match": "Leeds vs Fulham",
+      "league": "Premier League",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.2,
+      "oddMinima": 2.1,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          1
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          1
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Está 0-0, mas o Fulham joga a 2ª parte com dez: o Robinson foi expulso aos 45+4'. O Leeds já fazia 0.67 de xG contra 0.21. Na Premier, nos 0-0 ao intervalo, saem dois golos na 2ª parte em metade dos jogos, e isso com onze contra onze.",
+      "confianca": 48,
+      "probImplicita": 0.455,
+      "oddAoVivoMercado": {
+        "at": "2026-12-19T15:54:12+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Asian Handicap",
+            "linha": "-1",
+            "lado": "home",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Player Shots",
+            "linha": "-",
+            "lado": "ao tanaka/over 1.5",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Home 1st Goal in Interval",
+            "linha": "70",
+            "lado": "yes",
+            "odd": 2.2
+          },
+          {
+            "mercado": "Action In Next 1 Minutes",
+            "linha": "45",
+            "lado": "yes_throw in",
+            "odd": 2.2
+          }
+        ]
+      },
+      "sentAt": 1797695805414,
+      "probModeloA": 0.4108,
+      "pushA": 0,
+      "valorA": -0.0963,
+      "aprovaA": false,
+      "probModeloB": 0.3853,
+      "pushB": 0,
+      "valorB": -0.1524,
+      "aprovaB": false,
+      "golos2pA": 1.4076,
+      "golos2pB": 1.3343,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 3,
+      "finalAway": 0,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797700593095,
+      "pnlSombra": 0.6000000000000001
+    },
+    {
+      "fixtureId": 1555451,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 4.5 cantos na 2ª parte",
+      "match": "Lausanne vs FC ST. Gallen",
+      "league": "Super League",
+      "elapsed": 45,
+      "score": "1-1",
+      "homeGoalsAtAlert": 1,
+      "awayGoalsAtAlert": 1,
+      "odds": 1.65,
+      "oddMinima": 1.65,
+      "precoAoVivo": false,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          6,
+          3
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Já se viram 9 cantos na 1ª parte, 6 deles do Lausanne, que joga muito na área do St. Gallen. Com 1-1, os dois vão continuar a atacar. Na Super League, jogos assim ao intervalo deram 5 ou mais cantos na 2ª parte em 2 de cada 3 casos. Só vale a partir de 1.65.",
+      "confianca": 61,
+      "probImplicita": 0.606,
+      "oddAoVivoMercado": null,
+      "sentAt": 1797702873080,
+      "probModeloA": 0.6389,
+      "pushA": 0,
+      "valorA": 0.0542,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.8945,
+      "golos2pB": 1.81,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": true
+      },
+      "result": "GREEN",
+      "finalHome": 2,
+      "finalAway": 2,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797707714033,
+      "pnlSombra": 0.32499999999999996
+    },
+    {
+      "fixtureId": 1570072,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 2.5 golos no jogo",
+      "match": "Burgos vs Girona",
+      "league": "Segunda División (Espanha)",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 2.375,
+      "oddMinima": 2.2,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          1,
+          2
+        ],
+        "amarelos": [
+          1,
+          1
+        ],
+        "vermelhos": [
+          1,
+          1
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "shortlist",
+      "justificacao": "Está 0-1 e vão ficar 10 contra 10 a segunda parte toda, por isso há mais campo para os dois. O Girona tem 62% de bola e 3 remates à baliza contra 0, e o Burgos em casa vai ter de ir atrás do empate.",
+      "confianca": 46,
+      "probImplicita": 0.421,
+      "oddAoVivoMercado": {
+        "at": "2026-12-19T18:16:50+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Over/Under Line",
+            "linha": "2.5",
+            "lado": "over",
+            "odd": 2.375
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "2.5",
+            "lado": "over",
+            "odd": 2.375
+          },
+          {
+            "mercado": "Next 10 Minutes Total",
+            "linha": "50",
+            "lado": "corners 3-way/under  0.5",
+            "odd": 2.375
+          }
+        ]
+      },
+      "sentAt": 1797704297136,
+      "probModeloA": 0.44,
+      "pushA": 0,
+      "valorA": 0.0449,
+      "aprovaA": true,
+      "probModeloB": 0.3983,
+      "pushB": 0,
+      "valorB": -0.0539,
+      "aprovaB": false,
+      "golos2pA": 1.4934,
+      "golos2pB": 1.3716,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 3,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797709574185,
+      "pnlSombra": 0.6875
+    },
+    {
+      "fixtureId": 1593388,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Menos de 9.5 cantos no jogo",
+      "match": "Asteras Tripolis vs PAOK",
+      "league": "Super League 1",
+      "elapsed": 45,
+      "score": "0-1",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 1,
+      "odds": 2,
+      "oddMinima": 1.75,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          3,
+          2
+        ],
+        "amarelos": [
+          0,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Ao intervalo há 5 cantos, por isso a aposta ganha se a 2ª parte tiver 4 ou menos. Na liga grega, com um golo de diferença ao intervalo, só saíram 5 ou mais cantos na 2ª parte em cerca de 4 jogos em cada 10, e a casa paga 2.0 como se fosse cara ou coroa.",
+      "confianca": 57,
+      "probImplicita": 0.5,
+      "oddAoVivoMercado": {
+        "at": "2026-12-19T18:17:42+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "10",
+            "lado": "under",
+            "odd": 2
+          },
+          {
+            "mercado": "Over/Under Line",
+            "linha": "2.25",
+            "lado": "under",
+            "odd": 2
+          },
+          {
+            "mercado": "Away 2nd Goal in Interval",
+            "linha": "80",
+            "lado": "yes",
+            "odd": 2
+          },
+          {
+            "mercado": "Total Corners",
+            "linha": "9.5",
+            "lado": "under",
+            "odd": 2
+          }
+        ]
+      },
+      "sentAt": 1797704491203,
+      "probModeloA": 0.5425,
+      "pushA": 0,
+      "valorA": 0.0851,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.329,
+      "golos2pB": 1.5512,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 1,
+      "finalAway": 2,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797709574185,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1575572,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 1.5 golos no jogo",
+      "match": "Alverca vs GIL Vicente",
+      "league": "Primeira Liga",
+      "elapsed": 45,
+      "score": "0-0",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 0,
+      "odds": 2.625,
+      "oddMinima": 2.5,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          0,
+          1
+        ],
+        "amarelos": [
+          1,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "golos-mais-de-2026-11-09",
+      "stakeSombra": 0.5,
+      "origem": "liga",
+      "justificacao": "Está 0-0, mas o Alverca já rematou 6 vezes contra 4 e tem 0.49 de xG contra 0.13 do Gil. Na nossa liga, os 0-0 ao intervalo com números assim deram dois ou mais golos na 2ª parte em 42 a 51% dos jogos, e a casa paga como se fosse pouco mais de um em três.",
+      "confianca": 40,
+      "probImplicita": 0.381,
+      "oddAoVivoMercado": {
+        "at": "2026-12-19T18:52:51+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "6",
+            "lado": "over",
+            "odd": 2.625
+          },
+          {
+            "mercado": "Match Goals",
+            "linha": "1.5",
+            "lado": "over",
+            "odd": 2.625
+          }
+        ]
+      },
+      "sentAt": 1797706500904,
+      "probModeloA": 0.3857,
+      "pushA": 0,
+      "valorA": 0.0125,
+      "aprovaA": true,
+      "probModeloB": 0.3792,
+      "pushB": 0,
+      "valorB": -0.0047,
+      "aprovaB": false,
+      "golos2pA": 1.3355,
+      "golos2pB": 1.3169,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "RED",
+      "finalHome": 0,
+      "finalAway": 1,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797711389552,
+      "pnlSombra": -0.5
+    },
+    {
+      "fixtureId": 1550238,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Juventus marca na 2ª parte",
+      "match": "AS Roma vs Juventus",
+      "league": "Serie A",
+      "elapsed": 45,
+      "score": "0-2",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 2,
+      "odds": 1.83,
+      "oddMinima": 1.75,
+      "precoAoVivo": true,
+      "tipo": "golos",
+      "aoIntervalo": {
+        "cantos": [
+          2,
+          1
+        ],
+        "amarelos": [
+          2,
+          0
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0.5,
+      "contraFavorito": false,
+      "shadow": false,
+      "origem": "liga",
+      "justificacao": "A Juventus fez 1.57 de golos esperados contra 0.07 da Roma e 5 remates à baliza contra 1. A Roma vai ter de abrir para tentar reduzir, e isso deixa espaço à Juve para o terceiro.",
+      "confianca": 58,
+      "probImplicita": 0.546,
+      "oddAoVivoMercado": null,
+      "sentAt": 1797712622138,
+      "probModeloA": 0.5218,
+      "pushA": 0,
+      "valorA": -0.0451,
+      "aprovaA": false,
+      "probModeloB": 0.5005,
+      "pushB": 0,
+      "valorB": -0.0841,
+      "aprovaB": false,
+      "golos2pA": 1.4043,
+      "golos2pB": 1.7233,
+      "ligaForaDoTreinoA": false,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 0,
+      "finalAway": 3,
+      "pnl": 0.41500000000000004,
+      "return": 0.915,
+      "resolvedAt": 1797717681136
+    },
+    {
+      "fixtureId": 1570070,
+      "strategy": "⏸️ INTERVALO",
+      "market": "Mais de 9.5 cantos no jogo",
+      "match": "Almeria vs Valladolid",
+      "league": "Segunda División (Espanha)",
+      "elapsed": 45,
+      "score": "0-3",
+      "homeGoalsAtAlert": 0,
+      "awayGoalsAtAlert": 3,
+      "odds": 2.1,
+      "oddMinima": 1.85,
+      "precoAoVivo": true,
+      "tipo": "cantos",
+      "aoIntervalo": {
+        "cantos": [
+          5,
+          0
+        ],
+        "amarelos": [
+          0,
+          1
+        ],
+        "vermelhos": [
+          0,
+          0
+        ]
+      },
+      "padrao": "a favor",
+      "stake": 0,
+      "contraFavorito": false,
+      "shadow": true,
+      "sombraMotivo": "cantos-2026-11-30",
+      "stakeSombra": 0.5,
+      "origem": "shortlist",
+      "justificacao": "O Almería perde 0-3 em casa mas fez 5 cantos contra 0, com 62% de bola, e vai passar a 2ª parte toda ao ataque. Faltam 5 cantos para chegar aos 10.",
+      "confianca": 55,
+      "probImplicita": 0.476,
+      "oddAoVivoMercado": {
+        "at": "2026-12-19T20:50:22+00:00",
+        "fonte": "api-football odds/live",
+        "candidatos": [
+          {
+            "mercado": "Match Corners",
+            "linha": "9",
+            "lado": "over",
+            "odd": 2.1
+          },
+          {
+            "mercado": "4th Goal in Interval",
+            "linha": "70",
+            "lado": "no",
+            "odd": 2.1
+          },
+          {
+            "mercado": "Last Team to Score (3 way)",
+            "linha": "-",
+            "lado": "2",
+            "odd": 2.1
+          },
+          {
+            "mercado": "Home 1st Goal in Interval",
+            "linha": "80",
+            "lado": "no",
+            "odd": 2.1
+          },
+          {
+            "mercado": "Total Corners",
+            "linha": "9.5",
+            "lado": "over",
+            "odd": 2.1
+          }
+        ]
+      },
+      "sentAt": 1797713521023,
+      "probModeloA": 0.6081,
+      "pushA": 0,
+      "valorA": 0.277,
+      "aprovaA": true,
+      "probModeloB": null,
+      "pushB": null,
+      "valorB": null,
+      "aprovaB": null,
+      "golos2pA": 1.6068,
+      "golos2pB": 1.6268,
+      "ligaForaDoTreinoA": true,
+      "semModelo": null,
+      "probMercadoVivo": null,
+      "preJogoFonte": {
+        "x12": "Pinnacle",
+        "totais": "Pinnacle"
+      },
+      "seriaCortado": {
+        "dia8": false,
+        "hora3": false,
+        "odd170": false
+      },
+      "result": "GREEN",
+      "finalHome": 1,
+      "finalAway": 3,
+      "pnl": 0,
+      "return": 0,
+      "resolvedAt": 1797717681136,
+      "pnlSombra": 0.55
+    }
+  ]
+}
