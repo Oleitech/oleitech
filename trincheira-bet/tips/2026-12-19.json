@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T07:55:00Z",
+  "units": "stakes",
+  "notes": "Sábado cheio, mas os preços estão todos no sítio. Nos jogos grandes a casa do dono paga o que a Pinnacle paga, ou menos, e onde havia uns pontos a mais a investigação não chegou para os 75.\n\nHoje não sai nenhuma simples. O mais de 2.5 no Real Sociedad B-Córdoba tinha a fórmula dos golos a favor, mas o Córdoba chega com cinco baixas e só dois centrais, e isso só aparece num jornal de Córdoba. Sem segunda fonte, não se publica.\n\nO menos de 2.5 no Padova-Cesena foi para a gaveta: a 1xBet paga menos do que o preço justo. O Elversberg contra o Hamburgo também ficou à porta: o preço tem valor e o Hamburgo fora perde quase sempre, mas o Elversberg em casa ganha mais do que joga. Atenção que o Elversberg e o Augsburg, que jogam hoje, são pernas da múltipla A de ontem.\n\nDois curtos a meia stake: Leverkusen, Partick e Konyaspor vencem a 2.69; Ferencváros vence, ambas marcam no Grasshoppers-Luzern e Leipzig ou empate a 2.61. O mais arriscado é o segundo: o Leipzig ou empate recebe o líder depois de perder dois dos últimos três. O Konyaspor joga às 10:30, é o primeiro a ir a jogo.\n\nExposição do dia: uma stake.",
+  "tips": [],
+  "sombra": [
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Mais de 2.5 golos",
+      "fixtureId": 1570077,
+      "home": {
+        "name": "Real Sociedad II",
+        "logo": "https://media.api-sports.io/football/teams/9585.png"
+      },
+      "away": {
+        "name": "Cordoba",
+        "logo": "https://media.api-sports.io/football/teams/713.png"
+      },
+      "match": "Real Sociedad II vs Cordoba",
+      "league": "Segunda División (Espanha), 19.ª jornada",
+      "leagueId": 141,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/141.png",
+      "kickoff": "2026-12-19T17:30:00Z",
+      "odds": 1.5,
+      "bookmaker": "Bet365",
+      "score": 68,
+      "stake": 0,
+      "context_depth": "partial",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 42.5,
+        "prob_modelo": 0.726,
+        "prob_mercado": 0.634,
+        "valor": 0.089
+      },
+      "tese": "Os jogos do Córdoba fora de casa têm sempre golos: oito dos nove passaram os dois golos, com quase quatro de média, e o Córdoba marcou em todos. A Real Sociedad B sofre quase dois por jogo e só ficou três vezes sem sofrer em dezoito. Nos últimos cinco jogos de cada um, nove em dez passaram os dois golos. O risco está no lado da casa: em casa só quatro dos nove jogos da equipa B passaram os dois golos, e ficou em branco três vezes. A odd de 1.50 está abaixo do que costumamos pedir. Ficou de fora porque as baixas do Córdoba (cinco, com dois centrais castigados) só aparecem numa fonte.",
+      "factors": [
+        "Resultados API, Segunda 2026/27, Córdoba fora (n=9): 3-2, 3-2, 1-2, 3-1, 2-1, 0-1, 2-2, 3-3, 1-3 (marcador casa-fora) — mais de 2.5 em 8 de 9, média 3,89 golos; o Córdoba marcou em 9 de 9",
+        "Resultados API, Segunda 2026/27, Real Sociedad II em casa (n=9): 0-1, 1-1, 0-1, 2-3, 2-4, 1-0, 2-2, 0-3, 2-0 — mais de 2.5 em 4 de 9, média 2,78; em branco em 3",
+        "Predictions API, Segunda 2026/27 (n=18 cada): Real Sociedad II 21 marcados e 32 sofridos, 3 jogos sem sofrer; Córdoba 36 marcados e 31 sofridos, 4 sem sofrer, só 1 jogo em branco",
+        "Forma API, últimos 5 oficiais da liga: Córdoba 1-4 Castellón, 4-1 Las Palmas, 3-1 fora Cádiz, 3-0 Oviedo, 3-3 fora Mallorca (5/5 acima de 2.5); Real Sociedad II 1-2 fora Oviedo, 2-0 Leganés, 1-3 fora Valladolid, 0-3 Cádiz, 2-2 Sporting (4/5 acima de 2.5)",
+        "H2H oficial (API, Segunda): 0-2 em Córdoba (03/2026) e 1-1 (09/2025) — só dois encontros, não pesa",
+        "Fórmula de golos: mais de 2.5 a 72,6% contra 63,4% do mercado; Bet365 1.50 dá +8,9% pela fórmula. Outras casas: Pinnacle 1.52, 1xBet 1.46, Marathonbet 1.41",
+        "Odd de 1.50, abaixo dos 1.55 que costumamos pedir: entra pela fórmula dos golos, que dá mais de 2.5 a 72,6% contra 63,4% do mercado. A anterior abaixo de 1.55 foi a 07/12.",
+        "Baixas: API /injuries sem registos para as duas equipas. O Cordópolis (antevisão e conferência do Iván Ania, 18/12) dá ao Córdoba cinco baixas — Juan Gutiérrez e Álex Martín castigados, Jacobo, Fomeyem e Adilson lesionados, com só dois centrais disponíveis — e à Real Sociedad B Dani Díaz (primeira equipa) e Orobengoa (lesão longa). Fontes discordantes (a API não tem nenhuma), sem segunda fonte para estes nomes: vai para sombra",
+        "Contexto: a Real Sociedad B jogou a meio da semana (1-2 em Nottingham, Premier League International Cup, 16/12)"
+      ],
+      "sources": [
+        "API-Football: /fixtures?team=713 e 9585&season=2026&league=141, /fixtures?team=&last=8, /fixtures/headtohead, /predictions?fixture=1570077, /injuries?fixture=1570077, /odds todas as casas",
+        "golos/previsoes/2026-12-19.json (sinal true, Bet365 valor 0.089)",
+        "SportsGambler: sem página de antevisão para este jogo (a ligação devolve a listagem geral)",
+        "Pesquisa aberta «Real Sociedad B vs Córdoba previa bajas»: só resultados de épocas anteriores",
+        "Cordópolis: ivan-ania-duelo-real-b-importante (18/12) e peaje-segundo-ano-llega-real-sociedad-b-duelo-cordoba-cf; Noticias de Gipuzkoa (18/12) devolveu 406"
+      ],
+      "odd_nossa": 1.5,
+      "justo_gravado_em": "2026-12-19T07:18:54.044Z",
+      "odd_justa_ref": 1.561,
+      "prob_justa": 0.6408,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:over 2.5",
+      "ev_justo": -0.0388,
+      "justo_at": "2026-12-19T06:01:22+00:00",
+      "stake_proposta": 0.5,
+      "shadow": true,
+      "motivo_sombra": "baixas sem segunda fonte"
+    },
+    {
+      "market": "favorites",
+      "marketLabel": "Vitória",
+      "pick": "SV Elversberg vence",
+      "fixtureId": 1575264,
+      "home": {
+        "name": "SV Elversberg",
+        "logo": "https://media.api-sports.io/football/teams/1660.png"
+      },
+      "away": {
+        "name": "Hamburger SV",
+        "logo": "https://media.api-sports.io/football/teams/175.png"
+      },
+      "match": "SV Elversberg vs Hamburger SV",
+      "league": "Bundesliga (Alemanha), 14.ª jornada",
+      "leagueId": 78,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/78.png",
+      "kickoff": "2026-12-19T14:30:00Z",
+      "odds": 1.81,
+      "bookmaker": "1xBet",
+      "score": 72,
+      "stake": 0,
+      "shadow": true,
+      "context_depth": "full",
+      "motivo_sombra": "score 72, abaixo do piso de 75",
+      "tese": "O Hamburgo fora é das piores equipas da liga: duas vitórias em sete, cinco derrotas, menos de um golo marcado por jogo e mais de dois e meio sofridos, e chega sem o Muheim, o Remberg, o Omari e o Nadir. O Elversberg em casa ganhou quatro dos seis e marca quase três por jogo, e a 1xBet paga 1.81 quando a Pinnacle está a 1.74. O que trava é a qualidade do que o Elversberg faz em casa: cria 1,5 golos esperados e concede 2,0, ou seja os resultados estão acima do jogo, e nunca ficou sem sofrer em casa. Só um tipster alinhado e a API aconselha Elversberg ou empate.",
+      "factors": [
+        "FootyStats, Bundesliga 2026/27: Elversberg em casa (n=6) 67% de vitórias, 2,83 marcados e 1,83 sofridos, 0% sem sofrer, xG 1,5 e xGA 2,0; Hamburger SV fora (n=7) 29% de vitórias, 0,86 marcados e 2,57 sofridos, 57% em branco, xG 1,26 e xGA 1,99",
+        "Predictions API, Bundesliga 2026/27: Elversberg em casa 4V-0E-2D, 17-11; Hamburger SV fora 2V-0E-5D, 6-18",
+        "Classificação API: Elversberg 8.º com 19 pts (13 jogos, -1), Hamburger SV 14.º com 16 pts (-15)",
+        "Forma API, últimos 5 oficiais: Elversberg 4-1 fora Paderborn, 5-2 Stuttgart, 0-5 fora Köln, 0-1 Freiburg, 1-2 fora Dortmund (2/5); Hamburger SV 1-3 Schalke, 2-1 fora Union, 0-0 Bayern, 0-4 fora Bremen, 3-1 Gladbach (2/5, sem contar o particular com o Hajduk)",
+        "H2H oficial (API, 2. Bundesliga): 0-0 em Hamburgo (03/2025), 4-2 em Elversberg (10/2024), 0-1 em Hamburgo (02/2024), 2-1 em Elversberg (09/2023) — 2V-1E-1D para o Elversberg, 2/2 em casa",
+        "Baixas (API /injuries + SportsGambler, concordantes): Hamburger SV sem Muheim (gémeo, 3 golos em 6 jogos), Remberg (joelho, ligamentos), Omari (tornozelo) e Nadir (coxa); Elversberg sem Cole Campbell (tornozelo; a API dá-o como dúvida, o SportsGambler como lesionado)",
+        "Treinadores (API /coachs): Vincent Wagner no Elversberg desde 08/2025, Merlin Polzin no Hamburgo desde 11/2024 — sem mudanças",
+        "Preço: 1xBet 1.81, Pinnacle 1.74, Marathonbet 1.76, Bet365 1.70. SportsGambler aposta na vitória do Elversberg (cerca de 60% pela conta deles); predictions API aconselha Elversberg ou empate (45/45/10)"
+      ],
+      "sources": [
+        "API-Football: /predictions, /injuries?fixture=1575264, /fixtures/headtohead, /fixtures?team=&last=8, /standings 78/2026, /coachs, /odds todas as casas",
+        "SportsGambler: elversberg-vs-hamburger-sv-prediction-lineups-odds-2026-12-19 (baixas, onzes, forma, pick Elversberg)",
+        "FootyStats: hamburger-sv-vs-sv-07-elversberg-h2h-stats (splits casa/fora 2026/27, xG)",
+        "DailySports devolveu 403"
+      ],
+      "odd_nossa": 1.81,
+      "justo_gravado_em": "2026-12-19T07:18:54.048Z",
+      "odd_justa_ref": 1.774,
+      "prob_justa": 0.5636,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:home",
+      "ev_justo": 0.0202,
+      "justo_at": "2026-12-19T06:01:21+00:00"
+    },
+    {
+      "market": "favorites",
+      "marketLabel": "Vitória",
+      "pick": "Sevilla vence",
+      "fixtureId": 1570501,
+      "home": {
+        "name": "Sevilla",
+        "logo": "https://media.api-sports.io/football/teams/536.png"
+      },
+      "away": {
+        "name": "Racing Santander",
+        "logo": "https://media.api-sports.io/football/teams/4665.png"
+      },
+      "match": "Sevilla vs Racing Santander",
+      "league": "La Liga (Espanha), 17.ª jornada",
+      "leagueId": 140,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/140.png",
+      "kickoff": "2026-12-19T13:00:00Z",
+      "odds": 1.55,
+      "bookmaker": "1xBet",
+      "score": 68,
+      "stake": 0,
+      "shadow": true,
+      "context_depth": "partial",
+      "motivo_sombra": "score 68, abaixo do piso de 75",
+      "tese": "O Racing fora sofre muito, quase três golos por jogo, nunca ficou sem sofrer esta época e chega sem cinco jogadores, entre eles o Andrés Martín. O Sevilla em casa ganhou quatro de oito e a 1xBet paga 1.55 quando a Pinnacle está a 1.50. Mas o Sevilla tem meia enfermaria, cria pouco (menos de um golo esperado em 11 dos últimos 19 jogos, pelo SportsGambler) e o Racing não perde fora há três jogos. O SportsGambler aposta no Racing com +1.25; o Dimers dá o Sevilla a 61%.",
+      "factors": [
+        "Predictions API, La Liga 2026/27: Sevilla em casa 4V-2E-2D, 14-9; Racing fora 2V-1E-5D, 10-21, 0 jogos sem sofrer em 16",
+        "SportsGambler, últimos 10 da liga: Sevilla em casa 5V-2E-3D, 1,60 marcados e 1,10 sofridos; Racing fora 3V-2E-5D, 1,30 marcados e 2,30 sofridos",
+        "Forma API, últimos 5 oficiais: Sevilla 1-1 fora Cartagena (Taça), 0-0 fora Elche, 6-1 Málaga, 8-1 fora Atlético Paso (Taça), 4-2 fora Real Sociedad; Racing 1-1 fora Betis, 1-2 Deportivo, 1-3 fora Reddis (Taça), 3-1 fora Levante, 3-2 Real Sociedad",
+        "H2H oficial (API, La Liga): só encontros de 2010–2012 (3-0, 2-2, 2-3, 1-1) — não pesa",
+        "Baixas concordantes (API + SportsGambler): Sevilla sem Carmona, Sierra, Alfon González e Gerard/P. Fernández; Racing sem Pablo García, Gueye, Pablo Ramón, Andrés Martín e Mantilla. Isaac Romero (vermelho/coxa) só no SportsGambler; Marcão só na API — discordantes",
+        "Dimers: Sevilla 61,4%, empate 19,9%, Racing 18,7%; mais de 2.5 a 64,5%",
+        "Preço: 1xBet 1.55, Pinnacle 1.50, Marathonbet 1.51, Bet365 1.48; SportsGambler escolhe Racing +1.25 a 1.79"
+      ],
+      "sources": [
+        "API-Football: /predictions, /injuries?fixture=1570501, /fixtures/headtohead, /fixtures?team=&last=8, /odds todas as casas",
+        "SportsGambler: sevilla-vs-racing-club-santander-prediction-lineups-odds-2026-12-19",
+        "Dimers: sevilla-vs-racing-santander-prediction-12-19-2026"
+      ],
+      "odd_nossa": 1.55,
+      "justo_gravado_em": "2026-12-19T07:18:54.050Z",
+      "odd_justa_ref": 1.524,
+      "prob_justa": 0.656,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "1:home",
+      "ev_justo": 0.0168,
+      "justo_at": "2026-12-19T04:32:19+00:00"
+    },
+    {
+      "market": "over25",
+      "marketLabel": "Mais/menos 2.5 golos",
+      "pick": "Menos de 2.5 golos",
+      "fixtureId": 1601670,
+      "home": {
+        "name": "Padova",
+        "logo": "https://media.api-sports.io/football/teams/870.png"
+      },
+      "away": {
+        "name": "Cesena",
+        "logo": "https://media.api-sports.io/football/teams/509.png"
+      },
+      "match": "Padova vs Cesena",
+      "league": "Serie B (Itália), 18.ª jornada",
+      "leagueId": 136,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/136.png",
+      "kickoff": "2026-12-19T14:00:00Z",
+      "odds": 1.92,
+      "bookmaker": "Marathonbet",
+      "score": 66,
+      "stake": 0,
+      "context_depth": "partial",
+      "modelo": "gap",
+      "gap": {
+        "pressao": 43,
+        "prob_modelo": 0.556,
+        "prob_mercado": 0.496,
+        "valor": 0.067
+      },
+      "tese": "O Padova em casa e o Cesena fora jogam jogos fechados: em cinco dos oito de cada lado não houve mais de dois golos, e a média é a mesma, 2,38. O Cesena perdeu os últimos três e ficou em branco em dois, e o Padova não ganha há seis jogos e marca um golo por jogo. O que pode estragar é o Padova andar a sofrer: quatro dos últimos cinco jogos dele passaram os dois golos, quase todos fora, e o último entre os dois deu 3-4. Sem antevisão com baixas para confirmar.",
+      "factors": [
+        "Resultados API, Serie B 2026/27, Padova em casa (n=8): 1-1, 1-0, 0-2, 1-2, 2-0, 2-2, 1-2, 1-1 — mais de 2.5 só em 3 de 8, média 2,38",
+        "Resultados API, Serie B 2026/27, Cesena fora (n=8): 1-2, 1-1, 2-0, 3-0, 1-1, 0-2, 1-1, 2-1 (marcador casa-fora) — mais de 2.5 em 3 de 8, média 2,38",
+        "Forma API, últimos 5 oficiais: Padova 1-2 fora Juve Stabia, 1-3 fora Benevento, 1-1 Vicenza, 0-3 fora Modena, 1-2 Sampdoria (4/5 acima de 2.5 — o sinal contra); Cesena 0-1 Palermo, 1-2 fora Arezzo, 0-2 Carrarese, 1-1 fora Vicenza, 5-1 Ascoli (2/5 acima de 2.5)",
+        "Predictions API, Serie B 2026/27: Padova 17 marcados e 25 sofridos em 17 jogos; Cesena 21-21 em 17",
+        "H2H oficial (API): 3-4 em Cesena (05/2026, Serie B), 1-1 em Pádua (12/2025, Serie B), 3-1 Cesena (Taça, 08/2024), 0-0 e 0-2 (Serie C, 2020–21)",
+        "Fórmula de golos: menos de 2.5 a 55,6% contra 49,6% do mercado; Marathonbet 1.92 dá +6,7%. Outras casas: Bet365 1.90, 1xBet 1.92, Pinnacle 1.92",
+        "Banda 1.90–2.10: decide o preço justo contra a 1xBet no fecho do ficheiro (pode passar para sombra)",
+        "Baixas: API /injuries sem registos; o SportsGambler não tem antevisão deste jogo — sem segunda fonte, context_depth partial"
+      ],
+      "sources": [
+        "API-Football: /fixtures?team=870 e 509&season=2026&league=136, /fixtures?team=&last=8, /fixtures/headtohead, /predictions?fixture=1601670, /injuries?fixture=1601670, /odds todas as casas",
+        "golos/previsoes/2026-12-19.json (sinal true, Marathonbet valor 0.067, Bet365 0.056)",
+        "SportsGambler: sem página de antevisão para este jogo"
+      ],
+      "odd_nossa": 1.92,
+      "justo_gravado_em": "2026-12-19T07:18:54.046Z",
+      "odd_justa_ref": 1.974,
+      "prob_justa": 0.5067,
+      "fonte_justa": "Pinnacle",
+      "mercado_ref": "5:under 2.5",
+      "ev_justo": -0.0271,
+      "justo_at": "2026-12-19T03:22:15+00:00",
+      "banda_190_210": true,
+      "odd_1xbet": 1.92,
+      "ev_publicacao": -0.0271,
+      "stake_proposta": 0.5,
+      "shadow": true,
+      "motivo_sombra": "Odd 1.92, na banda 1.90–2.10 sem valor: EV -2.7% na 1xBet a 1.92 contra o justo 1.974 (Pinnacle), abaixo de +2% (decisão do dono 09/11)."
+    }
+  ],
+  "accumulators": [
+    {
+      "label": "curto",
+      "combined_odds": 2.69,
+      "score": 65,
+      "stake": 0.5,
+      "bookmaker": "1xBet",
+      "notes": "Três vitórias de três ligas diferentes (Bundesliga, Championship escocês, Süper Lig), tudo na 1xBet. A perna mais fraca é o Konyaspor, que em casa perde tanto como ganha, mas recebe o último, com uma vitória em quinze.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1575259,
+          "match": "Bayer Leverkusen vs Eintracht Frankfurt",
+          "league": "Bundesliga (Alemanha), 14.ª jornada",
+          "leagueId": 78,
+          "pick": "Bayer Leverkusen vence",
+          "odds": 1.47,
+          "kickoff": "2026-12-19T14:30:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 3-0 fora Bremen, 4-0 Beşiktaş (Liga Europa), 3-1 Gladbach, 4-5 Leipzig (Taça), 2-1 fora Dortmund — 4/5 vitórias",
+            "H2H oficial (API, Bundesliga), do lado do Leverkusen: 3-1 fora (01/2026), 3-1 (09/2025), 4-1 fora (03/2025), 2-1 (10/2024), 5-1 fora (05/2024) — 5/5",
+            "Predictions API, Bundesliga 2026/27: Leverkusen em casa 5V em 6, 17-6; Frankfurt fora 1V-4E-2D, 12-17",
+            "Baixas (API): Andrich e Eichhorn no Leverkusen, Koch no Frankfurt",
+            "Preço: 1xBet 1.47, Pinnacle 1.44, Bet365 1.42"
+          ],
+          "odd_nossa": 1.47,
+          "justo_gravado_em": "2026-12-19T07:18:54.051Z",
+          "odd_justa_ref": 1.461,
+          "prob_justa": 0.6843,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": 0.0059,
+          "justo_at": "2026-12-19T06:01:21+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1556918,
+          "match": "Partick vs Ayr Utd",
+          "league": "Championship (Escócia), 19.ª jornada",
+          "leagueId": 180,
+          "pick": "Partick vence",
+          "odds": 1.41,
+          "kickoff": "2026-12-19T15:00:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 4-1 fora Arbroath, 1-1 Dunfermline, 4-1 fora Elgin (Taça), 3-3 fora East Kilbride (Challenge Cup), 2-0 fora Raith — 3/5 vitórias, 5/5 sem perder",
+            "H2H oficial (API), do lado do Partick: 1-0 fora (10/2026), 1-0 (09/2026), 1-1 fora (04/2026), 2-1 (01/2026), 0-0 fora (12/2025) — 3/5 vitórias, 5/5 sem perder",
+            "Predictions API, Championship escocês 2026/27: Partick em casa 5V-3E-1D, 15-6, 6 jogos sem sofrer; Ayr fora 2V-2E-4D, 6-10",
+            "Baixas: API /injuries sem registos",
+            "Preço: 1xBet 1.41, Pinnacle 1.48, Bet365 1.45"
+          ],
+          "odd_nossa": 1.41,
+          "justo_gravado_em": "2026-12-19T07:18:54.053Z",
+          "odd_justa_ref": 1.515,
+          "prob_justa": 0.6599,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0695,
+          "justo_at": "2026-12-19T04:16:17+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1584508,
+          "match": "Konyaspor vs Eyüpspor",
+          "league": "Süper Lig (Turquia), 16.ª jornada",
+          "leagueId": 203,
+          "pick": "Konyaspor vence",
+          "odds": 1.3,
+          "kickoff": "2026-12-19T10:30:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 1-3 fora Göztepe, 2-0 Gaziantep, 2-0 fora Karabük (Taça), 2-1 fora Alanyaspor, 2-4 Beşiktaş — 3/5 vitórias",
+            "H2H oficial (API), do lado do Konyaspor: 1-0 fora (Taça, 03/2026), 1-1 (01/2026), 4-1 fora (08/2025), 1-2 fora (03/2025), 3-1 (Taça, 02/2025) — 3/5",
+            "Predictions API, Süper Lig 2026/27: Eyüpspor com 1 vitória em 15, 4 golos marcados e 40 sofridos, em branco em 12; Konyaspor em casa 3V-1E-4D",
+            "Baixas (API): Konyaspor sem Awaziem, Colley, Demirbag (lesões) e Bosluk (vermelho); Eyüpspor com três dúvidas",
+            "Preço: 1xBet 1.30, Pinnacle 1.29, Bet365 1.28"
+          ],
+          "odd_nossa": 1.3,
+          "justo_gravado_em": "2026-12-19T07:18:54.054Z",
+          "odd_justa_ref": 1.306,
+          "prob_justa": 0.7659,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0044,
+          "justo_at": "2026-12-19T02:55:15+00:00"
+        }
+      ]
+    },
+    {
+      "label": "curto",
+      "combined_odds": 2.61,
+      "score": 65,
+      "stake": 0.5,
+      "bookmaker": "1xBet",
+      "notes": "Hungria, Suíça e Alemanha, tudo na 1xBet. Uma só perna de ambas marcam (Grasshoppers-Luzern), porque já não havia vitórias elegíveis por usar. O Leipzig ou empate é a perna mais fraca: o Leipzig perdeu dois dos últimos três da liga e recebe o líder.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1560308,
+          "match": "Ujpest vs Ferencvarosi TC",
+          "league": "NB I (Hungria), 18.ª jornada",
+          "leagueId": 271,
+          "pick": "Ferencvarosi TC vence",
+          "odds": 1.5,
+          "kickoff": "2026-12-19T17:30:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 1-0 Puskás Akadémia, 1-2 fora Lech Poznan (Liga Europa), 3-0 fora Honvéd, 1-0 Honvéd, 1-0 Zalaegerszeg — 4/5 vitórias",
+            "H2H oficial (API, NB I), do lado do Ferencváros: 2-2 (09/2026), 5-0 fora (05/2026), 3-0 (02/2026), 1-1 fora (10/2025), 2-0 (04/2025) — 3/5 vitórias, 5/5 sem perder",
+            "Baixas: API /injuries sem registos",
+            "Preço: 1xBet 1.50, Pinnacle 1.57, Bet365 1.55"
+          ],
+          "odd_nossa": 1.5,
+          "justo_gravado_em": "2026-12-19T07:18:54.056Z",
+          "odd_justa_ref": 1.616,
+          "prob_justa": 0.6188,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:away",
+          "ev_justo": -0.0718,
+          "justo_at": "2026-12-19T04:23:13+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1555450,
+          "match": "Grasshoppers vs FC Luzern",
+          "league": "Super League (Suíça), 18.ª jornada",
+          "leagueId": 207,
+          "pick": "Ambas marcam: Sim",
+          "odds": 1.36,
+          "kickoff": "2026-12-19T17:00:00Z",
+          "score": 65,
+          "factors": [
+            "H2H oficial (API, Super League): 1-5 fora (09/2026), 1-2 (04/2026), 3-4 fora (02/2026), 0-6 fora (11/2025), 2-3 (07/2025) — ambas marcaram em 4/5",
+            "Forma API, últimos 5 oficiais: Grasshoppers 2-2, 1-3, 1-5 (Taça), 2-1, 1-2 — ambas marcaram 5/5; Luzern 4-2, 3-3, 1-2 (Taça), 2-2, 2-0 — 4/5",
+            "Predictions API, Super League 2026/27: Grasshoppers sofreu 37 em 17 (1 jogo sem sofrer em casa); Luzern só ficou em branco 2 vezes em 17",
+            "Baixas: API /injuries sem registos",
+            "Preço: 1xBet 1.36, Bet365 1.40"
+          ],
+          "odd_nossa": 1.36,
+          "justo_gravado_em": "2026-12-19T07:18:54.057Z",
+          "odd_justa_ref": 1.421,
+          "prob_justa": 0.7037,
+          "fonte_justa": "mediana 5 casas",
+          "mercado_ref": "8:yes",
+          "ev_justo": -0.0429,
+          "justo_at": "2026-12-19T04:13:20+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1575258,
+          "match": "RB Leipzig vs Borussia Dortmund",
+          "league": "Bundesliga (Alemanha), 14.ª jornada",
+          "leagueId": 78,
+          "pick": "RB Leipzig ou empate (dupla hipótese 1X)",
+          "odds": 1.28,
+          "kickoff": "2026-12-19T17:30:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 1-4 fora Köln, 1-1 fora Manchester United (Champions), 1-3 Mainz, 5-4 fora Leverkusen (Taça), 2-2 fora Freiburg — 3/5 sem perder",
+            "H2H oficial (API), do lado do Leipzig: 2-2 (02/2026), 1-1 fora (10/2025), 2-0 (03/2025), 1-2 fora (11/2024), 4-1 (04/2024) — 4/5 sem perder; em casa 3V-1E nos últimos quatro",
+            "Predictions API, Bundesliga 2026/27: Leipzig em casa 5V-0E-1D, 24-5; Dortmund fora 4V-2E-0D, 8-4 (o risco da perna)",
+            "Baixas (API): Leipzig sem Guiu, Ouedraogo e Seiwald; Dortmund sem Kobel, Can, Nmecha (castigo), Reggiani, Inácio e Konstantelias",
+            "Preço: 1xBet 1.28 (justo pela Pinnacle 1X2 ~1.30)"
+          ],
+          "odd_nossa": 1.28,
+          "justo_gravado_em": "2026-12-19T07:18:54.058Z",
+          "odd_justa_ref": 1.291,
+          "prob_justa": 0.7748,
+          "fonte_justa": "Pinnacle 1X2",
+          "mercado_ref": "1:Home/Draw",
+          "ev_justo": -0.0082,
+          "justo_at": "2026-12-19T06:01:21+00:00"
+        }
+      ]
+    },
+    {
+      "label": "curto-vence",
+      "combined_odds": 2.69,
+      "score": 65,
+      "stake": 0,
+      "shadow": true,
+      "igual_ao_real": true,
+      "bookmaker": "1xBet",
+      "notes": "Igual ao primeiro curto: já são três vitórias, não há nada para trocar.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1575259,
+          "match": "Bayer Leverkusen vs Eintracht Frankfurt",
+          "league": "Bundesliga (Alemanha), 14.ª jornada",
+          "leagueId": 78,
+          "pick": "Bayer Leverkusen vence",
+          "odds": 1.47,
+          "kickoff": "2026-12-19T14:30:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 3-0 fora Bremen, 4-0 Beşiktaş (Liga Europa), 3-1 Gladbach, 4-5 Leipzig (Taça), 2-1 fora Dortmund — 4/5 vitórias",
+            "H2H oficial (API, Bundesliga), do lado do Leverkusen: 3-1 fora (01/2026), 3-1 (09/2025), 4-1 fora (03/2025), 2-1 (10/2024), 5-1 fora (05/2024) — 5/5",
+            "Preço: 1xBet 1.47, Pinnacle 1.44, Bet365 1.42"
+          ],
+          "odd_nossa": 1.47,
+          "justo_gravado_em": "2026-12-19T07:18:54.059Z",
+          "odd_justa_ref": 1.461,
+          "prob_justa": 0.6843,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": 0.0059,
+          "justo_at": "2026-12-19T06:01:21+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1556918,
+          "match": "Partick vs Ayr Utd",
+          "league": "Championship (Escócia), 19.ª jornada",
+          "leagueId": 180,
+          "pick": "Partick vence",
+          "odds": 1.41,
+          "kickoff": "2026-12-19T15:00:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 4-1 fora Arbroath, 1-1 Dunfermline, 4-1 fora Elgin (Taça), 3-3 fora East Kilbride (Challenge Cup), 2-0 fora Raith — 3/5 vitórias, 5/5 sem perder",
+            "H2H oficial (API), do lado do Partick: 1-0 fora (10/2026), 1-0 (09/2026), 1-1 fora (04/2026), 2-1 (01/2026), 0-0 fora (12/2025) — 3/5 vitórias, 5/5 sem perder",
+            "Preço: 1xBet 1.41, Pinnacle 1.48, Bet365 1.45"
+          ],
+          "odd_nossa": 1.41,
+          "justo_gravado_em": "2026-12-19T07:18:54.059Z",
+          "odd_justa_ref": 1.515,
+          "prob_justa": 0.6599,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0695,
+          "justo_at": "2026-12-19T04:16:17+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "fixtureId": 1584508,
+          "match": "Konyaspor vs Eyüpspor",
+          "league": "Süper Lig (Turquia), 16.ª jornada",
+          "leagueId": 203,
+          "pick": "Konyaspor vence",
+          "odds": 1.3,
+          "kickoff": "2026-12-19T10:30:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 1-3 fora Göztepe, 2-0 Gaziantep, 2-0 fora Karabük (Taça), 2-1 fora Alanyaspor, 2-4 Beşiktaş — 3/5 vitórias",
+            "H2H oficial (API), do lado do Konyaspor: 1-0 fora (Taça, 03/2026), 1-1 (01/2026), 4-1 fora (08/2025), 1-2 fora (03/2025), 3-1 (Taça, 02/2025) — 3/5",
+            "Preço: 1xBet 1.30, Pinnacle 1.29, Bet365 1.28"
+          ],
+          "odd_nossa": 1.3,
+          "justo_gravado_em": "2026-12-19T07:18:54.059Z",
+          "odd_justa_ref": 1.306,
+          "prob_justa": 0.7659,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "1:home",
+          "ev_justo": -0.0044,
+          "justo_at": "2026-12-19T02:55:15+00:00"
+        }
+      ]
+    },
+    {
+      "label": "corvo",
+      "combined_odds": 1.95,
+      "score": 65,
+      "stake": 0,
+      "shadow": true,
+      "bookmaker": "Marathonbet",
+      "notes": "Em sombra desde 10/11, sem stake. Sem sobreposição com as tips nem com os curtos.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "Marathonbet",
+          "fixtureId": 1584505,
+          "match": "Galatasaray vs Alanyaspor",
+          "league": "Süper Lig (Turquia), 16.ª jornada",
+          "leagueId": 203,
+          "pick": "Galatasaray vence e menos de 5.5 golos",
+          "odds": 1.4,
+          "kickoff": "2026-12-19T16:00:00Z",
+          "score": 65,
+          "factors": [
+            "H2H oficial (API), do lado do Galatasaray: 2-1 fora (Taça, 03/2026), 3-1 (02/2026), 1-0 fora (09/2025), 2-1 fora (03/2025), 1-0 (10/2024) — 5/5 vitórias, nenhum com mais de 4 golos",
+            "Forma API, últimos 5 oficiais: 4-0 fora Eyüpspor, 3-3 fora AEK (Champions), 3-2 Rizespor, 1-1 fora Beşiktaş, 1-0 Aston Villa (Champions) — 3/5 vitórias",
+            "SportsGambler, últimos 10 da liga: Galatasaray em casa 9V-1E-0D, 4,10 golos por jogo (o risco do total); Alanyaspor fora 2V-3E-5D, 0,80 marcados",
+            "Baixas discordantes: API dá Osimhen e Rafael Leão fora; SportsGambler lista só Carlos Cuesta (anca), mas o onze provável deles não tem nem Osimhen nem Leão",
+            "Preço: Marathonbet 1.40 (Result/Total Goals, Home/Under 5.5); vitória simples 1.18 na 1xBet e na Pinnacle"
+          ],
+          "odd_nossa": 1.4,
+          "justo_gravado_em": "2026-12-19T07:18:54.059Z",
+          "odd_justa_ref": 1.496,
+          "prob_justa": 0.6685,
+          "fonte_justa": "Pinnacle Poisson",
+          "mercado_ref": "poisson Home/under 5.5",
+          "ev_justo": -0.0641,
+          "justo_at": "2026-12-19T06:01:20+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "Marathonbet",
+          "fixtureId": 1570495,
+          "match": "Barcelona vs Real Sociedad",
+          "league": "La Liga (Espanha), 17.ª jornada",
+          "leagueId": 140,
+          "pick": "Barcelona vence e menos de 6.5 golos",
+          "odds": 1.39,
+          "kickoff": "2026-12-19T20:00:00Z",
+          "score": 65,
+          "factors": [
+            "Forma API, últimos 5 oficiais: 3-0 fora Zaragoza (Taça), 6-0 fora Málaga, 2-1 Manchester City (Champions), 4-1 Celta, 2-1 Atlético — 5/5 vitórias",
+            "H2H oficial (API, La Liga), do lado do Barcelona: 1-2 fora (01/2026), 2-1 (09/2025), 4-0 (03/2025), 0-1 fora (11/2024), 2-0 (05/2024) — 3/5 vitórias, nenhum com mais de 4 golos",
+            "Predictions API, La Liga 2026/27: Barcelona 16V em 17, em casa 33-11 em 9 (média de 4,9 golos por jogo — o risco do total); SportsGambler dá 4,80 golos por jogo nos últimos 10 em casa",
+            "Baixas: API e SportsGambler concordam em Lamine Yamal, De Jong e Bardghji; Christensen só na API, Pedri e Abdelkarim só no SportsGambler. Real Sociedad sem Odriozola, Barrenetxea e Ochieng (concordantes)",
+            "Preço: Marathonbet 1.39 (Result/Total Goals, Home/Under 6.5); vitória simples 1.15 na 1xBet"
+          ],
+          "odd_nossa": 1.39,
+          "justo_gravado_em": "2026-12-19T07:18:54.062Z",
+          "justo_motivo": "nenhuma casa com o mercado completo"
+        }
+      ]
+    }
+  ]
+}
