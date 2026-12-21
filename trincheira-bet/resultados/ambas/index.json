@@ -1,15 +1,15 @@
 {
-  "atualizado": "2026-12-21T07:18:36.045Z",
+  "atualizado": "2026-12-21T23:02:45.615Z",
   "units": "stakes",
   "resumo": {
     "escolhas": 42,
-    "liquidadas": 41,
+    "liquidadas": 42,
     "acertos": 27,
-    "clvMedio": -0.0611,
-    "nClv": 41,
+    "clvMedio": -0.061,
+    "nClv": 42,
     "comStake": 0,
     "pnl": 0,
-    "pnlSombra": 0.15,
+    "pnlSombra": -0.35,
     "live": {
       "escolhas": 0,
       "liquidadas": 0,
@@ -33,11 +33,11 @@
       "semValor": true,
       "pVisitanteMarca": 0.9688,
       "pCasaMarca": 0.7007,
-      "result": null,
-      "final": null,
-      "clv": null,
+      "result": "RED",
+      "final": "0-1",
+      "clv": -0.0557,
       "pnl": 0,
-      "pnlSombra": null,
+      "pnlSombra": -0.5,
       "live": []
     },
     {
