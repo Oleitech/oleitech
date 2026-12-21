@@ -29,10 +29,14 @@
             "minha_prob": 0.41,
             "prob_da_casa": 0.485,
             "edge": -21.6,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": true,
+            "retorno": 0.91
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 34,
+          "quem_acertou": "casa",
+          "erro_modelo": 5.3,
+          "erro_casa": 3.5
         },
         "baliza": {
           "previsao_bruta": 9.8,
@@ -48,10 +52,14 @@
             "minha_prob": 0.419,
             "prob_da_casa": 0.515,
             "edge": -24.5,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": true,
+            "retorno": 0.8
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 12,
+          "quem_acertou": "casa",
+          "erro_modelo": 2.6,
+          "erro_casa": 1.5
         }
       }
     },
@@ -81,10 +89,14 @@
             "minha_prob": 0.408,
             "prob_da_casa": 0.485,
             "edge": -22.1,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": true,
+            "retorno": 0.91
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 32,
+          "quem_acertou": "casa",
+          "erro_modelo": 5.4,
+          "erro_casa": 4.5
         },
         "baliza": {
           "previsao_bruta": 8.1,
@@ -100,10 +112,14 @@
             "minha_prob": 0.281,
             "prob_da_casa": 0.515,
             "edge": -49.5,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": true,
+            "retorno": 0.8
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 13,
+          "quem_acertou": "casa",
+          "erro_modelo": 4.8,
+          "erro_casa": 3.5
         }
       }
     },
@@ -133,10 +149,14 @@
             "minha_prob": 0.507,
             "prob_da_casa": 0.485,
             "edge": -3.1,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": false,
+            "retorno": -1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 26,
+          "quem_acertou": "casa",
+          "erro_modelo": 2.1,
+          "erro_casa": 1.5
         },
         "baliza": {
           "previsao_bruta": 8.1,
@@ -152,10 +172,14 @@
             "minha_prob": 0.528,
             "prob_da_casa": 0.557,
             "edge": -11.9,
-            "margem": 7.5
+            "margem": 7.5,
+            "teria_ganho": true,
+            "retorno": 0.67
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 8,
+          "quem_acertou": "modelo",
+          "erro_modelo": 0.2,
+          "erro_casa": 0.5
         }
       }
     },
@@ -185,10 +209,14 @@
             "minha_prob": 0.547,
             "prob_da_casa": 0.515,
             "edge": -1.6,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": false,
+            "retorno": -1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 23,
+          "quem_acertou": "casa",
+          "erro_modelo": 2.7,
+          "erro_casa": 2.5
         },
         "baliza": {
           "previsao_bruta": 9.6,
@@ -204,10 +232,14 @@
             "minha_prob": 0.517,
             "prob_da_casa": 0.464,
             "edge": 3.4,
-            "margem": 7.8
+            "margem": 7.8,
+            "teria_ganho": true,
+            "retorno": 1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 9,
+          "quem_acertou": "modelo",
+          "erro_modelo": 0.1,
+          "erro_casa": 0.5
         }
       }
     },
@@ -237,10 +269,14 @@
             "minha_prob": 0.396,
             "prob_da_casa": 0.515,
             "edge": -28.8,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": true,
+            "retorno": 0.8
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 34,
+          "quem_acertou": "casa",
+          "erro_modelo": 5.5,
+          "erro_casa": 4.5
         },
         "baliza": {
           "previsao_bruta": 9,
@@ -256,10 +292,14 @@
             "minha_prob": 0.279,
             "prob_da_casa": 0.5,
             "edge": -48.9,
-            "margem": 9.3
+            "margem": 9.3,
+            "teria_ganho": true,
+            "retorno": 0.83
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 13,
+          "quem_acertou": "casa",
+          "erro_modelo": 3.8,
+          "erro_casa": 2.5
         }
       }
     },
@@ -289,10 +329,14 @@
             "minha_prob": 0.586,
             "prob_da_casa": 0.5,
             "edge": 7.3,
-            "margem": 9.3
+            "margem": 9.3,
+            "teria_ganho": true,
+            "retorno": 0.83
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 30,
+          "quem_acertou": "modelo",
+          "erro_modelo": 3.7,
+          "erro_casa": 4.5
         },
         "baliza": {
           "previsao_bruta": 9.7,
@@ -308,10 +352,14 @@
             "minha_prob": 0.542,
             "prob_da_casa": 0.557,
             "edge": -9.6,
-            "margem": 7.5
+            "margem": 7.5,
+            "teria_ganho": true,
+            "retorno": 0.67
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 9,
+          "quem_acertou": "modelo",
+          "erro_modelo": 0.3,
+          "erro_casa": 0.5
         }
       }
     },
@@ -341,10 +389,14 @@
             "minha_prob": 0.571,
             "prob_da_casa": 0.5,
             "edge": 4.6,
-            "margem": 9.3
+            "margem": 9.3,
+            "teria_ganho": false,
+            "retorno": -1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 27,
+          "quem_acertou": "casa",
+          "erro_modelo": 2,
+          "erro_casa": 0.5
         },
         "baliza": {
           "previsao_bruta": 10.5,
@@ -360,10 +412,14 @@
             "minha_prob": 0.462,
             "prob_da_casa": 0.515,
             "edge": -16.8,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": true,
+            "retorno": 0.8
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 12,
+          "quem_acertou": "modelo",
+          "erro_modelo": 2.3,
+          "erro_casa": 2.5
         }
       }
     },
@@ -393,10 +449,14 @@
             "minha_prob": 0.602,
             "prob_da_casa": 0.485,
             "edge": 15,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": true,
+            "retorno": 0.91
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 32,
+          "quem_acertou": "modelo",
+          "erro_modelo": 1.5,
+          "erro_casa": 2.5
         }
       }
     },
@@ -426,10 +486,14 @@
             "minha_prob": 0.465,
             "prob_da_casa": 0.464,
             "edge": -7,
-            "margem": 7.8
+            "margem": 7.8,
+            "teria_ganho": false,
+            "retorno": -1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 25,
+          "quem_acertou": "modelo",
+          "erro_modelo": 0.5,
+          "erro_casa": 1.5
         },
         "baliza": {
           "previsao_bruta": 8.3,
@@ -445,10 +509,14 @@
             "minha_prob": 0.433,
             "prob_da_casa": 0.5,
             "edge": -20.8,
-            "margem": 9.3
+            "margem": 9.3,
+            "teria_ganho": true,
+            "retorno": 0.83
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 9,
+          "quem_acertou": "empate",
+          "erro_modelo": 0.5,
+          "erro_casa": 0.5
         }
       }
     },
@@ -478,10 +546,14 @@
             "minha_prob": 0.643,
             "prob_da_casa": 0.5,
             "edge": 17.7,
-            "margem": 9.3
+            "margem": 9.3,
+            "teria_ganho": false,
+            "retorno": -1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 21,
+          "quem_acertou": "casa",
+          "erro_modelo": 7.1,
+          "erro_casa": 5.5
         },
         "baliza": {
           "previsao_bruta": 9.2,
@@ -497,10 +569,14 @@
             "minha_prob": 0.504,
             "prob_da_casa": 0.464,
             "edge": 0.8,
-            "margem": 7.8
+            "margem": 7.8,
+            "teria_ganho": false,
+            "retorno": -1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 4,
+          "quem_acertou": "casa",
+          "erro_modelo": 5,
+          "erro_casa": 4.5
         }
       }
     },
@@ -530,10 +606,14 @@
             "minha_prob": 0.532,
             "prob_da_casa": 0.5,
             "edge": -2.6,
-            "margem": 9.3
+            "margem": 9.3,
+            "teria_ganho": true,
+            "retorno": 0.83
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 34,
+          "quem_acertou": "empate",
+          "erro_modelo": 5.5,
+          "erro_casa": 5.5
         },
         "baliza": {
           "previsao_bruta": 9.7,
@@ -549,10 +629,14 @@
             "minha_prob": 0.453,
             "prob_da_casa": 0.464,
             "edge": -9.3,
-            "margem": 7.8
+            "margem": 7.8,
+            "teria_ganho": true,
+            "retorno": 1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 10,
+          "quem_acertou": "modelo",
+          "erro_modelo": 0.4,
+          "erro_casa": 0.5
         }
       }
     },
@@ -582,10 +666,14 @@
             "minha_prob": 0.476,
             "prob_da_casa": 0.515,
             "edge": -14.3,
-            "margem": 7.9
+            "margem": 7.9,
+            "teria_ganho": false,
+            "retorno": -1
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 28,
+          "quem_acertou": "modelo",
+          "erro_modelo": 0.7,
+          "erro_casa": 1.5
         },
         "baliza": {
           "previsao_bruta": 10.4,
@@ -601,12 +689,40 @@
             "minha_prob": 0.351,
             "prob_da_casa": 0.536,
             "edge": -39.3,
-            "margem": 7.8
+            "margem": 7.8,
+            "teria_ganho": true,
+            "retorno": 0.73
           },
-          "real": null,
-          "quem_acertou": null
+          "real": 13,
+          "quem_acertou": "casa",
+          "erro_modelo": 3.2,
+          "erro_casa": 1.5
         }
       }
     }
-  ]
+  ],
+  "avaliado_em": "2026-12-21T07:00:46.457Z",
+  "balanco": {
+    "quem_ficou_mais_perto": {
+      "modelo": 9,
+      "casa": 12,
+      "empate": 2
+    },
+    "por_mercado": {
+      "remates": {
+        "modelo": 4,
+        "casa": 7,
+        "empate": 1
+      },
+      "baliza": {
+        "modelo": 5,
+        "casa": 5,
+        "empate": 1
+      }
+    },
+    "se_tivesse_apostado": {
+      "linhas": 23,
+      "retorno_em_stakes": 6.32
+    }
+  }
 }

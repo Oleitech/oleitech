@@ -1,0 +1,75 @@
+{
+  "gerado": "2026-12-21T07:02:50.372Z",
+  "aposta": false,
+  "nota": "Sombra, excepto o campo aposta (Eredivisie e Bundesliga, desde 09/10/2026): esse vira tip baliza pelo tips/WORKFLOW.md.",
+  "jogos": [
+    {
+      "fixture": 1575578,
+      "data": "2026-12-21T18:45:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "Rio Ave - Benfica",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": 1.149,
+      "def": -1.227,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1557521,
+      "data": "2026-12-21T20:00:00+00:00",
+      "liga": "Premier",
+      "jogo": "Chelsea - Aston Villa",
+      "jogos_tabela": 15,
+      "amostra_fraca": false,
+      "atq": 0.964,
+      "def": -1.46,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    },
+    {
+      "fixture": 1570494,
+      "data": "2026-12-21T20:00:00+00:00",
+      "liga": "La Liga",
+      "jogo": "Athletic Club - Real Betis",
+      "jogos_tabela": 16,
+      "amostra_fraca": false,
+      "atq": 0.328,
+      "def": 0.219,
+      "zona": null
+    },
+    {
+      "fixture": 1575576,
+      "data": "2026-12-21T20:45:00+00:00",
+      "liga": "Primeira Liga",
+      "jogo": "Famalicao - FC Porto",
+      "jogos_tabela": 14,
+      "amostra_fraca": false,
+      "atq": 1.149,
+      "def": -0.585,
+      "zona": "ataque",
+      "linhas": {
+        "baliza_7_5": null,
+        "baliza_8_5": null
+      },
+      "historico": {
+        "baliza_7_5": 0.731,
+        "baliza_8_5": 0.565
+      }
+    }
+  ]
+}
