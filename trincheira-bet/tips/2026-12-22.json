@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:12:13Z",
+  "units": "stakes",
+  "notes": "Terça-feira magra, já com o Natal à porta: a Supertaça italiana em Milão, o Sporting e o Braga em casa, taça na Turquia e pouco mais. Hoje não há tip simples, e não se força.\n\nO jogo que esteve mais perto foi o Inter-Lazio, em ambas marcam a 1.55. As duas equipas marcaram em todos os jogos do campeonato, mas a Lazio ficou em branco em quatro dos últimos cinco contra o Inter e o preço está em cima do mínimo, sem folga nenhuma. Fica só em registo, sem dinheiro. O Sporting paga 1.18 e o Braga 1.44: nenhum chega para tip. O modelo de golos também não deu sinal.\n\nSai um curto a meia stake, a 2.54: mais de 1.5 golos no Abu Qair-Wadi Degla, no Police-URA e no Sumqayıt-Kapaz. É um bilhete arriscado, e convém sabê-lo. São ligas pequenas, com pouca informação sobre baixas. A perna mais fraca é a do Uganda, porque as duas equipas têm tido muitos jogos fechados esta época. A mais firme é a do Azerbaijão: o Sumqayıt em casa quase sempre dá golos.\n\nO Konyaspor na Taça ficou de fora: em 90 minutos só ganhou dois dos quatro jogos oficiais com o Ümraniyespor.\n\nHoje não há múltipla da jornada.\n\nExposição do dia: meia stake.",
+  "tips": [],
+  "sombra": [
+    {
+      "market": "btts",
+      "marketLabel": "Ambas marcam",
+      "pick": "Ambas marcam: Sim",
+      "fixtureId": 1643514,
+      "home": {
+        "name": "Inter",
+        "logo": "https://media.api-sports.io/football/teams/505.png"
+      },
+      "away": {
+        "name": "Lazio",
+        "logo": "https://media.api-sports.io/football/teams/487.png"
+      },
+      "match": "Inter vs Lazio",
+      "league": "Supertaça de Itália, final",
+      "leagueId": 547,
+      "leagueLogo": "https://media.api-sports.io/football/leagues/547.png",
+      "kickoff": "2026-12-22T20:00:00Z",
+      "odds": 1.55,
+      "bookmaker": "1xBet",
+      "score": 72,
+      "stake": 0,
+      "stake_proposta": null,
+      "shadow": true,
+      "motivo_sombra": "score 72, abaixo do piso de 75",
+      "context_depth": "partial",
+      "tese": "Primeiro contra segundo do campeonato, e nenhum dos dois ficou em branco num só jogo da liga: Inter e Lazio marcaram em 16 de 16. O Inter faz muitos golos mas também deixa jogar, com 25 sofridos, e à Lazio falta o Sutalo na defesa e o Doekhi está em dúvida. As antevisões vão para 1-1 e 2-1. O que trava é o resto: a Lazio não marcou em quatro dos últimos cinco jogos com o Inter, que em casa fechou a baliza em três de oito na liga, e é uma final. A 1.55 a odd está no mínimo que aceitamos e abaixo do preço justo. A tese é boa, o preço não paga o risco. Fica em sombra.",
+      "factors": [
+        "Serie A 2026/27 (API, n=16 cada): ambas marcam 11/16 nos jogos do Inter e 11/16 nos da Lazio; Inter 48-25 em golos, Lazio 40-15; zero jogos em branco para as duas",
+        "Splits (API, Serie A 2026/27): Inter em casa (n=8) ambas 5/8, baliza a zero 3/8, 26-10; Lazio fora (n=8) ambas 5/8, baliza a zero 3/8, 23-7",
+        "Forma API, últimos 5 oficiais: Inter 5-1 fora Lecce, 3-3 Torino, 1-2 fora Dortmund (Champions), 4-4 fora Frosinone, 1-0 Genoa (Taça) — ambas 4/5; Lazio 6-2 fora Frosinone, 2-1 Roma, 2-2 Atalanta, 2-1 fora Torino, 3-0 Lecce — ambas 4/5",
+        "H2H oficial (API): 0-2 (Taça, 05/2026), 0-3 (05/2026), 2-0 (11/2025), 2-2 (05/2025), 2-0 (Taça, 02/2025) — ambas marcam só em 1/5, sempre a Lazio em branco",
+        "FootyStats (últimos 10 jogos de taças de cada equipa): xG Inter 1,78 a favor e 1,45 contra; Lazio 1,63 e 1,38; ambas marcam 50% e 80%",
+        "Baixas com duas fontes: Lazio sem Sutalo (Sky Sport Italia, Sports Mole, Khel Now); Inter sem Carlos Augusto (Sports Mole, Khel Now). Doekhi: Sky e Sportivo24 dão-no com problema muscular, a Since1900 não — discordante, não contado como certo. Calhanoglu deve começar no banco",
+        "Onzes prováveis coincidentes (Sky, Eurosport): Lautaro e Thuram; Isaksen, Noslin e Zaccagni",
+        "Treinadores: Chivu no Inter (desde 2025), Gattuso na Lazio (desde Julho de 2026)",
+        "Terceiros: Sports Mole 1-1, Khel Now 2-1 (mas sugere menos de 3.5), Football Ground Guide ambas marcam como melhor aposta",
+        "Preço: 1xBet 1.55, Marathonbet 1.55, Bet365 1.53. Pinnacle 1X2 1.77/4.08/4.37. Sem página de previsão do Forebet ou da SportsGambler para este jogo (por isso partial)"
+      ],
+      "sources": [
+        "API-Football — /fixtures?team= (últimos 12 e Serie A 2026/27), /fixtures/headtohead, /injuries, /odds todas as casas",
+        "Sky Sport Italia — Inter Lazio, le probabili formazioni di Supercoppa (21/12)",
+        "Eurosport Italia — onzes e formato (jogo único)",
+        "Sports Mole — antevisão Inter-Lazio (baixas, previsão 1-1)",
+        "Khel Now — antevisão (baixas, previsão 2-1)",
+        "Football Ground Guide — antevisão e melhor aposta",
+        "Sportivo24 e Since1900 — situação de Doekhi e Sutalo",
+        "FootyStats — página H2H Inter-Lazio (jogos de taças)"
+      ],
+      "odd_nossa": 1.55,
+      "justo_gravado_em": "2026-12-22T07:12:13.952Z",
+      "odd_justa_ref": 1.61,
+      "prob_justa": 0.6212,
+      "fonte_justa": "mediana 5 casas",
+      "mercado_ref": "8:yes",
+      "ev_justo": -0.0371,
+      "justo_at": "2026-12-22T04:28:13+00:00"
+    }
+  ],
+  "accumulators": [
+    {
+      "label": "curto",
+      "combined_odds": 2.54,
+      "score": 65,
+      "stake": 0.5,
+      "bookmaker": "1xBet",
+      "notes": "Três jogos com mais de 1.5 golos em três ligas diferentes (Egipto, Uganda, Azerbaijão), tudo na 1xBet. Não houve nenhuma vitória na banda que passasse os filtros. A perna mais fraca é o Police-URA: esta época só 18 dos 31 jogos contados às duas equipas tiveram mais de um golo.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1612309,
+          "match": "Abu Qair Semad vs Wadi Degla",
+          "league": "Premier League (Egipto), 12.ª jornada",
+          "leagueId": 233,
+          "pick": "Mais de 1.5 golos",
+          "odds": 1.46,
+          "kickoff": "2026-12-22T15:00:00Z",
+          "factors": [
+            "H2H oficial (API, 2.ª divisão do Egipto, só 3 encontros): 3-1 (02/2025), 1-2 (10/2024), 1-1 (10/2023) — 3/3 com mais de 1.5",
+            "Forma API, últimos 5 oficiais: Abu Qair 1-1, 1-0, 0-2, 0-0, 2-3 — 3/5; Wadi Degla 1-1, 1-1, 1-1, 1-1, 0-0 — 4/5",
+            "Liga 2026/27 (API): Abu Qair em casa 2/5 com mais de 1.5 (é o ponto fraco), Wadi Degla fora 5/5; no total 7/11 e 9/11",
+            "Baixas: API /injuries sem registos; sem segunda fonte",
+            "Preço: 1xBet 1.46, Pinnacle 1.49, Bet365 1.44"
+          ],
+          "odd_nossa": 1.46,
+          "justo_gravado_em": "2026-12-22T07:12:13.954Z",
+          "odd_justa_ref": 1.535,
+          "prob_justa": 0.6517,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "5:over 1.5",
+          "ev_justo": -0.0486,
+          "justo_at": "2026-12-22T04:16:14+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1635379,
+          "match": "Police vs URA",
+          "league": "Premier League (Uganda), 17.ª jornada",
+          "leagueId": 585,
+          "pick": "Mais de 1.5 golos",
+          "odds": 1.38,
+          "kickoff": "2026-12-22T13:00:00Z",
+          "factors": [
+            "H2H oficial (API, liga): 2-1 (04/2026), 0-0 (01/2026), 2-0 (04/2025), 1-0 (01/2025), 0-2 (04/2022) — 3/5 com mais de 1.5",
+            "Forma API, últimos 5 oficiais (liga): Police 2-2, 1-2, 1-1, 0-1, 2-3 — 4/5; URA 4-2, 0-1, 0-0, 1-1, 2-0 — 3/5",
+            "Liga 2026/27 (API): Police em casa 5/8 com mais de 1.5, URA fora 5/7; no total 10/16 e 8/15, abaixo do que a odd pede",
+            "Baixas: API /injuries sem registos; sem segunda fonte",
+            "Preço: 1xBet 1.38, Pinnacle 1.37, Marathonbet 1.38"
+          ],
+          "odd_nossa": 1.38,
+          "justo_gravado_em": "2026-12-22T07:12:13.955Z",
+          "odd_justa_ref": 1.438,
+          "prob_justa": 0.6953,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "5:over 1.5",
+          "ev_justo": -0.0405,
+          "justo_at": "2026-12-22T04:22:14+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1601961,
+          "match": "Sumqayıt vs Kapaz",
+          "league": "Premyer Liqa (Azerbaijão), 16.ª jornada",
+          "leagueId": 419,
+          "pick": "Mais de 1.5 golos",
+          "odds": 1.26,
+          "kickoff": "2026-12-22T15:00:00Z",
+          "factors": [
+            "H2H oficial (API, Premyer Liqa): 1-1 (09/2026), 2-1 (05/2026), 3-0 (02/2026), 3-0 (08/2025), 1-0 (05/2025) — 4/5 com mais de 1.5",
+            "Forma API, últimos 5 oficiais: Sumqayıt 0-5, 3-0, 1-2, 2-3 (Taça), 2-4 — 5/5; Kapaz 1-1, 0-1, 1-2, 0-2 (Taça), 1-2 — 4/5",
+            "Liga 2026/27 (API): Sumqayıt em casa 7/8 com mais de 1.5 e nenhuma baliza a zero; Kapaz fora 6/8",
+            "Baixas: API /injuries sem registos; sem segunda fonte",
+            "Preço: 1xBet 1.26, Bet365 1.28, Marathonbet 1.26"
+          ],
+          "odd_nossa": 1.26,
+          "justo_gravado_em": "2026-12-22T07:12:13.956Z",
+          "odd_justa_ref": 1.323,
+          "prob_justa": 0.7557,
+          "fonte_justa": "mediana 4 casas",
+          "mercado_ref": "5:over 1.5",
+          "ev_justo": -0.0478,
+          "justo_at": "2026-12-22T06:00:32+00:00"
+        }
+      ]
+    },
+    {
+      "label": "curto-vence",
+      "combined_odds": 2.54,
+      "score": 65,
+      "stake": 0,
+      "shadow": true,
+      "igual_ao_real": true,
+      "bookmaker": "1xBet",
+      "notes": "Igual ao curto real: não há hoje nenhuma vitória entre 1.26 e 1.55 com histórico e forma que sirvam para trocar.",
+      "selections": [
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1612309,
+          "match": "Abu Qair Semad vs Wadi Degla",
+          "league": "Premier League (Egipto), 12.ª jornada",
+          "leagueId": 233,
+          "pick": "Mais de 1.5 golos",
+          "odds": 1.46,
+          "kickoff": "2026-12-22T15:00:00Z",
+          "factors": [
+            "H2H oficial (API, 2.ª divisão do Egipto, só 3 encontros): 3-1 (02/2025), 1-2 (10/2024), 1-1 (10/2023) — 3/3 com mais de 1.5",
+            "Forma API, últimos 5 oficiais: Abu Qair 1-1, 1-0, 0-2, 0-0, 2-3 — 3/5; Wadi Degla 1-1, 1-1, 1-1, 1-1, 0-0 — 4/5",
+            "Liga 2026/27 (API): Abu Qair em casa 2/5 com mais de 1.5 (é o ponto fraco), Wadi Degla fora 5/5; no total 7/11 e 9/11",
+            "Baixas: API /injuries sem registos; sem segunda fonte",
+            "Preço: 1xBet 1.46, Pinnacle 1.49, Bet365 1.44"
+          ],
+          "odd_nossa": 1.46,
+          "justo_gravado_em": "2026-12-22T07:12:13.956Z",
+          "odd_justa_ref": 1.535,
+          "prob_justa": 0.6517,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "5:over 1.5",
+          "ev_justo": -0.0486,
+          "justo_at": "2026-12-22T04:16:14+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1635379,
+          "match": "Police vs URA",
+          "league": "Premier League (Uganda), 17.ª jornada",
+          "leagueId": 585,
+          "pick": "Mais de 1.5 golos",
+          "odds": 1.38,
+          "kickoff": "2026-12-22T13:00:00Z",
+          "factors": [
+            "H2H oficial (API, liga): 2-1 (04/2026), 0-0 (01/2026), 2-0 (04/2025), 1-0 (01/2025), 0-2 (04/2022) — 3/5 com mais de 1.5",
+            "Forma API, últimos 5 oficiais (liga): Police 2-2, 1-2, 1-1, 0-1, 2-3 — 4/5; URA 4-2, 0-1, 0-0, 1-1, 2-0 — 3/5",
+            "Liga 2026/27 (API): Police em casa 5/8 com mais de 1.5, URA fora 5/7; no total 10/16 e 8/15, abaixo do que a odd pede",
+            "Baixas: API /injuries sem registos; sem segunda fonte",
+            "Preço: 1xBet 1.38, Pinnacle 1.37, Marathonbet 1.38"
+          ],
+          "odd_nossa": 1.38,
+          "justo_gravado_em": "2026-12-22T07:12:13.956Z",
+          "odd_justa_ref": 1.438,
+          "prob_justa": 0.6953,
+          "fonte_justa": "Pinnacle",
+          "mercado_ref": "5:over 1.5",
+          "ev_justo": -0.0405,
+          "justo_at": "2026-12-22T04:22:14+00:00"
+        },
+        {
+          "sport": "football",
+          "bookmaker": "1xBet",
+          "score": 65,
+          "fixtureId": 1601961,
+          "match": "Sumqayıt vs Kapaz",
+          "league": "Premyer Liqa (Azerbaijão), 16.ª jornada",
+          "leagueId": 419,
+          "pick": "Mais de 1.5 golos",
+          "odds": 1.26,
+          "kickoff": "2026-12-22T15:00:00Z",
+          "factors": [
+            "H2H oficial (API, Premyer Liqa): 1-1 (09/2026), 2-1 (05/2026), 3-0 (02/2026), 3-0 (08/2025), 1-0 (05/2025) — 4/5 com mais de 1.5",
+            "Forma API, últimos 5 oficiais: Sumqayıt 0-5, 3-0, 1-2, 2-3 (Taça), 2-4 — 5/5; Kapaz 1-1, 0-1, 1-2, 0-2 (Taça), 1-2 — 4/5",
+            "Liga 2026/27 (API): Sumqayıt em casa 7/8 com mais de 1.5 e nenhuma baliza a zero; Kapaz fora 6/8",
+            "Baixas: API /injuries sem registos; sem segunda fonte",
+            "Preço: 1xBet 1.26, Bet365 1.28, Marathonbet 1.26"
+          ],
+          "odd_nossa": 1.26,
+          "justo_gravado_em": "2026-12-22T07:12:13.957Z",
+          "odd_justa_ref": 1.323,
+          "prob_justa": 0.7557,
+          "fonte_justa": "mediana 4 casas",
+          "mercado_ref": "5:over 1.5",
+          "ev_justo": -0.0478,
+          "justo_at": "2026-12-22T06:00:32+00:00"
+        }
+      ]
+    }
+  ]
+}

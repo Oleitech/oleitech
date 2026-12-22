@@ -1,0 +1,95 @@
+{
+  "gerado": "2026-12-22T07:01:54.372Z",
+  "aposta": false,
+  "modelo": {
+    "lambda": 0.2,
+    "phi": 0.5,
+    "limiar": 0.05,
+    "csv_ate": "2026-09-03"
+  },
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "sem_par": [],
+  "jogos": [
+    {
+      "fixture": 1575574,
+      "data": "2026-12-22T18:45:00+00:00",
+      "liga": "P1",
+      "jogo": "SC Braga - Academico Viseu",
+      "pressao": 34.4,
+      "prob_mais": 0.581,
+      "prob_mercado": 0.556,
+      "casas": 5,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "1xBet",
+        "odd": 1.76,
+        "valor": 0.023
+      },
+      "marathonbet": {
+        "odd": 1.7,
+        "valor": -0.012
+      },
+      "bet365": {
+        "odd": 1.7,
+        "valor": -0.012
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1564324,
+      "data": "2026-12-22T19:45:00+00:00",
+      "liga": "E2",
+      "jogo": "Mansfield Town - Leyton Orient",
+      "pressao": 35.2,
+      "prob_mais": 0.602,
+      "prob_mercado": 0.578,
+      "casas": 5,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.66,
+        "valor": -0.001
+      },
+      "marathonbet": {
+        "odd": 1.61,
+        "valor": -0.031
+      },
+      "bet365": {
+        "odd": 1.62,
+        "valor": -0.025
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1575580,
+      "data": "2026-12-22T20:45:00+00:00",
+      "liga": "P1",
+      "jogo": "Sporting CP - Estoril",
+      "pressao": 37,
+      "prob_mais": 0.738,
+      "prob_mercado": 0.695,
+      "casas": 5,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Bet365",
+        "odd": 1.36,
+        "valor": 0.004
+      },
+      "marathonbet": {
+        "odd": 1.31,
+        "valor": -0.033
+      },
+      "bet365": {
+        "odd": 1.36,
+        "valor": 0.004
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    }
+  ]
+}
