@@ -55,12 +55,18 @@
       "justo_at": "2026-12-20T06:00:39+00:00",
       "clv_api": 0.0396,
       "fecho_idade_min": 41,
-      "odd_fecho_ref": 1.539,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.554,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-20T12:19:15+00:00",
       "fecho_aproximado": false,
-      "clv": 0.0396
+      "clv": 0.0297,
+      "odd_fecho_api": 1.539,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": 0.0297,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "SP1: Vallecano - Malaga",
+      "fecho_real_em": "2026-12-22T21:57:07.907Z"
     },
     {
       "market": "over25",
@@ -120,12 +126,18 @@
       "justo_at": "2026-12-20T04:18:14+00:00",
       "clv_api": 0.0297,
       "fecho_idade_min": 77,
-      "odd_fecho_ref": 1.748,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.828,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-20T16:13:14+00:00",
       "fecho_aproximado": false,
-      "clv": 0.0297
+      "clv": -0.0152,
+      "odd_fecho_api": 1.748,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0152,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "SP2: Andorra - Cadiz",
+      "fecho_real_em": "2026-12-22T21:57:07.909Z"
     }
   ],
   "sombra": [
@@ -177,12 +189,18 @@
       "justo_at": "2026-12-20T06:00:39+00:00",
       "clv_api": 0.0593,
       "fecho_idade_min": 13,
-      "odd_fecho_ref": 1.737,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.756,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-20T16:17:15+00:00",
       "fecho_aproximado": false,
-      "clv": 0.0593
+      "clv": 0.0477,
+      "odd_fecho_api": 1.737,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": 0.0477,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "D1: Union Berlin - Hoffenheim",
+      "fecho_real_em": "2026-12-22T21:57:07.911Z"
     }
   ],
   "accumulators": [
@@ -222,12 +240,18 @@
           "justo_at": "2026-12-20T06:00:39+00:00",
           "clv_api": -0.0359,
           "fecho_idade_min": 231,
-          "odd_fecho_ref": 1.504,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.473,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-20T08:09:14+00:00",
-          "fecho_aproximado": true,
-          "clv": -0.0359
+          "fecho_aproximado": false,
+          "clv": -0.0158,
+          "odd_fecho_api": 1.504,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": -0.0158,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "SC0: Aberdeen - Celtic",
+          "fecho_real_em": "2026-12-22T21:57:07.913Z"
         },
         {
           "sport": "football",
@@ -292,12 +316,18 @@
           "justo_at": "2026-12-20T04:19:15+00:00",
           "clv_api": 0.0227,
           "fecho_idade_min": 120,
-          "odd_fecho_ref": 1.232,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.214,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-20T18:00:22+00:00",
           "fecho_aproximado": false,
-          "clv": 0.0227
+          "clv": 0.0381,
+          "odd_fecho_api": 1.232,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": 0.0381,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "SP1: La Coruna - Real Madrid",
+          "fecho_real_em": "2026-12-22T21:57:07.917Z"
         }
       ]
     },
@@ -412,7 +442,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-20T16:17:15+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0511
+          "clv": -0.0511,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ]
     },
@@ -454,12 +485,18 @@
           "justo_at": "2026-12-20T06:00:39+00:00",
           "clv_api": -0.0359,
           "fecho_idade_min": 231,
-          "odd_fecho_ref": 1.504,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.473,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-20T08:09:14+00:00",
-          "fecho_aproximado": true,
-          "clv": -0.0359
+          "fecho_aproximado": false,
+          "clv": -0.0158,
+          "odd_fecho_api": 1.504,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": -0.0158,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "SC0: Aberdeen - Celtic",
+          "fecho_real_em": "2026-12-22T21:57:07.925Z"
         },
         {
           "sport": "football",
@@ -524,12 +561,18 @@
           "justo_at": "2026-12-20T04:19:15+00:00",
           "clv_api": 0.0227,
           "fecho_idade_min": 120,
-          "odd_fecho_ref": 1.232,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.214,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-20T18:00:22+00:00",
           "fecho_aproximado": false,
-          "clv": 0.0227
+          "clv": 0.0381,
+          "odd_fecho_api": 1.232,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": 0.0381,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "SP1: La Coruna - Real Madrid",
+          "fecho_real_em": "2026-12-22T21:57:07.929Z"
         }
       ]
     },
@@ -570,12 +613,18 @@
           "justo_at": "2026-12-20T06:00:39+00:00",
           "clv_api": 0.0184,
           "fecho_idade_min": 60,
-          "odd_fecho_ref": 1.247,
-          "fonte_fecho": "Pinnacle Poisson",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.292,
+          "fonte_fecho": "football-data BFEC Poisson",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-20T18:00:22+00:00",
           "fecho_aproximado": false,
-          "clv": 0.0184
+          "clv": -0.0173,
+          "odd_fecho_api": 1.247,
+          "fonte_fecho_api": "Pinnacle Poisson",
+          "clv_fecho_real": -0.0173,
+          "fecho_real_col": "BFEC Poisson",
+          "fecho_real_jogo": "N1: PSV Eindhoven - Zwolle",
+          "fecho_real_em": "2026-12-22T21:57:07.931Z"
         },
         {
           "sport": "football",
@@ -605,12 +654,18 @@
           "justo_at": "2026-12-20T04:19:15+00:00",
           "clv_api": -0.0304,
           "fecho_idade_min": 120,
-          "odd_fecho_ref": 1.547,
-          "fonte_fecho": "Pinnacle Poisson",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.511,
+          "fonte_fecho": "football-data BFEC Poisson",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-20T18:00:22+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0304
+          "clv": -0.0072,
+          "odd_fecho_api": 1.547,
+          "fonte_fecho_api": "Pinnacle Poisson",
+          "clv_fecho_real": -0.0072,
+          "fecho_real_col": "BFEC Poisson",
+          "fecho_real_jogo": "SP1: La Coruna - Real Madrid",
+          "fecho_real_em": "2026-12-22T21:57:07.933Z"
         }
       ]
     }

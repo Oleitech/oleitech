@@ -58,12 +58,18 @@
       "justo_at": "2026-12-21T04:07:19+00:00",
       "clv_api": 0.0075,
       "fecho_idade_min": 120,
-      "odd_fecho_ref": 1.995,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.948,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-21T18:00:10+00:00",
       "fecho_aproximado": false,
-      "clv": 0.0075
+      "clv": 0.0316,
+      "odd_fecho_api": 1.995,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": 0.0316,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "SP1: Ath Bilbao - Betis",
+      "fecho_real_em": "2026-12-22T21:57:07.936Z"
     }
   ],
   "accumulators": [
@@ -103,12 +109,18 @@
           "justo_at": "2026-12-21T04:08:16+00:00",
           "clv_api": 0.0441,
           "fecho_idade_min": 43,
-          "odd_fecho_ref": 1.36,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.356,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-21T20:02:15+00:00",
           "fecho_aproximado": false,
-          "clv": 0.0441
+          "clv": 0.0475,
+          "odd_fecho_api": 1.36,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": 0.0475,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "P1: Famalicao - Porto",
+          "fecho_real_em": "2026-12-22T21:57:07.938Z"
         },
         {
           "sport": "football",
@@ -292,7 +304,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-21T18:00:10+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0498
+          "clv": -0.0498,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ]
     },
@@ -334,12 +347,18 @@
           "justo_at": "2026-12-21T04:08:16+00:00",
           "clv_api": 0.0441,
           "fecho_idade_min": 43,
-          "odd_fecho_ref": 1.36,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.356,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-21T20:02:15+00:00",
           "fecho_aproximado": false,
-          "clv": 0.0441
+          "clv": 0.0475,
+          "odd_fecho_api": 1.36,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": 0.0475,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "P1: Famalicao - Porto",
+          "fecho_real_em": "2026-12-22T21:57:07.948Z"
         },
         {
           "sport": "football",
@@ -450,12 +469,18 @@
           "justo_at": "2026-12-21T06:00:06+00:00",
           "clv_api": -0.0979,
           "fecho_idade_min": 45,
-          "odd_fecho_ref": 1.563,
-          "fonte_fecho": "Pinnacle Poisson",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.5,
+          "fonte_fecho": "football-data BFEC Poisson",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-21T18:00:10+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0979
+          "clv": -0.0601,
+          "odd_fecho_api": 1.563,
+          "fonte_fecho_api": "Pinnacle Poisson",
+          "clv_fecho_real": -0.0601,
+          "fecho_real_col": "BFEC Poisson",
+          "fecho_real_jogo": "P1: Rio Ave - Benfica",
+          "fecho_real_em": "2026-12-22T21:57:07.953Z"
         },
         {
           "sport": "football",

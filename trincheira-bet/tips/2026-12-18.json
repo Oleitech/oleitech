@@ -56,12 +56,18 @@
       "justo_at": "2026-12-18T04:21:16+00:00",
       "clv_api": 0.0762,
       "fecho_idade_min": 55,
-      "odd_fecho_ref": 1.784,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 1.87,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-18T16:35:16+00:00",
       "fecho_aproximado": false,
-      "clv": 0.0762
+      "clv": 0.0267,
+      "odd_fecho_api": 1.784,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": 0.0267,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "D2: Cottbus - Holstein Kiel",
+      "fecho_real_em": "2026-12-22T21:57:07.834Z"
     },
     {
       "market": "over25",
@@ -118,12 +124,18 @@
       "justo_at": "2026-12-18T06:00:20+00:00",
       "clv_api": 0.0353,
       "fecho_idade_min": 84,
-      "odd_fecho_ref": 3.284,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 3.682,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-18T16:06:21+00:00",
       "fecho_aproximado": false,
-      "clv": 0.0353
+      "clv": -0.0765,
+      "odd_fecho_api": 3.284,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": -0.0765,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "I1: Frosinone - Lazio",
+      "fecho_real_em": "2026-12-22T21:57:07.836Z"
     },
     {
       "market": "over25",
@@ -181,12 +193,18 @@
       "justo_at": "2026-12-18T06:00:20+00:00",
       "clv_api": 0.0431,
       "fecho_idade_min": 105,
-      "odd_fecho_ref": 2.876,
-      "fonte_fecho": "Pinnacle",
-      "fecho_fonte": "api",
+      "odd_fecho_ref": 2.81,
+      "fonte_fecho": "football-data BFEC",
+      "fecho_fonte": "football-data",
       "fecho_at": "2026-12-18T18:00:21+00:00",
       "fecho_aproximado": false,
-      "clv": 0.0431
+      "clv": 0.0675,
+      "odd_fecho_api": 2.876,
+      "fonte_fecho_api": "Pinnacle",
+      "clv_fecho_real": 0.0675,
+      "fecho_real_col": "BFEC",
+      "fecho_real_jogo": "I1: Lecce - Inter",
+      "fecho_real_em": "2026-12-22T21:57:07.837Z"
     }
   ],
   "accumulators": [
@@ -226,12 +244,18 @@
           "justo_at": "2026-12-18T06:00:20+00:00",
           "clv_api": -0.0035,
           "fecho_idade_min": 84,
-          "odd_fecho_ref": 1.415,
-          "fonte_fecho": "Pinnacle 1X2",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.483,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-18T16:06:21+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0035
+          "clv": -0.0491,
+          "odd_fecho_api": 1.415,
+          "fonte_fecho_api": "Pinnacle 1X2",
+          "clv_fecho_real": -0.0491,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "I1: Frosinone - Lazio",
+          "fecho_real_em": "2026-12-22T21:57:07.840Z"
         },
         {
           "sport": "football",
@@ -266,7 +290,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-18T18:00:21+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0734
+          "clv": -0.0734,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         },
         {
           "sport": "football",
@@ -417,7 +442,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-18T18:00:21+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0493
+          "clv": -0.0493,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         }
       ]
     },
@@ -452,12 +478,18 @@
           "justo_at": "2026-12-18T06:00:20+00:00",
           "clv_api": -0.0035,
           "fecho_idade_min": 84,
-          "odd_fecho_ref": 1.415,
-          "fonte_fecho": "Pinnacle 1X2",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.483,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-18T16:06:21+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0035
+          "clv": -0.0491,
+          "odd_fecho_api": 1.415,
+          "fonte_fecho_api": "Pinnacle 1X2",
+          "clv_fecho_real": -0.0491,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "I1: Frosinone - Lazio",
+          "fecho_real_em": "2026-12-22T21:57:07.850Z"
         },
         {
           "sport": "football",
@@ -485,7 +517,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-18T18:00:21+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0734
+          "clv": -0.0734,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         },
         {
           "sport": "football",
@@ -559,7 +592,8 @@
           "fecho_fonte": "api",
           "fecho_at": "2026-12-18T16:43:17+00:00",
           "fecho_aproximado": false,
-          "clv": -0.0065
+          "clv": -0.0065,
+          "fecho_real_motivo": "mercado sem fecho no football-data"
         },
         {
           "sport": "football",
@@ -646,12 +680,18 @@
           "jogado_em": "2026-12-18T17:30:00+00:00",
           "clv_api": 0.0762,
           "fecho_idade_min": 55,
-          "odd_fecho_ref": 1.784,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.87,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-18T16:35:16+00:00",
           "fecho_aproximado": false,
-          "clv": 0.0762
+          "clv": 0.0267,
+          "odd_fecho_api": 1.784,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": 0.0267,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "D2: Cottbus - Holstein Kiel",
+          "fecho_real_em": "2026-12-22T21:57:07.861Z"
         },
         {
           "sport": "football",
@@ -678,12 +718,18 @@
           "jogado_em": "2026-12-19T14:30:00+00:00",
           "clv_api": 0.0873,
           "fecho_idade_min": 115,
-          "odd_fecho_ref": 1.729,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.735,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-19T12:35:18+00:00",
           "fecho_aproximado": false,
-          "clv": 0.0873
+          "clv": 0.0835,
+          "odd_fecho_api": 1.729,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": 0.0835,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "D1: Elversberg - Hamburg",
+          "fecho_real_em": "2026-12-22T21:57:07.863Z"
         },
         {
           "sport": "football",
@@ -710,12 +756,18 @@
           "jogado_em": "2026-12-19T14:30:00+00:00",
           "clv_api": 0.1017,
           "fecho_idade_min": 115,
-          "odd_fecho_ref": 1.543,
-          "fonte_fecho": "Pinnacle",
-          "fecho_fonte": "api",
+          "odd_fecho_ref": 1.566,
+          "fonte_fecho": "football-data BFEC",
+          "fecho_fonte": "football-data",
           "fecho_at": "2026-12-19T12:35:18+00:00",
           "fecho_aproximado": false,
-          "clv": 0.1017
+          "clv": 0.0856,
+          "odd_fecho_api": 1.543,
+          "fonte_fecho_api": "Pinnacle",
+          "clv_fecho_real": 0.0856,
+          "fecho_real_col": "BFEC",
+          "fecho_real_jogo": "D1: Augsburg - Paderborn",
+          "fecho_real_em": "2026-12-22T21:57:07.865Z"
         }
       ],
       "result": "RED",
