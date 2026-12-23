@@ -1,0 +1,176 @@
+{
+  "gerado": "2026-12-23T07:01:50.915Z",
+  "aposta": false,
+  "modelo": {
+    "lambda": 0.2,
+    "phi": 0.5,
+    "limiar": 0.05,
+    "csv_ate": "2026-09-03"
+  },
+  "nota": "Sombra. Nao vai para o site, para a banca nem para o P&L.",
+  "sem_par": [],
+  "jogos": [
+    {
+      "fixture": 1593376,
+      "data": "2026-12-23T18:00:00+00:00",
+      "liga": "G1",
+      "jogo": "Olympiakos Piraeus - AEK Athens FC",
+      "pressao": 40,
+      "prob_mais": 0.622,
+      "prob_mercado": 0.508,
+      "casas": 7,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "Pinnacle",
+        "odd": 1.9,
+        "valor": 0.182
+      },
+      "marathonbet": {
+        "odd": 1.85,
+        "valor": 0.151
+      },
+      "bet365": {
+        "odd": 1.85,
+        "valor": 0.151
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1556921,
+      "data": "2026-12-23T19:30:00+00:00",
+      "liga": "SC1",
+      "jogo": "Arbroath - Inverness CT",
+      "pressao": 22,
+      "prob_mais": 0.407,
+      "prob_mercado": 0.521,
+      "casas": 7,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Bet365",
+        "odd": 2,
+        "valor": 0.186
+      },
+      "marathonbet": {
+        "odd": 1.9,
+        "valor": 0.126
+      },
+      "bet365": {
+        "odd": 2,
+        "valor": 0.186
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1556922,
+      "data": "2026-12-23T19:45:00+00:00",
+      "liga": "SC1",
+      "jogo": "Ayr Utd - Morton",
+      "pressao": 29.5,
+      "prob_mais": 0.516,
+      "prob_mercado": 0.516,
+      "casas": 7,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Betfair",
+        "odd": 2.05,
+        "valor": -0.008
+      },
+      "marathonbet": {
+        "odd": 1.87,
+        "valor": -0.095
+      },
+      "bet365": {
+        "odd": 1.95,
+        "valor": -0.057
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1557101,
+      "data": "2026-12-23T19:45:00+00:00",
+      "liga": "SC2",
+      "jogo": "Alloa Athletic - East Fife",
+      "pressao": 26.8,
+      "prob_mais": 0.493,
+      "prob_mercado": 0.493,
+      "casas": 8,
+      "lado": "mais",
+      "melhor_odd": {
+        "casa": "SBO",
+        "odd": 1.96,
+        "valor": -0.033
+      },
+      "marathonbet": {
+        "odd": 1.83,
+        "valor": -0.097
+      },
+      "bet365": {
+        "odd": 1.95,
+        "valor": -0.038
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1557840,
+      "data": "2026-12-23T19:45:00+00:00",
+      "liga": "SC3",
+      "jogo": "Elgin City - Forfar Athletic",
+      "pressao": 27.8,
+      "prob_mais": 0.516,
+      "prob_mercado": 0.574,
+      "casas": 7,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Bet365",
+        "odd": 2.25,
+        "valor": 0.089
+      },
+      "marathonbet": {
+        "odd": 2.13,
+        "valor": 0.031
+      },
+      "bet365": {
+        "odd": 2.25,
+        "valor": 0.089
+      },
+      "sinal": true,
+      "golos": null,
+      "ganhou": null
+    },
+    {
+      "fixture": 1557843,
+      "data": "2026-12-23T19:45:00+00:00",
+      "liga": "SC3",
+      "jogo": "Stranraer - Annan Athletic",
+      "pressao": 32,
+      "prob_mais": 0.568,
+      "prob_mercado": 0.576,
+      "casas": 7,
+      "lado": "menos",
+      "melhor_odd": {
+        "casa": "Betfair",
+        "odd": 2.38,
+        "valor": 0.029
+      },
+      "marathonbet": {
+        "odd": 2.13,
+        "valor": -0.079
+      },
+      "bet365": {
+        "odd": 2.2,
+        "valor": -0.049
+      },
+      "sinal": false,
+      "golos": null,
+      "ganhou": null
+    }
+  ]
+}
